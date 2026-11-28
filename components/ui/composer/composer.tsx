@@ -11,24 +11,15 @@ export interface Props {
 
   id?: string;
   placeholder?: string;
+  /** @deprecated No longer used; kept so existing consumers still typecheck. */
   suggestions?: string[];
   children?: ReactNode;
 }
 
 export default function Composer({ id = 'composer',
-  placeholder = 'request a topic, a model, a paper...',
-  suggestions = [
-    'backpropagation through a transformer block',
-    'why does layer norm help optimization?',
-    'build a tokenizer from scratch',
-  ] }: Props) {
+  placeholder = 'request a topic, a model, a paper...' }: Props) {
   const inputRef = useRef<HTMLInputElement>(null);
   const [value, setValue] = useState('');
-  const [focused, setFocused] = useState(false);
-  const suggestion = !value
-    ? suggestions[0] ?? ''
-    : suggestions.find((s) => s.toLowerCase().startsWith(value.toLowerCase()) && s.length > value.length) ?? '';
-  const shown = focused ? suggestion : '';
 
   const submit = () => {
     if (!value.trim()) {
@@ -44,9 +35,6 @@ export default function Composer({ id = 'composer',
     <div className="composer">
   <label className="sr-only" htmlFor={id}>request a topic</label>
   <div className="composer-field">
-    <div className="composer-ghost" aria-hidden="true">
-      {shown && <><span className="ghost-typed">{value}</span><span>{shown.slice(value.length)}</span></>}
-    </div>
     <input
       ref={inputRef}
       id={id}
@@ -56,13 +44,8 @@ export default function Composer({ id = 'composer',
       autoComplete="off"
       value={value}
       onChange={(event) => setValue(event.target.value)}
-      onFocus={() => setFocused(true)}
-      onBlur={() => setFocused(false)}
       onKeyDown={(event) => {
-        if (event.key === 'Tab' && suggestion) {
-          event.preventDefault();
-          setValue(suggestion);
-        } else if (event.key === 'Enter') {
+        if (event.key === 'Enter') {
           event.preventDefault();
           submit();
         }
@@ -98,7 +81,7 @@ export default function Composer({ id = 'composer',
 
     <span className="composer-status">
       <span className="status-dot" aria-hidden="true"></span>
-      <span>{shown ? 'tab to accept' : 'draft'}</span>
+      <span>draft</span>
     </span>
 
     <Popover align="end" label="search scope" trigger={<DropdownChip label="all models" />}>

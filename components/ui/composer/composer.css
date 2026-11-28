@@ -25,31 +25,12 @@
   padding-inline: 8px;
 }
 
-.composer-ghost,
 .composer-input {
   font-family: var(--font-sans);
   font-size: 15px;
   line-height: 1.5;
   letter-spacing: -0.01em;
   padding: 0;
-}
-
-.composer-ghost {
-  position: absolute;
-  inset-inline: 8px;
-  top: 50%;
-  translate: 0 -50%;
-  pointer-events: none;
-  white-space: nowrap;
-  overflow: hidden;
-  color: var(--muted);
-}
-
-.ghost-typed {
-  color: transparent;
-}
-
-.composer-input {
   width: 100%;
   border: 0;
   background: transparent;
