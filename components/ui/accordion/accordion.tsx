@@ -14,7 +14,7 @@ export default function Accordion({ items, name, open = -1, className = '' }: Pr
     <><div className={cn(['accordion', className])}>
   {
     items.map((item, index) => (
-      <details className="acc" name={name} open={index === open}>
+      <details key={index} className="acc" name={name} open={index === open}>
         <summary>
           <span>{item.question}</span>
           <span className="acc-icon" aria-hidden="true" />
