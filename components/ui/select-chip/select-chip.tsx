@@ -26,6 +26,7 @@ export default function SelectChip({ options, value, defaultValue, onValueChange
   const [internal, setInternal] = useState(defaultValue ?? options[0]?.value ?? '');
   const selected = value ?? internal;
   const current = options.find((option) => option.value === selected) ?? options[0];
+  const chipLabel = selected ? current?.label ?? '' : placeholderLabel ?? current?.label ?? '';
 
   const choose = (next: string) => {
     if (value === undefined) setInternal(next);
@@ -33,7 +34,7 @@ export default function SelectChip({ options, value, defaultValue, onValueChange
   };
 
   return (
-    <Popover align={align} label={label ?? menuLabel} trigger={<DropdownChip label={selected ? current?.label ?? '' : placeholderLabel ?? current?.label ?? ''} icon={icon} />}>
+    <Popover align={align} label={label ?? menuLabel} trigger={<DropdownChip label={chipLabel} icon={icon} />}>
       <div className="menu" role="group">
         {menuLabel && <div className="menu-label">{menuLabel}</div>}
         {options.map((option) => (
