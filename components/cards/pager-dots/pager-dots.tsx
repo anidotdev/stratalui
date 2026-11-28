@@ -2,9 +2,9 @@ import './pager-dots.css';
 
 export interface Props {
 
-  /** Badge value shown beside the label. */
+  /** Number of dots. */
   count: number;
-  /** Id of the initially active item. */
+  /** Index of the active dot. */
   active?: number;
   /** Accessible label. */
   label?: string;

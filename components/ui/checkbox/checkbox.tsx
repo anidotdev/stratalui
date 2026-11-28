@@ -3,7 +3,7 @@ import './checkbox.css';
 
 export interface Props {
 
-  /** Stable id used by dialog helpers. */
+  /** Id of the native checkbox. */
   id?: string;
   /** Form field name. */
   name?: string;

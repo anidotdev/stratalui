@@ -8,7 +8,7 @@ import SelectChip from '../select-chip/select-chip.tsx';
 
 export interface Props {
 
-  /** Stable id used by dialog helpers. */
+  /** Id of the composer input. */
   id?: string;
   /** Placeholder text. */
   placeholder?: string;

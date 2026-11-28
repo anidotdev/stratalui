@@ -8,7 +8,7 @@ export interface Props {
   shape?: FieldShape;
   /** Column count. */
   cols?: number;
-  /** Native textarea row count. */
+  /** Number of character rows. */
   rows?: number;
   /** Seed for deterministic ASCII output. */
   seed?: number;

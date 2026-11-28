@@ -6,7 +6,7 @@ export interface Props {
 
   /** Accessible label. */
   label: string;
-  /** Stable id used by dialog helpers. */
+  /** Id of the tooltip element. */
   id: string;
   /** Extra CSS classes. */
   className?: string;

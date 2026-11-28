@@ -7,13 +7,21 @@ const root = fileURLToPath(new URL('../..', import.meta.url));
 const registry = JSON.parse(await readFile(path.join(root, 'registry.json'), 'utf8'));
 const outDir = path.join(root, 'docs/generated');
 
+function cleanText(comment) {
+  if (typeof comment === 'string') return comment;
+  if (Array.isArray(comment)) return comment.map((part) => part.text).join(' ');
+  return '';
+}
+
 function cleanComment(node) {
-  const parts = (node.jsDoc ?? []).flatMap((doc) => {
-    if (typeof doc.comment === 'string') return [doc.comment];
-    if (Array.isArray(doc.comment)) return doc.comment.map((part) => part.text);
-    return [];
-  });
+  const parts = (node.jsDoc ?? []).map((doc) => cleanText(doc.comment));
   return parts.join(' ').replace(/\s+/g, ' ').trim();
+}
+
+function deprecatedOf(node) {
+  const tag = (node.jsDoc ?? []).flatMap((doc) => doc.tags ?? [])
+    .find((tag) => tag.tagName.text === 'deprecated');
+  return tag ? cleanText(tag.comment).replace(/\s+/g, ' ').trim() : '';
 }
 
 function findProps(source) {
@@ -39,6 +47,7 @@ function membersOf(declaration, source) {
     type: member.type?.getText(source).replace(/\s+/g, ' ').trim() ?? 'unknown',
     required: !member.questionToken,
     description: cleanComment(member),
+    deprecated: deprecatedOf(member),
   }));
 }
 

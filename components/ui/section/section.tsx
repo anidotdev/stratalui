@@ -3,7 +3,7 @@ import { cn } from '../../../lib/cn';
 
 export interface Props {
 
-  /** Stable id used by dialog helpers. */
+  /** Id of the section element. */
   id?: string;
   /** Uses tighter section padding. */
   tight?: boolean;

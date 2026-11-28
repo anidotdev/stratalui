@@ -3,7 +3,7 @@ import './count-badge.css';
 
 export interface Props {
 
-  /** Controlled value. */
+  /** Badge value. */
   value: number | string;
   /** Uses the orange accent. */
   signal?: boolean;

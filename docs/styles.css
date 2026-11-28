@@ -460,6 +460,13 @@ body {
   overflow-wrap: anywhere;
 }
 
+.docs-deprecated {
+  display: block;
+  margin-block-end: var(--space-1);
+  color: var(--signal-ink);
+  font-size: var(--text-xs);
+}
+
 .docs-toc-title {
   margin-block-end: var(--space-2);
   font-family: var(--font-mono);

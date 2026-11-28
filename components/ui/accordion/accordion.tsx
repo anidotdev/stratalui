@@ -5,9 +5,9 @@ export interface Props {
 
   /** Content items rendered by the component. */
   items: Array<{ question: string; answer: string }>;
-  /** Form field name. */
+  /** Name that groups related details panels. */
   name?: string;
-  /** Controls whether the component is open. */
+  /** Index of the open item, or -1 for none. */
   open?: number;
   /** Extra CSS classes. */
   className?: string;

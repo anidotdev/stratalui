@@ -3,11 +3,11 @@ import './input.css';
 
 export interface Props {
 
-  /** Stable id used by dialog helpers. */
+  /** Id of the native input. */
   id?: string;
   /** Form field name. */
   name?: string;
-  /** Native button type. */
+  /** Native input type. */
   type?: string;
   /** Placeholder text. */
   placeholder?: string;

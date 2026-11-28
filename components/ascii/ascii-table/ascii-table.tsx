@@ -4,13 +4,13 @@ export interface Props {
 
   /** Table column headings. */
   headers: string[];
-  /** Native textarea row count. */
+  /** Table data rows. */
   rows: Array<Array<string | number>>;
   /** Table caption. */
   caption: string;
-  /** Uses tabular numbers. */
+  /** Column indices shown as numbers. */
   numeric?: number[];
-  /** Uses the orange accent. */
+  /** Column index shown in the accent color. */
   signal?: number;
   /** Extra CSS classes. */
   className?: string;

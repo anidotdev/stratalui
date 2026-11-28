@@ -5,7 +5,7 @@ import { rainColumns } from '../../../lib/ascii';
 
 export interface Props {
 
-  /** Badge value shown beside the label. */
+  /** Number of falling columns. */
   count?: number;
   /** Seed for deterministic ASCII output. */
   seed?: number;

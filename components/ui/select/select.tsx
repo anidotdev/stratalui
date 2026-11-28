@@ -4,7 +4,7 @@ import Icon from '../icon/icon.tsx';
 
 export interface Props {
 
-  /** Stable id used by dialog helpers. */
+  /** Id of the native select. */
   id?: string;
   /** Form field name. */
   name?: string;

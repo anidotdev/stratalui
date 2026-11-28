@@ -6,7 +6,7 @@ export interface Props {
 
   /** Accessible label. */
   label?: string;
-  /** Controlled value. */
+  /** Metric value. */
   value?: string;
   /** Decimal part of the metric value. */
   decimal?: string;

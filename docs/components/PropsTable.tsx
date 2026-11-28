@@ -23,7 +23,10 @@ export default function PropsTable({ rows }: Props) {
               <td><code>{row.name}{row.required ? ' *' : ''}</code></td>
               <td><code>{row.type}</code></td>
               <td>{row.default ? <code>{row.default}</code> : <span className="docs-dash">—</span>}</td>
-              <td>{row.description}</td>
+              <td>
+                {row.deprecated && <span className="docs-deprecated">deprecated: {row.deprecated}</span>}
+                {row.description}
+              </td>
             </tr>
           ))}
         </tbody>

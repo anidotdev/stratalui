@@ -9,7 +9,7 @@ export interface Props {
   href?: string;
   /** Control size. */
   size?: 'sm' | 'md' | 'lg';
-  /** Id of the initially active item. */
+  /** Marks the chip as active. */
   active?: boolean;
   /** Shows a status dot. */
   dot?: boolean;

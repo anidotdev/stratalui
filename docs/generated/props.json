@@ -5,20 +5,23 @@
       "type": "Array<{ question: string; answer: string }>",
       "required": true,
       "description": "Content items rendered by the component.",
+      "deprecated": "",
       "default": ""
     },
     {
       "name": "name",
       "type": "string",
       "required": false,
-      "description": "Form field name.",
+      "description": "Name that groups related details panels.",
+      "deprecated": "",
       "default": ""
     },
     {
       "name": "open",
       "type": "number",
       "required": false,
-      "description": "Controls whether the component is open.",
+      "description": "Index of the open item, or -1 for none.",
+      "deprecated": "",
       "default": "-1"
     },
     {
@@ -26,6 +29,7 @@
       "type": "string",
       "required": false,
       "description": "Extra CSS classes.",
+      "deprecated": "",
       "default": "''"
     }
   ],
@@ -35,6 +39,7 @@
       "type": "string",
       "required": false,
       "description": "Image source URL.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -42,6 +47,7 @@
       "type": "string",
       "required": false,
       "description": "Alternative text.",
+      "deprecated": "",
       "default": "''"
     },
     {
@@ -49,6 +55,7 @@
       "type": "string",
       "required": false,
       "description": "Fallback initials.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -56,6 +63,7 @@
       "type": "number",
       "required": false,
       "description": "Control size.",
+      "deprecated": "",
       "default": "32"
     },
     {
@@ -63,6 +71,7 @@
       "type": "boolean",
       "required": false,
       "description": "Uses the orange accent.",
+      "deprecated": "",
       "default": "false"
     },
     {
@@ -70,6 +79,7 @@
       "type": "string",
       "required": false,
       "description": "Extra CSS classes.",
+      "deprecated": "",
       "default": "''"
     },
     {
@@ -77,6 +87,7 @@
       "type": "ReactNode",
       "required": false,
       "description": "Content rendered inside the component.",
+      "deprecated": "",
       "default": ""
     }
   ],
@@ -86,6 +97,7 @@
       "type": "'primary' | 'secondary' | 'inverted' | 'ghost'",
       "required": false,
       "description": "Visual style.",
+      "deprecated": "",
       "default": "'secondary'"
     },
     {
@@ -93,6 +105,7 @@
       "type": "'sm' | 'md' | 'lg'",
       "required": false,
       "description": "Control size.",
+      "deprecated": "",
       "default": "'md'"
     },
     {
@@ -100,6 +113,7 @@
       "type": "string",
       "required": false,
       "description": "Link destination.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -107,6 +121,7 @@
       "type": "string",
       "required": false,
       "description": "Icon name from the library icon set.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -114,6 +129,7 @@
       "type": "string",
       "required": false,
       "description": "Icon name shown after the label.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -121,6 +137,7 @@
       "type": "number | string",
       "required": false,
       "description": "Badge value shown beside the label.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -128,6 +145,7 @@
       "type": "boolean",
       "required": false,
       "description": "Shows a loading state.",
+      "deprecated": "",
       "default": "false"
     },
     {
@@ -135,6 +153,7 @@
       "type": "boolean",
       "required": false,
       "description": "Blocks interaction.",
+      "deprecated": "",
       "default": "false"
     },
     {
@@ -142,6 +161,7 @@
       "type": "boolean",
       "required": false,
       "description": "Shows only the icon and hides the label visually.",
+      "deprecated": "",
       "default": "false"
     },
     {
@@ -149,6 +169,7 @@
       "type": "boolean",
       "required": false,
       "description": "Stretches the control to the available width.",
+      "deprecated": "",
       "default": "false"
     },
     {
@@ -156,6 +177,7 @@
       "type": "'button' | 'submit' | 'reset'",
       "required": false,
       "description": "Native button type.",
+      "deprecated": "",
       "default": "'button'"
     },
     {
@@ -163,6 +185,7 @@
       "type": "string",
       "required": false,
       "description": "Accessible name for icon-only controls.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -170,6 +193,7 @@
       "type": "string",
       "required": false,
       "description": "Extra CSS classes.",
+      "deprecated": "",
       "default": "''"
     },
     {
@@ -177,6 +201,7 @@
       "type": "ReactNode",
       "required": false,
       "description": "Content rendered inside the component.",
+      "deprecated": "",
       "default": ""
     }
   ],
@@ -186,6 +211,7 @@
       "type": "'attached' | 'segmented' | 'split' | 'pair'",
       "required": false,
       "description": "Visual style.",
+      "deprecated": "",
       "default": "'attached'"
     },
     {
@@ -193,6 +219,7 @@
       "type": "string",
       "required": false,
       "description": "Accessible label.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -200,6 +227,7 @@
       "type": "string",
       "required": false,
       "description": "Extra CSS classes.",
+      "deprecated": "",
       "default": "''"
     },
     {
@@ -207,6 +235,7 @@
       "type": "ReactNode",
       "required": false,
       "description": "Content rendered inside the component.",
+      "deprecated": "",
       "default": ""
     }
   ],
@@ -215,7 +244,8 @@
       "name": "id",
       "type": "string",
       "required": false,
-      "description": "Stable id used by dialog helpers.",
+      "description": "Id of the native checkbox.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -223,6 +253,7 @@
       "type": "string",
       "required": false,
       "description": "Form field name.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -230,6 +261,7 @@
       "type": "string",
       "required": false,
       "description": "Accessible label.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -237,6 +269,7 @@
       "type": "boolean",
       "required": false,
       "description": "Controlled checked state.",
+      "deprecated": "",
       "default": "false"
     },
     {
@@ -244,6 +277,7 @@
       "type": "boolean",
       "required": false,
       "description": "Blocks interaction.",
+      "deprecated": "",
       "default": "false"
     },
     {
@@ -251,6 +285,7 @@
       "type": "string",
       "required": false,
       "description": "Controlled value.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -258,6 +293,7 @@
       "type": "ReactNode",
       "required": false,
       "description": "Content rendered inside the component.",
+      "deprecated": "",
       "default": ""
     }
   ],
@@ -267,6 +303,7 @@
       "type": "string",
       "required": false,
       "description": "Link destination.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -274,13 +311,15 @@
       "type": "'sm' | 'md' | 'lg'",
       "required": false,
       "description": "Control size.",
+      "deprecated": "",
       "default": "'md'"
     },
     {
       "name": "active",
       "type": "boolean",
       "required": false,
-      "description": "Id of the initially active item.",
+      "description": "Marks the chip as active.",
+      "deprecated": "",
       "default": "false"
     },
     {
@@ -288,6 +327,7 @@
       "type": "boolean",
       "required": false,
       "description": "Shows a status dot.",
+      "deprecated": "",
       "default": "false"
     },
     {
@@ -295,6 +335,7 @@
       "type": "boolean",
       "required": false,
       "description": "Allows the chip to be clicked.",
+      "deprecated": "",
       "default": "false"
     },
     {
@@ -302,6 +343,7 @@
       "type": "string",
       "required": false,
       "description": "Extra CSS classes.",
+      "deprecated": "",
       "default": "''"
     },
     {
@@ -309,6 +351,7 @@
       "type": "ReactNode",
       "required": false,
       "description": "Content rendered inside the component.",
+      "deprecated": "",
       "default": ""
     }
   ],
@@ -317,7 +360,8 @@
       "name": "id",
       "type": "string",
       "required": true,
-      "description": "Stable id used by dialog helpers.",
+      "description": "Id of the dialog element.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -325,6 +369,7 @@
       "type": "string",
       "required": false,
       "description": "Placeholder text.",
+      "deprecated": "",
       "default": "'type to filter...'"
     },
     {
@@ -332,6 +377,7 @@
       "type": "string",
       "required": false,
       "description": "Extra CSS classes.",
+      "deprecated": "",
       "default": "''"
     },
     {
@@ -339,6 +385,7 @@
       "type": "boolean",
       "required": false,
       "description": "Controls whether the component is open.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -346,6 +393,7 @@
       "type": "(open: boolean) => void",
       "required": false,
       "description": "Called when the open state changes.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -353,6 +401,7 @@
       "type": "string",
       "required": false,
       "description": "Controlled search text.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -360,6 +409,7 @@
       "type": "(query: string) => void",
       "required": false,
       "description": "Called when the search text changes.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -367,6 +417,7 @@
       "type": "PaletteFilter",
       "required": false,
       "description": "Custom matcher for search results.",
+      "deprecated": "",
       "default": "defaultFilter"
     },
     {
@@ -374,6 +425,7 @@
       "type": "ReactNode",
       "required": false,
       "description": "Content rendered inside the component.",
+      "deprecated": "",
       "default": ""
     }
   ],
@@ -382,7 +434,8 @@
       "name": "id",
       "type": "string",
       "required": false,
-      "description": "Stable id used by dialog helpers.",
+      "description": "Id of the composer input.",
+      "deprecated": "",
       "default": "'composer'"
     },
     {
@@ -390,6 +443,7 @@
       "type": "string",
       "required": false,
       "description": "Placeholder text.",
+      "deprecated": "",
       "default": "'request a topic, a model, a paper...'"
     },
     {
@@ -397,6 +451,7 @@
       "type": "string[]",
       "required": false,
       "description": "Deprecated suggestions list. The composer ignores it.",
+      "deprecated": "No longer used; kept so existing consumers still typecheck.",
       "default": ""
     },
     {
@@ -404,6 +459,7 @@
       "type": "ReactNode",
       "required": false,
       "description": "Content rendered inside the component.",
+      "deprecated": "",
       "default": ""
     }
   ],
@@ -413,6 +469,7 @@
       "type": "boolean",
       "required": false,
       "description": "Uses the narrow container width.",
+      "deprecated": "",
       "default": "false"
     },
     {
@@ -420,6 +477,7 @@
       "type": "boolean",
       "required": false,
       "description": "Uses the wide container width.",
+      "deprecated": "",
       "default": "false"
     },
     {
@@ -427,6 +485,7 @@
       "type": "string",
       "required": false,
       "description": "Extra CSS classes.",
+      "deprecated": "",
       "default": "''"
     },
     {
@@ -434,6 +493,7 @@
       "type": "ReactNode",
       "required": false,
       "description": "Content rendered inside the component.",
+      "deprecated": "",
       "default": ""
     }
   ],
@@ -442,7 +502,8 @@
       "name": "value",
       "type": "number | string",
       "required": true,
-      "description": "Controlled value.",
+      "description": "Badge value.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -450,6 +511,7 @@
       "type": "boolean",
       "required": false,
       "description": "Uses the orange accent.",
+      "deprecated": "",
       "default": "false"
     },
     {
@@ -457,6 +519,7 @@
       "type": "string",
       "required": false,
       "description": "Accessible label.",
+      "deprecated": "",
       "default": ""
     }
   ],
@@ -466,6 +529,7 @@
       "type": "'solid' | 'dashed' | 'labeled'",
       "required": false,
       "description": "Visual style.",
+      "deprecated": "",
       "default": "'solid'"
     },
     {
@@ -473,6 +537,7 @@
       "type": "string",
       "required": false,
       "description": "Accessible label.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -480,6 +545,7 @@
       "type": "string",
       "required": false,
       "description": "Extra CSS classes.",
+      "deprecated": "",
       "default": "''"
     }
   ],
@@ -489,6 +555,7 @@
       "type": "string",
       "required": true,
       "description": "Accessible label.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -496,6 +563,7 @@
       "type": "string",
       "required": false,
       "description": "Icon name from the library icon set.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -503,6 +571,7 @@
       "type": "string",
       "required": false,
       "description": "Extra CSS classes.",
+      "deprecated": "",
       "default": "''"
     }
   ],
@@ -512,6 +581,7 @@
       "type": "string",
       "required": false,
       "description": "Accessible label.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -519,6 +589,7 @@
       "type": "string",
       "required": false,
       "description": "Id of the form field it labels.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -526,6 +597,7 @@
       "type": "string",
       "required": false,
       "description": "Supporting text below the label.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -533,6 +605,7 @@
       "type": "string",
       "required": false,
       "description": "Error text shown below the field.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -540,6 +613,7 @@
       "type": "boolean",
       "required": false,
       "description": "Marks the field as optional.",
+      "deprecated": "",
       "default": "false"
     },
     {
@@ -547,6 +621,7 @@
       "type": "string",
       "required": false,
       "description": "Extra CSS classes.",
+      "deprecated": "",
       "default": "''"
     },
     {
@@ -554,6 +629,7 @@
       "type": "ReactNode",
       "required": false,
       "description": "Content rendered inside the component.",
+      "deprecated": "",
       "default": ""
     }
   ],
@@ -562,7 +638,8 @@
       "name": "name",
       "type": "string",
       "required": true,
-      "description": "Form field name.",
+      "description": "Icon name from the library icon set.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -570,6 +647,7 @@
       "type": "number",
       "required": false,
       "description": "Control size.",
+      "deprecated": "",
       "default": "16"
     },
     {
@@ -577,6 +655,7 @@
       "type": "number",
       "required": false,
       "description": "Icon stroke width.",
+      "deprecated": "",
       "default": "1.5"
     },
     {
@@ -584,6 +663,7 @@
       "type": "string",
       "required": false,
       "description": "Extra CSS classes.",
+      "deprecated": "",
       "default": "''"
     }
   ],
@@ -592,7 +672,8 @@
       "name": "id",
       "type": "string",
       "required": false,
-      "description": "Stable id used by dialog helpers.",
+      "description": "Id of the native input.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -600,13 +681,15 @@
       "type": "string",
       "required": false,
       "description": "Form field name.",
+      "deprecated": "",
       "default": ""
     },
     {
       "name": "type",
       "type": "string",
       "required": false,
-      "description": "Native button type.",
+      "description": "Native input type.",
+      "deprecated": "",
       "default": "'text'"
     },
     {
@@ -614,6 +697,7 @@
       "type": "string",
       "required": false,
       "description": "Placeholder text.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -621,6 +705,7 @@
       "type": "string",
       "required": false,
       "description": "Controlled value.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -628,6 +713,7 @@
       "type": "boolean",
       "required": false,
       "description": "Blocks interaction.",
+      "deprecated": "",
       "default": "false"
     },
     {
@@ -635,6 +721,7 @@
       "type": "boolean",
       "required": false,
       "description": "Applies invalid styling.",
+      "deprecated": "",
       "default": "false"
     },
     {
@@ -642,6 +729,7 @@
       "type": "string",
       "required": false,
       "description": "Id of the element that describes the input.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -649,6 +737,7 @@
       "type": "string",
       "required": false,
       "description": "Native autocomplete value.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -656,6 +745,7 @@
       "type": "string",
       "required": false,
       "description": "Extra CSS classes.",
+      "deprecated": "",
       "default": "''"
     }
   ],
@@ -665,6 +755,7 @@
       "type": "string",
       "required": false,
       "description": "Extra CSS classes.",
+      "deprecated": "",
       "default": "''"
     },
     {
@@ -672,6 +763,7 @@
       "type": "ReactNode",
       "required": false,
       "description": "Content rendered inside the component.",
+      "deprecated": "",
       "default": ""
     }
   ],
@@ -681,6 +773,7 @@
       "type": "string",
       "required": false,
       "description": "Icon name from the library icon set.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -688,6 +781,7 @@
       "type": "string",
       "required": false,
       "description": "Accessible label.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -695,6 +789,7 @@
       "type": "string",
       "required": false,
       "description": "Supporting text below the label.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -702,6 +797,7 @@
       "type": "string",
       "required": false,
       "description": "Keyboard shortcut text.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -709,6 +805,7 @@
       "type": "string | string[]",
       "required": false,
       "description": "Extra search words.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -716,6 +813,7 @@
       "type": "string",
       "required": false,
       "description": "Link destination.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -723,6 +821,7 @@
       "type": "boolean",
       "required": false,
       "description": "Blocks interaction.",
+      "deprecated": "",
       "default": "false"
     },
     {
@@ -730,6 +829,7 @@
       "type": "ReactNode",
       "required": false,
       "description": "Content rendered inside the component.",
+      "deprecated": "",
       "default": ""
     }
   ],
@@ -739,6 +839,7 @@
       "type": "string",
       "required": true,
       "description": "Stable id used by dialog helpers.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -746,6 +847,7 @@
       "type": "string",
       "required": true,
       "description": "Title text.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -753,6 +855,7 @@
       "type": "string",
       "required": false,
       "description": "Supporting text.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -760,6 +863,7 @@
       "type": "string",
       "required": false,
       "description": "Extra CSS classes.",
+      "deprecated": "",
       "default": "''"
     },
     {
@@ -767,6 +871,7 @@
       "type": "boolean",
       "required": false,
       "description": "Controls whether the component is open.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -774,6 +879,7 @@
       "type": "(open: boolean) => void",
       "required": false,
       "description": "Called when the open state changes.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -781,6 +887,7 @@
       "type": "ReactNode",
       "required": false,
       "description": "Content rendered inside the component.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -788,6 +895,7 @@
       "type": "ReactNode",
       "required": false,
       "description": "Footer content.",
+      "deprecated": "",
       "default": ""
     }
   ],
@@ -797,6 +905,7 @@
       "type": "'start' | 'end' | 'center'",
       "required": false,
       "description": "Popover alignment.",
+      "deprecated": "",
       "default": "'start'"
     },
     {
@@ -804,6 +913,7 @@
       "type": "string",
       "required": false,
       "description": "Accessible label.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -811,6 +921,7 @@
       "type": "string",
       "required": false,
       "description": "Extra CSS classes.",
+      "deprecated": "",
       "default": "''"
     },
     {
@@ -818,6 +929,7 @@
       "type": "string",
       "required": false,
       "description": "Extra classes for the popover panel.",
+      "deprecated": "",
       "default": "''"
     },
     {
@@ -825,6 +937,7 @@
       "type": "boolean",
       "required": false,
       "description": "Controls whether the component is open.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -832,6 +945,7 @@
       "type": "(open: boolean) => void",
       "required": false,
       "description": "Called when the open state changes.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -839,6 +953,7 @@
       "type": "ReactNode",
       "required": false,
       "description": "Content rendered inside the component.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -846,6 +961,7 @@
       "type": "ReactNode",
       "required": false,
       "description": "Element that opens the popover.",
+      "deprecated": "",
       "default": ""
     }
   ],
@@ -854,7 +970,8 @@
       "name": "id",
       "type": "string",
       "required": false,
-      "description": "Stable id used by dialog helpers.",
+      "description": "Id of the section element.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -862,6 +979,7 @@
       "type": "boolean",
       "required": false,
       "description": "Uses tighter section padding.",
+      "deprecated": "",
       "default": "false"
     },
     {
@@ -869,6 +987,7 @@
       "type": "string",
       "required": false,
       "description": "Extra CSS classes.",
+      "deprecated": "",
       "default": "''"
     },
     {
@@ -876,6 +995,7 @@
       "type": "ReactNode",
       "required": false,
       "description": "Content rendered inside the component.",
+      "deprecated": "",
       "default": ""
     }
   ],
@@ -885,6 +1005,7 @@
       "type": "Option[]",
       "required": true,
       "description": "Options shown in the menu.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -892,6 +1013,7 @@
       "type": "string",
       "required": false,
       "description": "Controlled value.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -899,6 +1021,7 @@
       "type": "string",
       "required": false,
       "description": "Initial value when uncontrolled.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -906,6 +1029,7 @@
       "type": "(value: string) => void",
       "required": false,
       "description": "Called when the value changes.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -913,6 +1037,7 @@
       "type": "string",
       "required": false,
       "description": "Label for the menu group.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -920,6 +1045,7 @@
       "type": "string",
       "required": false,
       "description": "Accessible label.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -927,6 +1053,7 @@
       "type": "string",
       "required": false,
       "description": "Label shown before a selection.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -934,6 +1061,7 @@
       "type": "string",
       "required": false,
       "description": "Icon name from the library icon set.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -941,6 +1069,7 @@
       "type": "'start' | 'end' | 'center'",
       "required": false,
       "description": "Popover alignment.",
+      "deprecated": "",
       "default": "'start'"
     }
   ],
@@ -950,6 +1079,7 @@
       "type": "string",
       "required": true,
       "description": "Form field name.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -957,6 +1087,7 @@
       "type": "string",
       "required": false,
       "description": "Accessible label.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -964,6 +1095,7 @@
       "type": "Array<{ value: string; label: string }>",
       "required": true,
       "description": "Options shown in the menu.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -971,6 +1103,7 @@
       "type": "string",
       "required": false,
       "description": "Controlled value.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -978,6 +1111,7 @@
       "type": "string",
       "required": false,
       "description": "Extra CSS classes.",
+      "deprecated": "",
       "default": "''"
     }
   ],
@@ -986,7 +1120,8 @@
       "name": "id",
       "type": "string",
       "required": false,
-      "description": "Stable id used by dialog helpers.",
+      "description": "Id of the native select.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -994,6 +1129,7 @@
       "type": "string",
       "required": false,
       "description": "Form field name.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -1001,6 +1137,7 @@
       "type": "Array<{ value: string; label: string }>",
       "required": true,
       "description": "Options shown in the menu.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -1008,6 +1145,7 @@
       "type": "string",
       "required": false,
       "description": "Controlled value.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -1015,6 +1153,7 @@
       "type": "boolean",
       "required": false,
       "description": "Blocks interaction.",
+      "deprecated": "",
       "default": "false"
     },
     {
@@ -1022,6 +1161,7 @@
       "type": "boolean",
       "required": false,
       "description": "Applies invalid styling.",
+      "deprecated": "",
       "default": "false"
     },
     {
@@ -1029,6 +1169,7 @@
       "type": "string",
       "required": false,
       "description": "Id of the element that describes the input.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -1036,6 +1177,7 @@
       "type": "string",
       "required": false,
       "description": "Extra CSS classes.",
+      "deprecated": "",
       "default": "''"
     }
   ],
@@ -1045,6 +1187,7 @@
       "type": "'text' | 'circle' | 'card'",
       "required": false,
       "description": "Visual style.",
+      "deprecated": "",
       "default": "'text'"
     },
     {
@@ -1052,6 +1195,7 @@
       "type": "string",
       "required": false,
       "description": "Width value.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -1059,6 +1203,7 @@
       "type": "string",
       "required": false,
       "description": "Height value.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -1066,6 +1211,7 @@
       "type": "string",
       "required": false,
       "description": "Extra CSS classes.",
+      "deprecated": "",
       "default": "''"
     }
   ],
@@ -1075,6 +1221,7 @@
       "type": "boolean",
       "required": false,
       "description": "Uses the dark surface treatment.",
+      "deprecated": "",
       "default": "false"
     },
     {
@@ -1082,6 +1229,7 @@
       "type": "string",
       "required": false,
       "description": "Extra CSS classes.",
+      "deprecated": "",
       "default": "''"
     },
     {
@@ -1089,6 +1237,7 @@
       "type": "ReactNode",
       "required": false,
       "description": "Content rendered inside the component.",
+      "deprecated": "",
       "default": ""
     }
   ],
@@ -1097,7 +1246,8 @@
       "name": "id",
       "type": "string",
       "required": false,
-      "description": "Stable id used by dialog helpers.",
+      "description": "Id of the native switch.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -1105,6 +1255,7 @@
       "type": "string",
       "required": false,
       "description": "Form field name.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -1112,6 +1263,7 @@
       "type": "string",
       "required": false,
       "description": "Accessible label.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -1119,6 +1271,7 @@
       "type": "boolean",
       "required": false,
       "description": "Controlled checked state.",
+      "deprecated": "",
       "default": "false"
     },
     {
@@ -1126,6 +1279,7 @@
       "type": "boolean",
       "required": false,
       "description": "Blocks interaction.",
+      "deprecated": "",
       "default": "false"
     },
     {
@@ -1133,6 +1287,7 @@
       "type": "string",
       "required": false,
       "description": "Controlled value.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -1140,6 +1295,7 @@
       "type": "ReactNode",
       "required": false,
       "description": "Content rendered inside the component.",
+      "deprecated": "",
       "default": ""
     }
   ],
@@ -1149,6 +1305,7 @@
       "type": "Array<{ id: string; label: string }>",
       "required": true,
       "description": "Tab ids and labels.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -1156,6 +1313,7 @@
       "type": "string",
       "required": false,
       "description": "Id of the initially active item.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -1163,6 +1321,7 @@
       "type": "string",
       "required": false,
       "description": "Accessible label.",
+      "deprecated": "",
       "default": "'sections'"
     },
     {
@@ -1170,6 +1329,7 @@
       "type": "string",
       "required": false,
       "description": "Extra CSS classes.",
+      "deprecated": "",
       "default": "''"
     },
     {
@@ -1177,6 +1337,7 @@
       "type": "ReactNode",
       "required": false,
       "description": "Content rendered inside the component.",
+      "deprecated": "",
       "default": ""
     }
   ],
@@ -1185,7 +1346,8 @@
       "name": "id",
       "type": "string",
       "required": false,
-      "description": "Stable id used by dialog helpers.",
+      "description": "Id of the native textarea.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -1193,6 +1355,7 @@
       "type": "string",
       "required": false,
       "description": "Form field name.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -1200,6 +1363,7 @@
       "type": "string",
       "required": false,
       "description": "Placeholder text.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -1207,6 +1371,7 @@
       "type": "string",
       "required": false,
       "description": "Controlled value.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -1214,6 +1379,7 @@
       "type": "boolean",
       "required": false,
       "description": "Blocks interaction.",
+      "deprecated": "",
       "default": "false"
     },
     {
@@ -1221,6 +1387,7 @@
       "type": "boolean",
       "required": false,
       "description": "Applies invalid styling.",
+      "deprecated": "",
       "default": "false"
     },
     {
@@ -1228,6 +1395,7 @@
       "type": "string",
       "required": false,
       "description": "Id of the element that describes the input.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -1235,6 +1403,7 @@
       "type": "number",
       "required": false,
       "description": "Native textarea row count.",
+      "deprecated": "",
       "default": "4"
     },
     {
@@ -1242,6 +1411,7 @@
       "type": "string",
       "required": false,
       "description": "Extra CSS classes.",
+      "deprecated": "",
       "default": "''"
     }
   ],
@@ -1251,6 +1421,7 @@
       "type": "string",
       "required": true,
       "description": "Title text.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -1258,6 +1429,7 @@
       "type": "string",
       "required": false,
       "description": "Supporting text.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -1265,6 +1437,7 @@
       "type": "string",
       "required": false,
       "description": "Extra CSS classes.",
+      "deprecated": "",
       "default": "''"
     },
     {
@@ -1272,6 +1445,7 @@
       "type": "boolean",
       "required": false,
       "description": "Marks a toast as leaving.",
+      "deprecated": "",
       "default": "false"
     },
     {
@@ -1279,6 +1453,7 @@
       "type": "() => void",
       "required": false,
       "description": "Called when the toast is dismissed.",
+      "deprecated": "",
       "default": ""
     }
   ],
@@ -1288,13 +1463,15 @@
       "type": "string",
       "required": true,
       "description": "Accessible label.",
+      "deprecated": "",
       "default": ""
     },
     {
       "name": "id",
       "type": "string",
       "required": true,
-      "description": "Stable id used by dialog helpers.",
+      "description": "Id of the tooltip element.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -1302,6 +1479,7 @@
       "type": "string",
       "required": false,
       "description": "Extra CSS classes.",
+      "deprecated": "",
       "default": "''"
     },
     {
@@ -1309,6 +1487,7 @@
       "type": "ReactNode",
       "required": false,
       "description": "Content rendered inside the component.",
+      "deprecated": "",
       "default": ""
     }
   ],
@@ -1318,6 +1497,7 @@
       "type": "string",
       "required": false,
       "description": "Extra CSS classes.",
+      "deprecated": "",
       "default": "''"
     },
     {
@@ -1325,6 +1505,7 @@
       "type": "ReactNode",
       "required": false,
       "description": "Content rendered inside the component.",
+      "deprecated": "",
       "default": ""
     }
   ],
@@ -1334,6 +1515,7 @@
       "type": "string",
       "required": false,
       "description": "Link destination.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -1341,6 +1523,7 @@
       "type": "string",
       "required": false,
       "description": "ASCII glyph shown in the card.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -1348,6 +1531,7 @@
       "type": "string",
       "required": false,
       "description": "Small label above the title.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -1355,6 +1539,7 @@
       "type": "string",
       "required": true,
       "description": "Title text.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -1362,6 +1547,7 @@
       "type": "string",
       "required": false,
       "description": "Short body text.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -1369,6 +1555,7 @@
       "type": "string[]",
       "required": false,
       "description": "Tag labels.",
+      "deprecated": "",
       "default": "[]"
     },
     {
@@ -1376,6 +1563,7 @@
       "type": "string",
       "required": false,
       "description": "Metadata line.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -1383,6 +1571,7 @@
       "type": "string",
       "required": false,
       "description": "Small badge label.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -1390,6 +1579,7 @@
       "type": "string",
       "required": false,
       "description": "Extra CSS classes.",
+      "deprecated": "",
       "default": "''"
     }
   ],
@@ -1399,6 +1589,7 @@
       "type": "string",
       "required": false,
       "description": "Small label above the title.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -1406,6 +1597,7 @@
       "type": "string",
       "required": true,
       "description": "Title text.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -1413,6 +1605,7 @@
       "type": "string",
       "required": false,
       "description": "Main card content.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -1420,6 +1613,7 @@
       "type": "string",
       "required": false,
       "description": "Extra CSS classes.",
+      "deprecated": "",
       "default": "''"
     },
     {
@@ -1427,6 +1621,7 @@
       "type": "ReactNode",
       "required": false,
       "description": "Content rendered inside the component.",
+      "deprecated": "",
       "default": ""
     }
   ],
@@ -1436,13 +1631,15 @@
       "type": "string",
       "required": false,
       "description": "Accessible label.",
+      "deprecated": "",
       "default": ""
     },
     {
       "name": "value",
       "type": "string",
       "required": false,
-      "description": "Controlled value.",
+      "description": "Metric value.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -1450,6 +1647,7 @@
       "type": "string",
       "required": false,
       "description": "Decimal part of the metric value.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -1457,6 +1655,7 @@
       "type": "string",
       "required": false,
       "description": "Extra CSS classes.",
+      "deprecated": "",
       "default": "''"
     },
     {
@@ -1464,6 +1663,7 @@
       "type": "ReactNode",
       "required": false,
       "description": "Content rendered inside the component.",
+      "deprecated": "",
       "default": ""
     }
   ],
@@ -1472,14 +1672,16 @@
       "name": "count",
       "type": "number",
       "required": true,
-      "description": "Badge value shown beside the label.",
+      "description": "Number of dots.",
+      "deprecated": "",
       "default": ""
     },
     {
       "name": "active",
       "type": "number",
       "required": false,
-      "description": "Id of the initially active item.",
+      "description": "Index of the active dot.",
+      "deprecated": "",
       "default": "0"
     },
     {
@@ -1487,6 +1689,7 @@
       "type": "string",
       "required": false,
       "description": "Accessible label.",
+      "deprecated": "",
       "default": "'card position'"
     }
   ],
@@ -1496,13 +1699,15 @@
       "type": "string",
       "required": true,
       "description": "Accessible label.",
+      "deprecated": "",
       "default": ""
     },
     {
       "name": "value",
       "type": "string",
       "required": true,
-      "description": "Controlled value.",
+      "description": "Metric value.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -1510,6 +1715,7 @@
       "type": "string",
       "required": false,
       "description": "Decimal part of the metric value.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -1517,6 +1723,7 @@
       "type": "string",
       "required": false,
       "description": "Change shown beside the value.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -1524,6 +1731,7 @@
       "type": "number[]",
       "required": false,
       "description": "Values used to draw the trend.",
+      "deprecated": "",
       "default": "[]"
     },
     {
@@ -1531,6 +1739,7 @@
       "type": "string",
       "required": false,
       "description": "Supporting text.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -1538,6 +1747,7 @@
       "type": "number",
       "required": false,
       "description": "Width of the sparkline.",
+      "deprecated": "",
       "default": "28"
     }
   ],
@@ -1547,6 +1757,7 @@
       "type": "string",
       "required": true,
       "description": "Seed for deterministic ASCII output.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -1554,6 +1765,7 @@
       "type": "number",
       "required": false,
       "description": "Control size.",
+      "deprecated": "",
       "default": "9"
     },
     {
@@ -1561,6 +1773,7 @@
       "type": "string",
       "required": false,
       "description": "Accessible label.",
+      "deprecated": "",
       "default": "'generated avatar'"
     },
     {
@@ -1568,6 +1781,7 @@
       "type": "string",
       "required": false,
       "description": "Extra CSS classes.",
+      "deprecated": "",
       "default": "''"
     }
   ],
@@ -1577,6 +1791,7 @@
       "type": "Array<{ label: string; value: number }>",
       "required": true,
       "description": "Content items rendered by the component.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -1584,6 +1799,7 @@
       "type": "number",
       "required": false,
       "description": "Maximum value.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -1591,6 +1807,7 @@
       "type": "number",
       "required": false,
       "description": "Width value.",
+      "deprecated": "",
       "default": "20"
     },
     {
@@ -1598,6 +1815,7 @@
       "type": "string",
       "required": false,
       "description": "Unit shown after the value.",
+      "deprecated": "",
       "default": "''"
     },
     {
@@ -1605,6 +1823,7 @@
       "type": "string",
       "required": false,
       "description": "Accessible label.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -1612,6 +1831,7 @@
       "type": "string",
       "required": false,
       "description": "Extra CSS classes.",
+      "deprecated": "",
       "default": "''"
     }
   ],
@@ -1621,6 +1841,7 @@
       "type": "string",
       "required": false,
       "description": "Title text.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -1628,6 +1849,7 @@
       "type": "string",
       "required": false,
       "description": "Extra CSS classes.",
+      "deprecated": "",
       "default": "''"
     },
     {
@@ -1635,6 +1857,7 @@
       "type": "ReactNode",
       "required": false,
       "description": "Content rendered inside the component.",
+      "deprecated": "",
       "default": ""
     }
   ],
@@ -1644,6 +1867,7 @@
       "type": "string",
       "required": false,
       "description": "Extra CSS classes.",
+      "deprecated": "",
       "default": "''"
     },
     {
@@ -1651,6 +1875,7 @@
       "type": "ReactNode",
       "required": false,
       "description": "Content rendered inside the component.",
+      "deprecated": "",
       "default": ""
     }
   ],
@@ -1660,6 +1885,7 @@
       "type": "DiagramPreset",
       "required": false,
       "description": "Named ASCII preset.",
+      "deprecated": "",
       "default": "'mlp'"
     },
     {
@@ -1667,6 +1893,7 @@
       "type": "string",
       "required": true,
       "description": "Accessible label.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -1674,6 +1901,7 @@
       "type": "string",
       "required": false,
       "description": "Extra CSS classes.",
+      "deprecated": "",
       "default": "''"
     }
   ],
@@ -1683,6 +1911,7 @@
       "type": "'line' | 'double' | 'dot' | 'density' | 'labeled'",
       "required": false,
       "description": "Visual style.",
+      "deprecated": "",
       "default": "'line'"
     },
     {
@@ -1690,6 +1919,7 @@
       "type": "string",
       "required": false,
       "description": "Accessible label.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -1697,6 +1927,7 @@
       "type": "boolean",
       "required": false,
       "description": "Uses a stronger treatment.",
+      "deprecated": "",
       "default": "false"
     },
     {
@@ -1704,6 +1935,7 @@
       "type": "string",
       "required": false,
       "description": "Extra CSS classes.",
+      "deprecated": "",
       "default": "''"
     }
   ],
@@ -1713,6 +1945,7 @@
       "type": "FieldShape",
       "required": false,
       "description": "ASCII border shape.",
+      "deprecated": "",
       "default": "'descent'"
     },
     {
@@ -1720,13 +1953,15 @@
       "type": "number",
       "required": false,
       "description": "Column count.",
+      "deprecated": "",
       "default": "64"
     },
     {
       "name": "rows",
       "type": "number",
       "required": false,
-      "description": "Native textarea row count.",
+      "description": "Number of character rows.",
+      "deprecated": "",
       "default": "20"
     },
     {
@@ -1734,6 +1969,7 @@
       "type": "number",
       "required": false,
       "description": "Seed for deterministic ASCII output.",
+      "deprecated": "",
       "default": "7"
     },
     {
@@ -1741,6 +1977,7 @@
       "type": "string",
       "required": false,
       "description": "Accessible label.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -1748,6 +1985,7 @@
       "type": "string",
       "required": false,
       "description": "Extra CSS classes.",
+      "deprecated": "",
       "default": "''"
     }
   ],
@@ -1757,6 +1995,7 @@
       "type": "number",
       "required": true,
       "description": "Controlled value.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -1764,6 +2003,7 @@
       "type": "number",
       "required": false,
       "description": "Width value.",
+      "deprecated": "",
       "default": "24"
     },
     {
@@ -1771,6 +2011,7 @@
       "type": "string",
       "required": true,
       "description": "Accessible label.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -1778,6 +2019,7 @@
       "type": "string",
       "required": false,
       "description": "Left metadata text.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -1785,6 +2027,7 @@
       "type": "string",
       "required": false,
       "description": "Right metadata text.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -1792,6 +2035,7 @@
       "type": "string",
       "required": false,
       "description": "Extra CSS classes.",
+      "deprecated": "",
       "default": "''"
     }
   ],
@@ -1800,7 +2044,8 @@
       "name": "count",
       "type": "number",
       "required": false,
-      "description": "Badge value shown beside the label.",
+      "description": "Number of falling columns.",
+      "deprecated": "",
       "default": "30"
     },
     {
@@ -1808,6 +2053,7 @@
       "type": "number",
       "required": false,
       "description": "Seed for deterministic ASCII output.",
+      "deprecated": "",
       "default": "3"
     },
     {
@@ -1815,6 +2061,7 @@
       "type": "number",
       "required": false,
       "description": "Height value.",
+      "deprecated": "",
       "default": "96"
     },
     {
@@ -1822,6 +2069,7 @@
       "type": "string",
       "required": false,
       "description": "Extra CSS classes.",
+      "deprecated": "",
       "default": "''"
     }
   ],
@@ -1831,6 +2079,7 @@
       "type": "number[]",
       "required": true,
       "description": "Values used to draw the trend.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -1838,6 +2087,7 @@
       "type": "number",
       "required": false,
       "description": "Width value.",
+      "deprecated": "",
       "default": "30"
     },
     {
@@ -1845,6 +2095,7 @@
       "type": "string",
       "required": false,
       "description": "Accessible label.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -1852,6 +2103,7 @@
       "type": "'sm' | 'md'",
       "required": false,
       "description": "Control size.",
+      "deprecated": "",
       "default": "'md'"
     },
     {
@@ -1859,6 +2111,7 @@
       "type": "string",
       "required": false,
       "description": "Extra CSS classes.",
+      "deprecated": "",
       "default": "''"
     }
   ],
@@ -1868,6 +2121,7 @@
       "type": "string",
       "required": false,
       "description": "Accessible label.",
+      "deprecated": "",
       "default": "'loading'"
     },
     {
@@ -1875,6 +2129,7 @@
       "type": "'sm' | 'lg'",
       "required": false,
       "description": "Control size.",
+      "deprecated": "",
       "default": "'sm'"
     },
     {
@@ -1882,6 +2137,7 @@
       "type": "boolean",
       "required": false,
       "description": "Uses the orange accent.",
+      "deprecated": "",
       "default": "false"
     },
     {
@@ -1889,6 +2145,7 @@
       "type": "string[]",
       "required": false,
       "description": "Animation frames.",
+      "deprecated": "",
       "default": "['|', '/', '-', '\\\\']"
     },
     {
@@ -1896,6 +2153,7 @@
       "type": "string",
       "required": false,
       "description": "Extra CSS classes.",
+      "deprecated": "",
       "default": "''"
     }
   ],
@@ -1905,13 +2163,15 @@
       "type": "string[]",
       "required": true,
       "description": "Table column headings.",
+      "deprecated": "",
       "default": ""
     },
     {
       "name": "rows",
       "type": "Array<Array<string | number>>",
       "required": true,
-      "description": "Native textarea row count.",
+      "description": "Table data rows.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -1919,20 +2179,23 @@
       "type": "string",
       "required": true,
       "description": "Table caption.",
+      "deprecated": "",
       "default": ""
     },
     {
       "name": "numeric",
       "type": "number[]",
       "required": false,
-      "description": "Uses tabular numbers.",
+      "description": "Column indices shown as numbers.",
+      "deprecated": "",
       "default": "[]"
     },
     {
       "name": "signal",
       "type": "number",
       "required": false,
-      "description": "Uses the orange accent.",
+      "description": "Column index shown in the accent color.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -1940,6 +2203,7 @@
       "type": "string",
       "required": false,
       "description": "Extra CSS classes.",
+      "deprecated": "",
       "default": "''"
     }
   ],
@@ -1949,6 +2213,7 @@
       "type": "string",
       "required": true,
       "description": "Text to render.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -1956,6 +2221,7 @@
       "type": "string",
       "required": false,
       "description": "Extra CSS classes.",
+      "deprecated": "",
       "default": "''"
     }
   ],
@@ -1965,6 +2231,7 @@
       "type": "Array<{ command: string; description?: string; href?: string }>",
       "required": true,
       "description": "Content items rendered by the component.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -1972,6 +2239,7 @@
       "type": "string",
       "required": false,
       "description": "Accessible label.",
+      "deprecated": "",
       "default": "'commands'"
     }
   ],
@@ -1981,6 +2249,7 @@
       "type": "string",
       "required": true,
       "description": "Terminal prompt text.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -1988,6 +2257,7 @@
       "type": "string",
       "required": false,
       "description": "Title text.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -1995,6 +2265,7 @@
       "type": "string",
       "required": false,
       "description": "Status label.",
+      "deprecated": "",
       "default": "'session ready'"
     },
     {
@@ -2002,6 +2273,7 @@
       "type": "boolean",
       "required": false,
       "description": "Shows decorative ASCII art.",
+      "deprecated": "",
       "default": "true"
     },
     {
@@ -2009,6 +2281,7 @@
       "type": "string",
       "required": false,
       "description": "Extra CSS classes.",
+      "deprecated": "",
       "default": "''"
     },
     {
@@ -2016,6 +2289,7 @@
       "type": "ReactNode",
       "required": false,
       "description": "Content rendered inside the component.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -2023,6 +2297,7 @@
       "type": "ReactNode",
       "required": false,
       "description": "Shows ASCII art.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -2030,6 +2305,7 @@
       "type": "ReactNode",
       "required": false,
       "description": "Footer content.",
+      "deprecated": "",
       "default": ""
     }
   ],
@@ -2039,6 +2315,7 @@
       "type": "string",
       "required": true,
       "description": "Accessible label.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -2046,6 +2323,7 @@
       "type": "string",
       "required": false,
       "description": "Supporting text.",
+      "deprecated": "",
       "default": ""
     },
     {
@@ -2053,6 +2331,7 @@
       "type": "boolean",
       "required": false,
       "description": "Uses the wide container width.",
+      "deprecated": "",
       "default": "false"
     },
     {
@@ -2060,6 +2339,7 @@
       "type": "string",
       "required": false,
       "description": "Extra CSS classes.",
+      "deprecated": "",
       "default": "''"
     },
     {
@@ -2067,6 +2347,7 @@
       "type": "ReactNode",
       "required": false,
       "description": "Content rendered inside the component.",
+      "deprecated": "",
       "default": ""
     }
   ]

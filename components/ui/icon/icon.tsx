@@ -1,7 +1,7 @@
 
 export interface Props {
 
-  /** Form field name. */
+  /** Icon name from the library icon set. */
   name: string;
   /** Control size. */
   size?: number;

@@ -3,7 +3,7 @@ import './switch.css';
 
 export interface Props {
 
-  /** Stable id used by dialog helpers. */
+  /** Id of the native switch. */
   id?: string;
   /** Form field name. */
   name?: string;

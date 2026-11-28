@@ -18,7 +18,7 @@ export type PaletteFilter = (item: PaletteItemInfo, query: string) => boolean;
 
 export interface Props {
 
-  /** Stable id used by dialog helpers. */
+  /** Id of the dialog element. */
   id: string;
   /** Placeholder text. */
   placeholder?: string;
