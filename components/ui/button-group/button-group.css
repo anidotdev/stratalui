@@ -95,3 +95,8 @@
   height: 36px;
   padding: 0;
 }
+
+.btn-group-pair > .btn:not(.btn-icon) {
+  width: auto;
+  padding-inline: 12px;
+}
