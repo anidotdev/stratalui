@@ -1,29 +1,46 @@
 {
   "name": "stratalui",
   "version": "0.1.0",
-  "private": true,
   "type": "module",
+  "description": "Source-only React component library with its own CSS and ASCII art.",
+  "license": "MIT",
+  "repository": "https://github.com/anidotdev/stratalui",
+  "homepage": "https://github.com/anidotdev/stratalui#readme",
+  "bugs": "https://github.com/anidotdev/stratalui/issues",
+  "keywords": [
+    "react",
+    "components",
+    "design-system",
+    "ascii",
+    "tailwind"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
   "sideEffects": ["**/*.css"],
   "exports": {
     ".": "./index.ts",
     "./components/*": "./components/*/index.ts",
     "./hooks/*": "./hooks/*.ts",
-    "./tokens/*": "./tokens/*",
     "./lib/*": "./lib/*.ts",
     "./lib/ascii": "./lib/ascii/index.ts",
-    "./tailwind-preset": "./tailwind-preset.mjs"
+    "./tokens/*": "./tokens/*",
+    "./fonts/*": "./fonts/*",
+    "./tailwind-preset": "./tailwind-preset.mjs",
+    "./registry.json": "./registry.json",
+    "./package.json": "./package.json"
   },
   "files": [
     "index.ts",
     "components",
+    "fonts",
     "hooks",
     "lib",
     "tokens",
-    "fonts",
-    "env.d.ts",
     "tailwind-preset.mjs",
     "registry.json",
-    "scripts"
+    "README.md",
+    "LICENSE"
   ],
   "scripts": {
     "dev": "vite",
@@ -33,7 +50,9 @@
     "check:boundaries": "node scripts/check-boundaries.mjs",
     "check:no-astro": "node scripts/check-no-astro.mjs",
     "verify-library": "node scripts/verify-library.mjs",
-    "check:playground": "node scripts/check-playground.mjs"
+    "check:exports": "node scripts/check-exports.mjs",
+    "check:playground": "node scripts/check-playground.mjs",
+    "prepublishOnly": "npm run typecheck && npm run check:css-order && npm run check:boundaries && npm run check:no-astro && npm run verify-library && npm run check:exports"
   },
   "peerDependencies": {
     "react": "^19.3.1",
