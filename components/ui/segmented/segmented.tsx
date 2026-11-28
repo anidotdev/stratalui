@@ -4,10 +4,15 @@ import './segmented.css';
 
 export interface Props {
 
+  /** Form field name. */
   name: string;
+  /** Accessible label. */
   label?: string;
+  /** Options shown in the menu. */
   options: Array<{ value: string; label: string }>;
+  /** Controlled value. */
   value?: string;
+  /** Extra CSS classes. */
   className?: string;
 }
 

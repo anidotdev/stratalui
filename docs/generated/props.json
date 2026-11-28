@@ -1,0 +1,2073 @@
+{
+  "accordion": [
+    {
+      "name": "items",
+      "type": "Array<{ question: string; answer: string }>",
+      "required": true,
+      "description": "Content items rendered by the component.",
+      "default": ""
+    },
+    {
+      "name": "name",
+      "type": "string",
+      "required": false,
+      "description": "Form field name.",
+      "default": ""
+    },
+    {
+      "name": "open",
+      "type": "number",
+      "required": false,
+      "description": "Controls whether the component is open.",
+      "default": "-1"
+    },
+    {
+      "name": "className",
+      "type": "string",
+      "required": false,
+      "description": "Extra CSS classes.",
+      "default": "''"
+    }
+  ],
+  "avatar": [
+    {
+      "name": "src",
+      "type": "string",
+      "required": false,
+      "description": "Image source URL.",
+      "default": ""
+    },
+    {
+      "name": "alt",
+      "type": "string",
+      "required": false,
+      "description": "Alternative text.",
+      "default": "''"
+    },
+    {
+      "name": "initials",
+      "type": "string",
+      "required": false,
+      "description": "Fallback initials.",
+      "default": ""
+    },
+    {
+      "name": "size",
+      "type": "number",
+      "required": false,
+      "description": "Control size.",
+      "default": "32"
+    },
+    {
+      "name": "signal",
+      "type": "boolean",
+      "required": false,
+      "description": "Uses the orange accent.",
+      "default": "false"
+    },
+    {
+      "name": "className",
+      "type": "string",
+      "required": false,
+      "description": "Extra CSS classes.",
+      "default": "''"
+    },
+    {
+      "name": "children",
+      "type": "ReactNode",
+      "required": false,
+      "description": "Content rendered inside the component.",
+      "default": ""
+    }
+  ],
+  "button": [
+    {
+      "name": "variant",
+      "type": "'primary' | 'secondary' | 'inverted' | 'ghost'",
+      "required": false,
+      "description": "Visual style.",
+      "default": "'secondary'"
+    },
+    {
+      "name": "size",
+      "type": "'sm' | 'md' | 'lg'",
+      "required": false,
+      "description": "Control size.",
+      "default": "'md'"
+    },
+    {
+      "name": "href",
+      "type": "string",
+      "required": false,
+      "description": "Link destination.",
+      "default": ""
+    },
+    {
+      "name": "icon",
+      "type": "string",
+      "required": false,
+      "description": "Icon name from the library icon set.",
+      "default": ""
+    },
+    {
+      "name": "iconAfter",
+      "type": "string",
+      "required": false,
+      "description": "Icon name shown after the label.",
+      "default": ""
+    },
+    {
+      "name": "count",
+      "type": "number | string",
+      "required": false,
+      "description": "Badge value shown beside the label.",
+      "default": ""
+    },
+    {
+      "name": "loading",
+      "type": "boolean",
+      "required": false,
+      "description": "Shows a loading state.",
+      "default": "false"
+    },
+    {
+      "name": "disabled",
+      "type": "boolean",
+      "required": false,
+      "description": "Blocks interaction.",
+      "default": "false"
+    },
+    {
+      "name": "iconOnly",
+      "type": "boolean",
+      "required": false,
+      "description": "Shows only the icon and hides the label visually.",
+      "default": "false"
+    },
+    {
+      "name": "block",
+      "type": "boolean",
+      "required": false,
+      "description": "Stretches the control to the available width.",
+      "default": "false"
+    },
+    {
+      "name": "type",
+      "type": "'button' | 'submit' | 'reset'",
+      "required": false,
+      "description": "Native button type.",
+      "default": "'button'"
+    },
+    {
+      "name": "ariaLabel",
+      "type": "string",
+      "required": false,
+      "description": "Accessible name for icon-only controls.",
+      "default": ""
+    },
+    {
+      "name": "className",
+      "type": "string",
+      "required": false,
+      "description": "Extra CSS classes.",
+      "default": "''"
+    },
+    {
+      "name": "children",
+      "type": "ReactNode",
+      "required": false,
+      "description": "Content rendered inside the component.",
+      "default": ""
+    }
+  ],
+  "button-group": [
+    {
+      "name": "variant",
+      "type": "'attached' | 'segmented' | 'split' | 'pair'",
+      "required": false,
+      "description": "Visual style.",
+      "default": "'attached'"
+    },
+    {
+      "name": "label",
+      "type": "string",
+      "required": false,
+      "description": "Accessible label.",
+      "default": ""
+    },
+    {
+      "name": "className",
+      "type": "string",
+      "required": false,
+      "description": "Extra CSS classes.",
+      "default": "''"
+    },
+    {
+      "name": "children",
+      "type": "ReactNode",
+      "required": false,
+      "description": "Content rendered inside the component.",
+      "default": ""
+    }
+  ],
+  "checkbox": [
+    {
+      "name": "id",
+      "type": "string",
+      "required": false,
+      "description": "Stable id used by dialog helpers.",
+      "default": ""
+    },
+    {
+      "name": "name",
+      "type": "string",
+      "required": false,
+      "description": "Form field name.",
+      "default": ""
+    },
+    {
+      "name": "label",
+      "type": "string",
+      "required": false,
+      "description": "Accessible label.",
+      "default": ""
+    },
+    {
+      "name": "checked",
+      "type": "boolean",
+      "required": false,
+      "description": "Controlled checked state.",
+      "default": "false"
+    },
+    {
+      "name": "disabled",
+      "type": "boolean",
+      "required": false,
+      "description": "Blocks interaction.",
+      "default": "false"
+    },
+    {
+      "name": "value",
+      "type": "string",
+      "required": false,
+      "description": "Controlled value.",
+      "default": ""
+    },
+    {
+      "name": "children",
+      "type": "ReactNode",
+      "required": false,
+      "description": "Content rendered inside the component.",
+      "default": ""
+    }
+  ],
+  "chip": [
+    {
+      "name": "href",
+      "type": "string",
+      "required": false,
+      "description": "Link destination.",
+      "default": ""
+    },
+    {
+      "name": "size",
+      "type": "'sm' | 'md' | 'lg'",
+      "required": false,
+      "description": "Control size.",
+      "default": "'md'"
+    },
+    {
+      "name": "active",
+      "type": "boolean",
+      "required": false,
+      "description": "Id of the initially active item.",
+      "default": "false"
+    },
+    {
+      "name": "dot",
+      "type": "boolean",
+      "required": false,
+      "description": "Shows a status dot.",
+      "default": "false"
+    },
+    {
+      "name": "interactive",
+      "type": "boolean",
+      "required": false,
+      "description": "Allows the chip to be clicked.",
+      "default": "false"
+    },
+    {
+      "name": "className",
+      "type": "string",
+      "required": false,
+      "description": "Extra CSS classes.",
+      "default": "''"
+    },
+    {
+      "name": "children",
+      "type": "ReactNode",
+      "required": false,
+      "description": "Content rendered inside the component.",
+      "default": ""
+    }
+  ],
+  "command-palette": [
+    {
+      "name": "id",
+      "type": "string",
+      "required": true,
+      "description": "Stable id used by dialog helpers.",
+      "default": ""
+    },
+    {
+      "name": "placeholder",
+      "type": "string",
+      "required": false,
+      "description": "Placeholder text.",
+      "default": "'type to filter...'"
+    },
+    {
+      "name": "className",
+      "type": "string",
+      "required": false,
+      "description": "Extra CSS classes.",
+      "default": "''"
+    },
+    {
+      "name": "open",
+      "type": "boolean",
+      "required": false,
+      "description": "Controls whether the component is open.",
+      "default": ""
+    },
+    {
+      "name": "onOpenChange",
+      "type": "(open: boolean) => void",
+      "required": false,
+      "description": "Called when the open state changes.",
+      "default": ""
+    },
+    {
+      "name": "query",
+      "type": "string",
+      "required": false,
+      "description": "Controlled search text.",
+      "default": ""
+    },
+    {
+      "name": "onQueryChange",
+      "type": "(query: string) => void",
+      "required": false,
+      "description": "Called when the search text changes.",
+      "default": ""
+    },
+    {
+      "name": "filter",
+      "type": "PaletteFilter",
+      "required": false,
+      "description": "Custom matcher for search results.",
+      "default": "defaultFilter"
+    },
+    {
+      "name": "children",
+      "type": "ReactNode",
+      "required": false,
+      "description": "Content rendered inside the component.",
+      "default": ""
+    }
+  ],
+  "composer": [
+    {
+      "name": "id",
+      "type": "string",
+      "required": false,
+      "description": "Stable id used by dialog helpers.",
+      "default": "'composer'"
+    },
+    {
+      "name": "placeholder",
+      "type": "string",
+      "required": false,
+      "description": "Placeholder text.",
+      "default": "'request a topic, a model, a paper...'"
+    },
+    {
+      "name": "suggestions",
+      "type": "string[]",
+      "required": false,
+      "description": "Deprecated suggestions list. The composer ignores it.",
+      "default": ""
+    },
+    {
+      "name": "children",
+      "type": "ReactNode",
+      "required": false,
+      "description": "Content rendered inside the component.",
+      "default": ""
+    }
+  ],
+  "container": [
+    {
+      "name": "narrow",
+      "type": "boolean",
+      "required": false,
+      "description": "Uses the narrow container width.",
+      "default": "false"
+    },
+    {
+      "name": "wide",
+      "type": "boolean",
+      "required": false,
+      "description": "Uses the wide container width.",
+      "default": "false"
+    },
+    {
+      "name": "className",
+      "type": "string",
+      "required": false,
+      "description": "Extra CSS classes.",
+      "default": "''"
+    },
+    {
+      "name": "children",
+      "type": "ReactNode",
+      "required": false,
+      "description": "Content rendered inside the component.",
+      "default": ""
+    }
+  ],
+  "count-badge": [
+    {
+      "name": "value",
+      "type": "number | string",
+      "required": true,
+      "description": "Controlled value.",
+      "default": ""
+    },
+    {
+      "name": "signal",
+      "type": "boolean",
+      "required": false,
+      "description": "Uses the orange accent.",
+      "default": "false"
+    },
+    {
+      "name": "label",
+      "type": "string",
+      "required": false,
+      "description": "Accessible label.",
+      "default": ""
+    }
+  ],
+  "divider": [
+    {
+      "name": "variant",
+      "type": "'solid' | 'dashed' | 'labeled'",
+      "required": false,
+      "description": "Visual style.",
+      "default": "'solid'"
+    },
+    {
+      "name": "label",
+      "type": "string",
+      "required": false,
+      "description": "Accessible label.",
+      "default": ""
+    },
+    {
+      "name": "className",
+      "type": "string",
+      "required": false,
+      "description": "Extra CSS classes.",
+      "default": "''"
+    }
+  ],
+  "dropdown-chip": [
+    {
+      "name": "label",
+      "type": "string",
+      "required": true,
+      "description": "Accessible label.",
+      "default": ""
+    },
+    {
+      "name": "icon",
+      "type": "string",
+      "required": false,
+      "description": "Icon name from the library icon set.",
+      "default": ""
+    },
+    {
+      "name": "className",
+      "type": "string",
+      "required": false,
+      "description": "Extra CSS classes.",
+      "default": "''"
+    }
+  ],
+  "form-field": [
+    {
+      "name": "label",
+      "type": "string",
+      "required": false,
+      "description": "Accessible label.",
+      "default": ""
+    },
+    {
+      "name": "forId",
+      "type": "string",
+      "required": false,
+      "description": "Id of the form field it labels.",
+      "default": ""
+    },
+    {
+      "name": "hint",
+      "type": "string",
+      "required": false,
+      "description": "Supporting text below the label.",
+      "default": ""
+    },
+    {
+      "name": "error",
+      "type": "string",
+      "required": false,
+      "description": "Error text shown below the field.",
+      "default": ""
+    },
+    {
+      "name": "optional",
+      "type": "boolean",
+      "required": false,
+      "description": "Marks the field as optional.",
+      "default": "false"
+    },
+    {
+      "name": "className",
+      "type": "string",
+      "required": false,
+      "description": "Extra CSS classes.",
+      "default": "''"
+    },
+    {
+      "name": "children",
+      "type": "ReactNode",
+      "required": false,
+      "description": "Content rendered inside the component.",
+      "default": ""
+    }
+  ],
+  "icon": [
+    {
+      "name": "name",
+      "type": "string",
+      "required": true,
+      "description": "Form field name.",
+      "default": ""
+    },
+    {
+      "name": "size",
+      "type": "number",
+      "required": false,
+      "description": "Control size.",
+      "default": "16"
+    },
+    {
+      "name": "stroke",
+      "type": "number",
+      "required": false,
+      "description": "Icon stroke width.",
+      "default": "1.5"
+    },
+    {
+      "name": "className",
+      "type": "string",
+      "required": false,
+      "description": "Extra CSS classes.",
+      "default": "''"
+    }
+  ],
+  "input": [
+    {
+      "name": "id",
+      "type": "string",
+      "required": false,
+      "description": "Stable id used by dialog helpers.",
+      "default": ""
+    },
+    {
+      "name": "name",
+      "type": "string",
+      "required": false,
+      "description": "Form field name.",
+      "default": ""
+    },
+    {
+      "name": "type",
+      "type": "string",
+      "required": false,
+      "description": "Native button type.",
+      "default": "'text'"
+    },
+    {
+      "name": "placeholder",
+      "type": "string",
+      "required": false,
+      "description": "Placeholder text.",
+      "default": ""
+    },
+    {
+      "name": "value",
+      "type": "string",
+      "required": false,
+      "description": "Controlled value.",
+      "default": ""
+    },
+    {
+      "name": "disabled",
+      "type": "boolean",
+      "required": false,
+      "description": "Blocks interaction.",
+      "default": "false"
+    },
+    {
+      "name": "invalid",
+      "type": "boolean",
+      "required": false,
+      "description": "Applies invalid styling.",
+      "default": "false"
+    },
+    {
+      "name": "describedBy",
+      "type": "string",
+      "required": false,
+      "description": "Id of the element that describes the input.",
+      "default": ""
+    },
+    {
+      "name": "autocomplete",
+      "type": "string",
+      "required": false,
+      "description": "Native autocomplete value.",
+      "default": ""
+    },
+    {
+      "name": "className",
+      "type": "string",
+      "required": false,
+      "description": "Extra CSS classes.",
+      "default": "''"
+    }
+  ],
+  "kbd": [
+    {
+      "name": "className",
+      "type": "string",
+      "required": false,
+      "description": "Extra CSS classes.",
+      "default": "''"
+    },
+    {
+      "name": "children",
+      "type": "ReactNode",
+      "required": false,
+      "description": "Content rendered inside the component.",
+      "default": ""
+    }
+  ],
+  "menu-item": [
+    {
+      "name": "icon",
+      "type": "string",
+      "required": false,
+      "description": "Icon name from the library icon set.",
+      "default": ""
+    },
+    {
+      "name": "label",
+      "type": "string",
+      "required": false,
+      "description": "Accessible label.",
+      "default": ""
+    },
+    {
+      "name": "hint",
+      "type": "string",
+      "required": false,
+      "description": "Supporting text below the label.",
+      "default": ""
+    },
+    {
+      "name": "kbd",
+      "type": "string",
+      "required": false,
+      "description": "Keyboard shortcut text.",
+      "default": ""
+    },
+    {
+      "name": "keywords",
+      "type": "string | string[]",
+      "required": false,
+      "description": "Extra search words.",
+      "default": ""
+    },
+    {
+      "name": "href",
+      "type": "string",
+      "required": false,
+      "description": "Link destination.",
+      "default": ""
+    },
+    {
+      "name": "disabled",
+      "type": "boolean",
+      "required": false,
+      "description": "Blocks interaction.",
+      "default": "false"
+    },
+    {
+      "name": "children",
+      "type": "ReactNode",
+      "required": false,
+      "description": "Content rendered inside the component.",
+      "default": ""
+    }
+  ],
+  "modal": [
+    {
+      "name": "id",
+      "type": "string",
+      "required": true,
+      "description": "Stable id used by dialog helpers.",
+      "default": ""
+    },
+    {
+      "name": "title",
+      "type": "string",
+      "required": true,
+      "description": "Title text.",
+      "default": ""
+    },
+    {
+      "name": "note",
+      "type": "string",
+      "required": false,
+      "description": "Supporting text.",
+      "default": ""
+    },
+    {
+      "name": "className",
+      "type": "string",
+      "required": false,
+      "description": "Extra CSS classes.",
+      "default": "''"
+    },
+    {
+      "name": "open",
+      "type": "boolean",
+      "required": false,
+      "description": "Controls whether the component is open.",
+      "default": ""
+    },
+    {
+      "name": "onOpenChange",
+      "type": "(open: boolean) => void",
+      "required": false,
+      "description": "Called when the open state changes.",
+      "default": ""
+    },
+    {
+      "name": "children",
+      "type": "ReactNode",
+      "required": false,
+      "description": "Content rendered inside the component.",
+      "default": ""
+    },
+    {
+      "name": "footer",
+      "type": "ReactNode",
+      "required": false,
+      "description": "Footer content.",
+      "default": ""
+    }
+  ],
+  "popover": [
+    {
+      "name": "align",
+      "type": "'start' | 'end' | 'center'",
+      "required": false,
+      "description": "Popover alignment.",
+      "default": "'start'"
+    },
+    {
+      "name": "label",
+      "type": "string",
+      "required": false,
+      "description": "Accessible label.",
+      "default": ""
+    },
+    {
+      "name": "className",
+      "type": "string",
+      "required": false,
+      "description": "Extra CSS classes.",
+      "default": "''"
+    },
+    {
+      "name": "panelClass",
+      "type": "string",
+      "required": false,
+      "description": "Extra classes for the popover panel.",
+      "default": "''"
+    },
+    {
+      "name": "open",
+      "type": "boolean",
+      "required": false,
+      "description": "Controls whether the component is open.",
+      "default": ""
+    },
+    {
+      "name": "onOpenChange",
+      "type": "(open: boolean) => void",
+      "required": false,
+      "description": "Called when the open state changes.",
+      "default": ""
+    },
+    {
+      "name": "children",
+      "type": "ReactNode",
+      "required": false,
+      "description": "Content rendered inside the component.",
+      "default": ""
+    },
+    {
+      "name": "trigger",
+      "type": "ReactNode",
+      "required": false,
+      "description": "Element that opens the popover.",
+      "default": ""
+    }
+  ],
+  "section": [
+    {
+      "name": "id",
+      "type": "string",
+      "required": false,
+      "description": "Stable id used by dialog helpers.",
+      "default": ""
+    },
+    {
+      "name": "tight",
+      "type": "boolean",
+      "required": false,
+      "description": "Uses tighter section padding.",
+      "default": "false"
+    },
+    {
+      "name": "className",
+      "type": "string",
+      "required": false,
+      "description": "Extra CSS classes.",
+      "default": "''"
+    },
+    {
+      "name": "children",
+      "type": "ReactNode",
+      "required": false,
+      "description": "Content rendered inside the component.",
+      "default": ""
+    }
+  ],
+  "select-chip": [
+    {
+      "name": "options",
+      "type": "Option[]",
+      "required": true,
+      "description": "Options shown in the menu.",
+      "default": ""
+    },
+    {
+      "name": "value",
+      "type": "string",
+      "required": false,
+      "description": "Controlled value.",
+      "default": ""
+    },
+    {
+      "name": "defaultValue",
+      "type": "string",
+      "required": false,
+      "description": "Initial value when uncontrolled.",
+      "default": ""
+    },
+    {
+      "name": "onValueChange",
+      "type": "(value: string) => void",
+      "required": false,
+      "description": "Called when the value changes.",
+      "default": ""
+    },
+    {
+      "name": "menuLabel",
+      "type": "string",
+      "required": false,
+      "description": "Label for the menu group.",
+      "default": ""
+    },
+    {
+      "name": "label",
+      "type": "string",
+      "required": false,
+      "description": "Accessible label.",
+      "default": ""
+    },
+    {
+      "name": "placeholderLabel",
+      "type": "string",
+      "required": false,
+      "description": "Label shown before a selection.",
+      "default": ""
+    },
+    {
+      "name": "icon",
+      "type": "string",
+      "required": false,
+      "description": "Icon name from the library icon set.",
+      "default": ""
+    },
+    {
+      "name": "align",
+      "type": "'start' | 'end' | 'center'",
+      "required": false,
+      "description": "Popover alignment.",
+      "default": "'start'"
+    }
+  ],
+  "segmented": [
+    {
+      "name": "name",
+      "type": "string",
+      "required": true,
+      "description": "Form field name.",
+      "default": ""
+    },
+    {
+      "name": "label",
+      "type": "string",
+      "required": false,
+      "description": "Accessible label.",
+      "default": ""
+    },
+    {
+      "name": "options",
+      "type": "Array<{ value: string; label: string }>",
+      "required": true,
+      "description": "Options shown in the menu.",
+      "default": ""
+    },
+    {
+      "name": "value",
+      "type": "string",
+      "required": false,
+      "description": "Controlled value.",
+      "default": ""
+    },
+    {
+      "name": "className",
+      "type": "string",
+      "required": false,
+      "description": "Extra CSS classes.",
+      "default": "''"
+    }
+  ],
+  "select": [
+    {
+      "name": "id",
+      "type": "string",
+      "required": false,
+      "description": "Stable id used by dialog helpers.",
+      "default": ""
+    },
+    {
+      "name": "name",
+      "type": "string",
+      "required": false,
+      "description": "Form field name.",
+      "default": ""
+    },
+    {
+      "name": "options",
+      "type": "Array<{ value: string; label: string }>",
+      "required": true,
+      "description": "Options shown in the menu.",
+      "default": ""
+    },
+    {
+      "name": "value",
+      "type": "string",
+      "required": false,
+      "description": "Controlled value.",
+      "default": ""
+    },
+    {
+      "name": "disabled",
+      "type": "boolean",
+      "required": false,
+      "description": "Blocks interaction.",
+      "default": "false"
+    },
+    {
+      "name": "invalid",
+      "type": "boolean",
+      "required": false,
+      "description": "Applies invalid styling.",
+      "default": "false"
+    },
+    {
+      "name": "describedBy",
+      "type": "string",
+      "required": false,
+      "description": "Id of the element that describes the input.",
+      "default": ""
+    },
+    {
+      "name": "className",
+      "type": "string",
+      "required": false,
+      "description": "Extra CSS classes.",
+      "default": "''"
+    }
+  ],
+  "skeleton": [
+    {
+      "name": "variant",
+      "type": "'text' | 'circle' | 'card'",
+      "required": false,
+      "description": "Visual style.",
+      "default": "'text'"
+    },
+    {
+      "name": "width",
+      "type": "string",
+      "required": false,
+      "description": "Width value.",
+      "default": ""
+    },
+    {
+      "name": "height",
+      "type": "string",
+      "required": false,
+      "description": "Height value.",
+      "default": ""
+    },
+    {
+      "name": "className",
+      "type": "string",
+      "required": false,
+      "description": "Extra CSS classes.",
+      "default": "''"
+    }
+  ],
+  "status-badge": [
+    {
+      "name": "dark",
+      "type": "boolean",
+      "required": false,
+      "description": "Uses the dark surface treatment.",
+      "default": "false"
+    },
+    {
+      "name": "className",
+      "type": "string",
+      "required": false,
+      "description": "Extra CSS classes.",
+      "default": "''"
+    },
+    {
+      "name": "children",
+      "type": "ReactNode",
+      "required": false,
+      "description": "Content rendered inside the component.",
+      "default": ""
+    }
+  ],
+  "switch": [
+    {
+      "name": "id",
+      "type": "string",
+      "required": false,
+      "description": "Stable id used by dialog helpers.",
+      "default": ""
+    },
+    {
+      "name": "name",
+      "type": "string",
+      "required": false,
+      "description": "Form field name.",
+      "default": ""
+    },
+    {
+      "name": "label",
+      "type": "string",
+      "required": false,
+      "description": "Accessible label.",
+      "default": ""
+    },
+    {
+      "name": "checked",
+      "type": "boolean",
+      "required": false,
+      "description": "Controlled checked state.",
+      "default": "false"
+    },
+    {
+      "name": "disabled",
+      "type": "boolean",
+      "required": false,
+      "description": "Blocks interaction.",
+      "default": "false"
+    },
+    {
+      "name": "value",
+      "type": "string",
+      "required": false,
+      "description": "Controlled value.",
+      "default": ""
+    },
+    {
+      "name": "children",
+      "type": "ReactNode",
+      "required": false,
+      "description": "Content rendered inside the component.",
+      "default": ""
+    }
+  ],
+  "tabs": [
+    {
+      "name": "tabs",
+      "type": "Array<{ id: string; label: string }>",
+      "required": true,
+      "description": "Tab ids and labels.",
+      "default": ""
+    },
+    {
+      "name": "active",
+      "type": "string",
+      "required": false,
+      "description": "Id of the initially active item.",
+      "default": ""
+    },
+    {
+      "name": "label",
+      "type": "string",
+      "required": false,
+      "description": "Accessible label.",
+      "default": "'sections'"
+    },
+    {
+      "name": "className",
+      "type": "string",
+      "required": false,
+      "description": "Extra CSS classes.",
+      "default": "''"
+    },
+    {
+      "name": "children",
+      "type": "ReactNode",
+      "required": false,
+      "description": "Content rendered inside the component.",
+      "default": ""
+    }
+  ],
+  "textarea": [
+    {
+      "name": "id",
+      "type": "string",
+      "required": false,
+      "description": "Stable id used by dialog helpers.",
+      "default": ""
+    },
+    {
+      "name": "name",
+      "type": "string",
+      "required": false,
+      "description": "Form field name.",
+      "default": ""
+    },
+    {
+      "name": "placeholder",
+      "type": "string",
+      "required": false,
+      "description": "Placeholder text.",
+      "default": ""
+    },
+    {
+      "name": "value",
+      "type": "string",
+      "required": false,
+      "description": "Controlled value.",
+      "default": ""
+    },
+    {
+      "name": "disabled",
+      "type": "boolean",
+      "required": false,
+      "description": "Blocks interaction.",
+      "default": "false"
+    },
+    {
+      "name": "invalid",
+      "type": "boolean",
+      "required": false,
+      "description": "Applies invalid styling.",
+      "default": "false"
+    },
+    {
+      "name": "describedBy",
+      "type": "string",
+      "required": false,
+      "description": "Id of the element that describes the input.",
+      "default": ""
+    },
+    {
+      "name": "rows",
+      "type": "number",
+      "required": false,
+      "description": "Native textarea row count.",
+      "default": "4"
+    },
+    {
+      "name": "className",
+      "type": "string",
+      "required": false,
+      "description": "Extra CSS classes.",
+      "default": "''"
+    }
+  ],
+  "toast": [
+    {
+      "name": "title",
+      "type": "string",
+      "required": true,
+      "description": "Title text.",
+      "default": ""
+    },
+    {
+      "name": "note",
+      "type": "string",
+      "required": false,
+      "description": "Supporting text.",
+      "default": ""
+    },
+    {
+      "name": "className",
+      "type": "string",
+      "required": false,
+      "description": "Extra CSS classes.",
+      "default": "''"
+    },
+    {
+      "name": "removing",
+      "type": "boolean",
+      "required": false,
+      "description": "Marks a toast as leaving.",
+      "default": "false"
+    },
+    {
+      "name": "onDismiss",
+      "type": "() => void",
+      "required": false,
+      "description": "Called when the toast is dismissed.",
+      "default": ""
+    }
+  ],
+  "tooltip": [
+    {
+      "name": "label",
+      "type": "string",
+      "required": true,
+      "description": "Accessible label.",
+      "default": ""
+    },
+    {
+      "name": "id",
+      "type": "string",
+      "required": true,
+      "description": "Stable id used by dialog helpers.",
+      "default": ""
+    },
+    {
+      "name": "className",
+      "type": "string",
+      "required": false,
+      "description": "Extra CSS classes.",
+      "default": "''"
+    },
+    {
+      "name": "children",
+      "type": "ReactNode",
+      "required": false,
+      "description": "Content rendered inside the component.",
+      "default": ""
+    }
+  ],
+  "card-stack": [
+    {
+      "name": "className",
+      "type": "string",
+      "required": false,
+      "description": "Extra CSS classes.",
+      "default": "''"
+    },
+    {
+      "name": "children",
+      "type": "ReactNode",
+      "required": false,
+      "description": "Content rendered inside the component.",
+      "default": ""
+    }
+  ],
+  "content-card": [
+    {
+      "name": "href",
+      "type": "string",
+      "required": false,
+      "description": "Link destination.",
+      "default": ""
+    },
+    {
+      "name": "glyph",
+      "type": "string",
+      "required": false,
+      "description": "ASCII glyph shown in the card.",
+      "default": ""
+    },
+    {
+      "name": "eyebrow",
+      "type": "string",
+      "required": false,
+      "description": "Small label above the title.",
+      "default": ""
+    },
+    {
+      "name": "title",
+      "type": "string",
+      "required": true,
+      "description": "Title text.",
+      "default": ""
+    },
+    {
+      "name": "excerpt",
+      "type": "string",
+      "required": false,
+      "description": "Short body text.",
+      "default": ""
+    },
+    {
+      "name": "tags",
+      "type": "string[]",
+      "required": false,
+      "description": "Tag labels.",
+      "default": "[]"
+    },
+    {
+      "name": "meta",
+      "type": "string",
+      "required": false,
+      "description": "Metadata line.",
+      "default": ""
+    },
+    {
+      "name": "badge",
+      "type": "string",
+      "required": false,
+      "description": "Small badge label.",
+      "default": ""
+    },
+    {
+      "name": "className",
+      "type": "string",
+      "required": false,
+      "description": "Extra CSS classes.",
+      "default": "''"
+    }
+  ],
+  "feature-card": [
+    {
+      "name": "eyebrow",
+      "type": "string",
+      "required": false,
+      "description": "Small label above the title.",
+      "default": ""
+    },
+    {
+      "name": "title",
+      "type": "string",
+      "required": true,
+      "description": "Title text.",
+      "default": ""
+    },
+    {
+      "name": "body",
+      "type": "string",
+      "required": false,
+      "description": "Main card content.",
+      "default": ""
+    },
+    {
+      "name": "className",
+      "type": "string",
+      "required": false,
+      "description": "Extra CSS classes.",
+      "default": "''"
+    },
+    {
+      "name": "children",
+      "type": "ReactNode",
+      "required": false,
+      "description": "Content rendered inside the component.",
+      "default": ""
+    }
+  ],
+  "highlight-card": [
+    {
+      "name": "label",
+      "type": "string",
+      "required": false,
+      "description": "Accessible label.",
+      "default": ""
+    },
+    {
+      "name": "value",
+      "type": "string",
+      "required": false,
+      "description": "Controlled value.",
+      "default": ""
+    },
+    {
+      "name": "decimal",
+      "type": "string",
+      "required": false,
+      "description": "Decimal part of the metric value.",
+      "default": ""
+    },
+    {
+      "name": "className",
+      "type": "string",
+      "required": false,
+      "description": "Extra CSS classes.",
+      "default": "''"
+    },
+    {
+      "name": "children",
+      "type": "ReactNode",
+      "required": false,
+      "description": "Content rendered inside the component.",
+      "default": ""
+    }
+  ],
+  "pager-dots": [
+    {
+      "name": "count",
+      "type": "number",
+      "required": true,
+      "description": "Badge value shown beside the label.",
+      "default": ""
+    },
+    {
+      "name": "active",
+      "type": "number",
+      "required": false,
+      "description": "Id of the initially active item.",
+      "default": "0"
+    },
+    {
+      "name": "label",
+      "type": "string",
+      "required": false,
+      "description": "Accessible label.",
+      "default": "'card position'"
+    }
+  ],
+  "stat-card": [
+    {
+      "name": "label",
+      "type": "string",
+      "required": true,
+      "description": "Accessible label.",
+      "default": ""
+    },
+    {
+      "name": "value",
+      "type": "string",
+      "required": true,
+      "description": "Controlled value.",
+      "default": ""
+    },
+    {
+      "name": "decimal",
+      "type": "string",
+      "required": false,
+      "description": "Decimal part of the metric value.",
+      "default": ""
+    },
+    {
+      "name": "delta",
+      "type": "string",
+      "required": false,
+      "description": "Change shown beside the value.",
+      "default": ""
+    },
+    {
+      "name": "series",
+      "type": "number[]",
+      "required": false,
+      "description": "Values used to draw the trend.",
+      "default": "[]"
+    },
+    {
+      "name": "note",
+      "type": "string",
+      "required": false,
+      "description": "Supporting text.",
+      "default": ""
+    },
+    {
+      "name": "sparkWidth",
+      "type": "number",
+      "required": false,
+      "description": "Width of the sparkline.",
+      "default": "28"
+    }
+  ],
+  "ascii-avatar-art": [
+    {
+      "name": "seed",
+      "type": "string",
+      "required": true,
+      "description": "Seed for deterministic ASCII output.",
+      "default": ""
+    },
+    {
+      "name": "size",
+      "type": "number",
+      "required": false,
+      "description": "Control size.",
+      "default": "9"
+    },
+    {
+      "name": "label",
+      "type": "string",
+      "required": false,
+      "description": "Accessible label.",
+      "default": "'generated avatar'"
+    },
+    {
+      "name": "className",
+      "type": "string",
+      "required": false,
+      "description": "Extra CSS classes.",
+      "default": "''"
+    }
+  ],
+  "ascii-bar-chart": [
+    {
+      "name": "items",
+      "type": "Array<{ label: string; value: number }>",
+      "required": true,
+      "description": "Content items rendered by the component.",
+      "default": ""
+    },
+    {
+      "name": "max",
+      "type": "number",
+      "required": false,
+      "description": "Maximum value.",
+      "default": ""
+    },
+    {
+      "name": "width",
+      "type": "number",
+      "required": false,
+      "description": "Width value.",
+      "default": "20"
+    },
+    {
+      "name": "unit",
+      "type": "string",
+      "required": false,
+      "description": "Unit shown after the value.",
+      "default": "''"
+    },
+    {
+      "name": "label",
+      "type": "string",
+      "required": false,
+      "description": "Accessible label.",
+      "default": ""
+    },
+    {
+      "name": "className",
+      "type": "string",
+      "required": false,
+      "description": "Extra CSS classes.",
+      "default": "''"
+    }
+  ],
+  "ascii-box": [
+    {
+      "name": "title",
+      "type": "string",
+      "required": false,
+      "description": "Title text.",
+      "default": ""
+    },
+    {
+      "name": "className",
+      "type": "string",
+      "required": false,
+      "description": "Extra CSS classes.",
+      "default": "''"
+    },
+    {
+      "name": "children",
+      "type": "ReactNode",
+      "required": false,
+      "description": "Content rendered inside the component.",
+      "default": ""
+    }
+  ],
+  "ascii-corners": [
+    {
+      "name": "className",
+      "type": "string",
+      "required": false,
+      "description": "Extra CSS classes.",
+      "default": "''"
+    },
+    {
+      "name": "children",
+      "type": "ReactNode",
+      "required": false,
+      "description": "Content rendered inside the component.",
+      "default": ""
+    }
+  ],
+  "ascii-diagram": [
+    {
+      "name": "preset",
+      "type": "DiagramPreset",
+      "required": false,
+      "description": "Named ASCII preset.",
+      "default": "'mlp'"
+    },
+    {
+      "name": "label",
+      "type": "string",
+      "required": true,
+      "description": "Accessible label.",
+      "default": ""
+    },
+    {
+      "name": "className",
+      "type": "string",
+      "required": false,
+      "description": "Extra CSS classes.",
+      "default": "''"
+    }
+  ],
+  "ascii-divider": [
+    {
+      "name": "variant",
+      "type": "'line' | 'double' | 'dot' | 'density' | 'labeled'",
+      "required": false,
+      "description": "Visual style.",
+      "default": "'line'"
+    },
+    {
+      "name": "label",
+      "type": "string",
+      "required": false,
+      "description": "Accessible label.",
+      "default": ""
+    },
+    {
+      "name": "strong",
+      "type": "boolean",
+      "required": false,
+      "description": "Uses a stronger treatment.",
+      "default": "false"
+    },
+    {
+      "name": "className",
+      "type": "string",
+      "required": false,
+      "description": "Extra CSS classes.",
+      "default": "''"
+    }
+  ],
+  "ascii-field": [
+    {
+      "name": "shape",
+      "type": "FieldShape",
+      "required": false,
+      "description": "ASCII border shape.",
+      "default": "'descent'"
+    },
+    {
+      "name": "cols",
+      "type": "number",
+      "required": false,
+      "description": "Column count.",
+      "default": "64"
+    },
+    {
+      "name": "rows",
+      "type": "number",
+      "required": false,
+      "description": "Native textarea row count.",
+      "default": "20"
+    },
+    {
+      "name": "seed",
+      "type": "number",
+      "required": false,
+      "description": "Seed for deterministic ASCII output.",
+      "default": "7"
+    },
+    {
+      "name": "label",
+      "type": "string",
+      "required": false,
+      "description": "Accessible label.",
+      "default": ""
+    },
+    {
+      "name": "className",
+      "type": "string",
+      "required": false,
+      "description": "Extra CSS classes.",
+      "default": "''"
+    }
+  ],
+  "ascii-progress": [
+    {
+      "name": "value",
+      "type": "number",
+      "required": true,
+      "description": "Controlled value.",
+      "default": ""
+    },
+    {
+      "name": "width",
+      "type": "number",
+      "required": false,
+      "description": "Width value.",
+      "default": "24"
+    },
+    {
+      "name": "label",
+      "type": "string",
+      "required": true,
+      "description": "Accessible label.",
+      "default": ""
+    },
+    {
+      "name": "metaLeft",
+      "type": "string",
+      "required": false,
+      "description": "Left metadata text.",
+      "default": ""
+    },
+    {
+      "name": "metaRight",
+      "type": "string",
+      "required": false,
+      "description": "Right metadata text.",
+      "default": ""
+    },
+    {
+      "name": "className",
+      "type": "string",
+      "required": false,
+      "description": "Extra CSS classes.",
+      "default": "''"
+    }
+  ],
+  "ascii-rain": [
+    {
+      "name": "count",
+      "type": "number",
+      "required": false,
+      "description": "Badge value shown beside the label.",
+      "default": "30"
+    },
+    {
+      "name": "seed",
+      "type": "number",
+      "required": false,
+      "description": "Seed for deterministic ASCII output.",
+      "default": "3"
+    },
+    {
+      "name": "height",
+      "type": "number",
+      "required": false,
+      "description": "Height value.",
+      "default": "96"
+    },
+    {
+      "name": "className",
+      "type": "string",
+      "required": false,
+      "description": "Extra CSS classes.",
+      "default": "''"
+    }
+  ],
+  "ascii-sparkline": [
+    {
+      "name": "series",
+      "type": "number[]",
+      "required": true,
+      "description": "Values used to draw the trend.",
+      "default": ""
+    },
+    {
+      "name": "width",
+      "type": "number",
+      "required": false,
+      "description": "Width value.",
+      "default": "30"
+    },
+    {
+      "name": "label",
+      "type": "string",
+      "required": false,
+      "description": "Accessible label.",
+      "default": ""
+    },
+    {
+      "name": "size",
+      "type": "'sm' | 'md'",
+      "required": false,
+      "description": "Control size.",
+      "default": "'md'"
+    },
+    {
+      "name": "className",
+      "type": "string",
+      "required": false,
+      "description": "Extra CSS classes.",
+      "default": "''"
+    }
+  ],
+  "ascii-spinner": [
+    {
+      "name": "label",
+      "type": "string",
+      "required": false,
+      "description": "Accessible label.",
+      "default": "'loading'"
+    },
+    {
+      "name": "size",
+      "type": "'sm' | 'lg'",
+      "required": false,
+      "description": "Control size.",
+      "default": "'sm'"
+    },
+    {
+      "name": "signal",
+      "type": "boolean",
+      "required": false,
+      "description": "Uses the orange accent.",
+      "default": "false"
+    },
+    {
+      "name": "frames",
+      "type": "string[]",
+      "required": false,
+      "description": "Animation frames.",
+      "default": "['|', '/', '-', '\\\\']"
+    },
+    {
+      "name": "className",
+      "type": "string",
+      "required": false,
+      "description": "Extra CSS classes.",
+      "default": "''"
+    }
+  ],
+  "ascii-table": [
+    {
+      "name": "headers",
+      "type": "string[]",
+      "required": true,
+      "description": "Table column headings.",
+      "default": ""
+    },
+    {
+      "name": "rows",
+      "type": "Array<Array<string | number>>",
+      "required": true,
+      "description": "Native textarea row count.",
+      "default": ""
+    },
+    {
+      "name": "caption",
+      "type": "string",
+      "required": true,
+      "description": "Table caption.",
+      "default": ""
+    },
+    {
+      "name": "numeric",
+      "type": "number[]",
+      "required": false,
+      "description": "Uses tabular numbers.",
+      "default": "[]"
+    },
+    {
+      "name": "signal",
+      "type": "number",
+      "required": false,
+      "description": "Uses the orange accent.",
+      "default": ""
+    },
+    {
+      "name": "className",
+      "type": "string",
+      "required": false,
+      "description": "Extra CSS classes.",
+      "default": "''"
+    }
+  ],
+  "glitch-text": [
+    {
+      "name": "text",
+      "type": "string",
+      "required": true,
+      "description": "Text to render.",
+      "default": ""
+    },
+    {
+      "name": "className",
+      "type": "string",
+      "required": false,
+      "description": "Extra CSS classes.",
+      "default": "''"
+    }
+  ],
+  "command-list": [
+    {
+      "name": "items",
+      "type": "Array<{ command: string; description?: string; href?: string }>",
+      "required": true,
+      "description": "Content items rendered by the component.",
+      "default": ""
+    },
+    {
+      "name": "label",
+      "type": "string",
+      "required": false,
+      "description": "Accessible label.",
+      "default": "'commands'"
+    }
+  ],
+  "terminal-window": [
+    {
+      "name": "prompt",
+      "type": "string",
+      "required": true,
+      "description": "Terminal prompt text.",
+      "default": ""
+    },
+    {
+      "name": "title",
+      "type": "string",
+      "required": false,
+      "description": "Title text.",
+      "default": ""
+    },
+    {
+      "name": "status",
+      "type": "string",
+      "required": false,
+      "description": "Status label.",
+      "default": "'session ready'"
+    },
+    {
+      "name": "withArt",
+      "type": "boolean",
+      "required": false,
+      "description": "Shows decorative ASCII art.",
+      "default": "true"
+    },
+    {
+      "name": "className",
+      "type": "string",
+      "required": false,
+      "description": "Extra CSS classes.",
+      "default": "''"
+    },
+    {
+      "name": "children",
+      "type": "ReactNode",
+      "required": false,
+      "description": "Content rendered inside the component.",
+      "default": ""
+    },
+    {
+      "name": "art",
+      "type": "ReactNode",
+      "required": false,
+      "description": "Shows ASCII art.",
+      "default": ""
+    },
+    {
+      "name": "footer",
+      "type": "ReactNode",
+      "required": false,
+      "description": "Footer content.",
+      "default": ""
+    }
+  ],
+  "spec": [
+    {
+      "name": "label",
+      "type": "string",
+      "required": true,
+      "description": "Accessible label.",
+      "default": ""
+    },
+    {
+      "name": "note",
+      "type": "string",
+      "required": false,
+      "description": "Supporting text.",
+      "default": ""
+    },
+    {
+      "name": "wide",
+      "type": "boolean",
+      "required": false,
+      "description": "Uses the wide container width.",
+      "default": "false"
+    },
+    {
+      "name": "className",
+      "type": "string",
+      "required": false,
+      "description": "Extra CSS classes.",
+      "default": "''"
+    },
+    {
+      "name": "children",
+      "type": "ReactNode",
+      "required": false,
+      "description": "Content rendered inside the component.",
+      "default": ""
+    }
+  ]
+}

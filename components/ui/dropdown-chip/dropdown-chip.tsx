@@ -4,8 +4,11 @@ import '../chip/chip.css';
 
 export interface Props {
 
+  /** Accessible label. */
   label: string;
+  /** Icon name from the library icon set. */
   icon?: string;
+  /** Extra CSS classes. */
   className?: string;
 }
 

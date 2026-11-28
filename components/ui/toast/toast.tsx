@@ -51,7 +51,7 @@ function region() {
   return root;
 }
 
-/** Show a toast from anywhere in the app. */
+  /** Show a toast from anywhere in the app. */
 export function toast(title: string, note = '') {
   const item: Item = { id: ++uid, title, note, removing: false };
   items = [...items, item].slice(-3);
@@ -60,7 +60,7 @@ export function toast(title: string, note = '') {
   window.setTimeout(() => dismiss(item.id), 4500);
 }
 
-/** Live region that renders toasts created by toast(). */
+  /** Live region that renders toasts created by toast(). */
 export function ToastRegion() {
   const list = useSyncExternalStore(subscribe, getSnapshot, getServerSnapshot);
   return (
@@ -79,10 +79,15 @@ export function ToastRegion() {
 }
 
 export interface Props {
+  /** Title text. */
   title: string;
+  /** Supporting text. */
   note?: string;
+  /** Extra CSS classes. */
   className?: string;
+  /** Marks a toast as leaving. */
   removing?: boolean;
+  /** Called when the toast is dismissed. */
   onDismiss?: () => void;
 }
 

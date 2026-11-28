@@ -4,12 +4,19 @@ import './form-field.css';
 
 export interface Props {
 
+  /** Accessible label. */
   label?: string;
+  /** Id of the form field it labels. */
   forId?: string;
+  /** Supporting text below the label. */
   hint?: string;
+  /** Error text shown below the field. */
   error?: string;
+  /** Marks the field as optional. */
   optional?: boolean;
+  /** Extra CSS classes. */
   className?: string;
+  /** Content rendered inside the component. */
   children?: ReactNode;
 }
 

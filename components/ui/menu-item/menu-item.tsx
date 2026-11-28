@@ -4,13 +4,21 @@ import '../menu/menu.css';
 
 export interface Props {
 
+  /** Icon name from the library icon set. */
   icon?: string;
+  /** Accessible label. */
   label?: string;
+  /** Supporting text below the label. */
   hint?: string;
+  /** Keyboard shortcut text. */
   kbd?: string;
+  /** Extra search words. */
   keywords?: string | string[];
+  /** Link destination. */
   href?: string;
+  /** Blocks interaction. */
   disabled?: boolean;
+  /** Content rendered inside the component. */
   children?: ReactNode;
 }
 

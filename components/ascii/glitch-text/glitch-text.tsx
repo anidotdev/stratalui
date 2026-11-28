@@ -6,7 +6,9 @@ const GLITCH_CHARS = '#%&@$*+=~<>/\\|_-';
 
 export interface Props {
 
+  /** Text to render. */
   text: string;
+  /** Extra CSS classes. */
   className?: string;
 }
 

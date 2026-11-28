@@ -5,13 +5,21 @@ import '../../ui/status-badge/status-badge.css';
 
 export interface Props {
 
+  /** Terminal prompt text. */
   prompt: string;
+  /** Title text. */
   title?: string;
+  /** Status label. */
   status?: string;
+  /** Shows decorative ASCII art. */
   withArt?: boolean;
+  /** Extra CSS classes. */
   className?: string;
+  /** Content rendered inside the component. */
   children?: ReactNode;
+  /** Shows ASCII art. */
   art?: ReactNode;
+  /** Footer content. */
   footer?: ReactNode;
 }
 

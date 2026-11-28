@@ -4,8 +4,11 @@ import './ascii-box.css';
 
 export interface Props {
 
+  /** Title text. */
   title?: string;
+  /** Extra CSS classes. */
   className?: string;
+  /** Content rendered inside the component. */
   children?: ReactNode;
 }
 

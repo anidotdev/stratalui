@@ -5,12 +5,19 @@ import './chip.css';
 
 export interface Props {
 
+  /** Link destination. */
   href?: string;
+  /** Control size. */
   size?: 'sm' | 'md' | 'lg';
+  /** Id of the initially active item. */
   active?: boolean;
+  /** Shows a status dot. */
   dot?: boolean;
+  /** Allows the chip to be clicked. */
   interactive?: boolean;
+  /** Extra CSS classes. */
   className?: string;
+  /** Content rendered inside the component. */
   children?: ReactNode;
 }
 

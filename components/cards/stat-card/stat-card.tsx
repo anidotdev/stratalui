@@ -3,12 +3,19 @@ import { sparkline } from '../../../lib/ascii';
 
 export interface Props {
 
+  /** Accessible label. */
   label: string;
+  /** Controlled value. */
   value: string;
+  /** Decimal part of the metric value. */
   decimal?: string;
+  /** Change shown beside the value. */
   delta?: string;
+  /** Values used to draw the trend. */
   series?: number[];
+  /** Supporting text. */
   note?: string;
+  /** Width of the sparkline. */
   sparkWidth?: number;
 }
 

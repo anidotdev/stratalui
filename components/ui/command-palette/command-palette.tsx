@@ -18,14 +18,23 @@ export type PaletteFilter = (item: PaletteItemInfo, query: string) => boolean;
 
 export interface Props {
 
+  /** Stable id used by dialog helpers. */
   id: string;
+  /** Placeholder text. */
   placeholder?: string;
+  /** Extra CSS classes. */
   className?: string;
+  /** Controls whether the component is open. */
   open?: boolean;
+  /** Called when the open state changes. */
   onOpenChange?: (open: boolean) => void;
+  /** Controlled search text. */
   query?: string;
+  /** Called when the search text changes. */
   onQueryChange?: (query: string) => void;
+  /** Custom matcher for search results. */
   filter?: PaletteFilter;
+  /** Content rendered inside the component. */
   children?: ReactNode;
 }
 

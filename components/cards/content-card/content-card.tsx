@@ -6,14 +6,23 @@ import Icon from '../../ui/icon/icon.tsx';
 
 export interface Props {
 
+  /** Link destination. */
   href?: string;
+  /** ASCII glyph shown in the card. */
   glyph?: string;
+  /** Small label above the title. */
   eyebrow?: string;
+  /** Title text. */
   title: string;
+  /** Short body text. */
   excerpt?: string;
+  /** Tag labels. */
   tags?: string[];
+  /** Metadata line. */
   meta?: string;
+  /** Small badge label. */
   badge?: string;
+  /** Extra CSS classes. */
   className?: string;
 }
 

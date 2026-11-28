@@ -3,9 +3,13 @@ import { rule } from '../../../lib/ascii';
 
 export interface Props {
 
+  /** Visual style. */
   variant?: 'line' | 'double' | 'dot' | 'density' | 'labeled';
+  /** Accessible label. */
   label?: string;
+  /** Uses a stronger treatment. */
   strong?: boolean;
+  /** Extra CSS classes. */
   className?: string;
 }
 

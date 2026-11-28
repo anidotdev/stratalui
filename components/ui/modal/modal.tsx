@@ -6,13 +6,21 @@ import Icon from '../icon/icon.tsx';
 
 export interface Props {
 
+  /** Stable id used by dialog helpers. */
   id: string;
+  /** Title text. */
   title: string;
+  /** Supporting text. */
   note?: string;
+  /** Extra CSS classes. */
   className?: string;
+  /** Controls whether the component is open. */
   open?: boolean;
+  /** Called when the open state changes. */
   onOpenChange?: (open: boolean) => void;
+  /** Content rendered inside the component. */
   children?: ReactNode;
+  /** Footer content. */
   footer?: ReactNode;
 }
 

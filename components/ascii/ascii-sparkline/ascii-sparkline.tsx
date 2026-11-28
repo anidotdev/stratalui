@@ -5,10 +5,15 @@ import { asciiSparklineVariants } from './ascii-sparkline.variants';
 
 export interface Props {
 
+  /** Values used to draw the trend. */
   series: number[];
+  /** Width value. */
   width?: number;
+  /** Accessible label. */
   label?: string;
+  /** Control size. */
   size?: 'sm' | 'md';
+  /** Extra CSS classes. */
   className?: string;
 }
 

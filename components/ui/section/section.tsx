@@ -3,9 +3,13 @@ import { cn } from '../../../lib/cn';
 
 export interface Props {
 
+  /** Stable id used by dialog helpers. */
   id?: string;
+  /** Uses tighter section padding. */
   tight?: boolean;
+  /** Extra CSS classes. */
   className?: string;
+  /** Content rendered inside the component. */
   children?: ReactNode;
 }
 

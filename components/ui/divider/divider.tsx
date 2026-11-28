@@ -4,8 +4,11 @@ import './divider.css';
 
 export interface Props {
 
+  /** Visual style. */
   variant?: 'solid' | 'dashed' | 'labeled';
+  /** Accessible label. */
   label?: string;
+  /** Extra CSS classes. */
   className?: string;
 }
 

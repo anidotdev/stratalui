@@ -5,10 +5,15 @@ import './ascii-spinner.css';
 
 export interface Props {
 
+  /** Accessible label. */
   label?: string;
+  /** Control size. */
   size?: 'sm' | 'lg';
+  /** Uses the orange accent. */
   signal?: boolean;
+  /** Animation frames. */
   frames?: string[];
+  /** Extra CSS classes. */
   className?: string;
 }
 

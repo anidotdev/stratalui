@@ -4,8 +4,11 @@ import './status-badge.css';
 
 export interface Props {
 
+  /** Uses the dark surface treatment. */
   dark?: boolean;
+  /** Extra CSS classes. */
   className?: string;
+  /** Content rendered inside the component. */
   children?: ReactNode;
 }
 

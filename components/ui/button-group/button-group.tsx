@@ -5,9 +5,13 @@ import './button-group.css';
 
 export interface Props {
 
+  /** Visual style. */
   variant?: 'attached' | 'segmented' | 'split' | 'pair';
+  /** Accessible label. */
   label?: string;
+  /** Extra CSS classes. */
   className?: string;
+  /** Content rendered inside the component. */
   children?: ReactNode;
 }
 

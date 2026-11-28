@@ -1,9 +1,13 @@
 
 export interface Props {
 
+  /** Form field name. */
   name: string;
+  /** Control size. */
   size?: number;
+  /** Icon stroke width. */
   stroke?: number;
+  /** Extra CSS classes. */
   className?: string;
 }
 

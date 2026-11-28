@@ -4,11 +4,17 @@ import { asciiField, type FieldShape } from '../../../lib/ascii';
 
 export interface Props {
 
+  /** ASCII border shape. */
   shape?: FieldShape;
+  /** Column count. */
   cols?: number;
+  /** Native textarea row count. */
   rows?: number;
+  /** Seed for deterministic ASCII output. */
   seed?: number;
+  /** Accessible label. */
   label?: string;
+  /** Extra CSS classes. */
   className?: string;
 }
 

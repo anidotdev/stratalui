@@ -8,10 +8,16 @@ import SelectChip from '../select-chip/select-chip.tsx';
 
 export interface Props {
 
+  /** Stable id used by dialog helpers. */
   id?: string;
+  /** Placeholder text. */
   placeholder?: string;
-  /** @deprecated No longer used; kept so existing consumers still typecheck. */
+  /**
+   * Deprecated suggestions list. The composer ignores it.
+   * @deprecated No longer used; kept so existing consumers still typecheck.
+   */
   suggestions?: string[];
+  /** Content rendered inside the component. */
   children?: ReactNode;
 }
 

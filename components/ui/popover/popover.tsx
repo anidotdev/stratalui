@@ -29,13 +29,21 @@ function bindGlobal() {
 
 export interface Props {
 
+  /** Popover alignment. */
   align?: 'start' | 'end' | 'center';
+  /** Accessible label. */
   label?: string;
+  /** Extra CSS classes. */
   className?: string;
+  /** Extra classes for the popover panel. */
   panelClass?: string;
+  /** Controls whether the component is open. */
   open?: boolean;
+  /** Called when the open state changes. */
   onOpenChange?: (open: boolean) => void;
+  /** Content rendered inside the component. */
   children?: ReactNode;
+  /** Element that opens the popover. */
   trigger?: ReactNode;
 }
 

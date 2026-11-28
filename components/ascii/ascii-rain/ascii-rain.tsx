@@ -5,9 +5,13 @@ import { rainColumns } from '../../../lib/ascii';
 
 export interface Props {
 
+  /** Badge value shown beside the label. */
   count?: number;
+  /** Seed for deterministic ASCII output. */
   seed?: number;
+  /** Height value. */
   height?: number;
+  /** Extra CSS classes. */
   className?: string;
 }
 

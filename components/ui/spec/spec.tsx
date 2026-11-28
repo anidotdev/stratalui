@@ -3,10 +3,15 @@ import { cn } from '../../../lib/cn';
 
 export interface Props {
 
+  /** Accessible label. */
   label: string;
+  /** Supporting text. */
   note?: string;
+  /** Uses the wide container width. */
   wide?: boolean;
+  /** Extra CSS classes. */
   className?: string;
+  /** Content rendered inside the component. */
   children?: ReactNode;
 }
 

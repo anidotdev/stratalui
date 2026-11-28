@@ -4,13 +4,21 @@ import Icon from '../icon/icon.tsx';
 
 export interface Props {
 
+  /** Stable id used by dialog helpers. */
   id?: string;
+  /** Form field name. */
   name?: string;
+  /** Options shown in the menu. */
   options: Array<{ value: string; label: string }>;
+  /** Controlled value. */
   value?: string;
+  /** Blocks interaction. */
   disabled?: boolean;
+  /** Applies invalid styling. */
   invalid?: boolean;
+  /** Id of the element that describes the input. */
   describedBy?: string;
+  /** Extra CSS classes. */
   className?: string;
   [key: string]: unknown;
 }

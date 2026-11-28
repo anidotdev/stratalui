@@ -11,14 +11,23 @@ export interface Option {
 }
 
 export interface Props {
+  /** Options shown in the menu. */
   options: Option[];
+  /** Controlled value. */
   value?: string;
+  /** Initial value when uncontrolled. */
   defaultValue?: string;
+  /** Called when the value changes. */
   onValueChange?: (value: string) => void;
+  /** Label for the menu group. */
   menuLabel?: string;
+  /** Accessible label. */
   label?: string;
+  /** Label shown before a selection. */
   placeholderLabel?: string;
+  /** Icon name from the library icon set. */
   icon?: string;
+  /** Popover alignment. */
   align?: 'start' | 'end' | 'center';
 }
 

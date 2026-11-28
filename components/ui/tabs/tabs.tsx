@@ -5,10 +5,15 @@ import './tabs.css';
 
 export interface Props {
 
+  /** Tab ids and labels. */
   tabs: Array<{ id: string; label: string }>;
+  /** Id of the initially active item. */
   active?: string;
+  /** Accessible label. */
   label?: string;
+  /** Extra CSS classes. */
   className?: string;
+  /** Content rendered inside the component. */
   children?: ReactNode;
 }
 

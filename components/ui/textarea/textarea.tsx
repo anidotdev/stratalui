@@ -3,14 +3,23 @@ import './textarea.css';
 
 export interface Props {
 
+  /** Stable id used by dialog helpers. */
   id?: string;
+  /** Form field name. */
   name?: string;
+  /** Placeholder text. */
   placeholder?: string;
+  /** Controlled value. */
   value?: string;
+  /** Blocks interaction. */
   disabled?: boolean;
+  /** Applies invalid styling. */
   invalid?: boolean;
+  /** Id of the element that describes the input. */
   describedBy?: string;
+  /** Native textarea row count. */
   rows?: number;
+  /** Extra CSS classes. */
   className?: string;
   [key: string]: unknown;
 }

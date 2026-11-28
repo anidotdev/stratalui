@@ -3,11 +3,17 @@ import './ascii-progress.css';
 
 export interface Props {
 
+  /** Controlled value. */
   value: number;
+  /** Width value. */
   width?: number;
+  /** Accessible label. */
   label: string;
+  /** Left metadata text. */
   metaLeft?: string;
+  /** Right metadata text. */
   metaRight?: string;
+  /** Extra CSS classes. */
   className?: string;
 }
 

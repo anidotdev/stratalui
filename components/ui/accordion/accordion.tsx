@@ -3,9 +3,13 @@ import './accordion.css';
 
 export interface Props {
 
+  /** Content items rendered by the component. */
   items: Array<{ question: string; answer: string }>;
+  /** Form field name. */
   name?: string;
+  /** Controls whether the component is open. */
   open?: number;
+  /** Extra CSS classes. */
   className?: string;
 }
 

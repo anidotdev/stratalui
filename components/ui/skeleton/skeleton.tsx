@@ -5,9 +5,13 @@ import './skeleton.css';
 
 export interface Props {
 
+  /** Visual style. */
   variant?: 'text' | 'circle' | 'card';
+  /** Width value. */
   width?: string;
+  /** Height value. */
   height?: string;
+  /** Extra CSS classes. */
   className?: string;
 }
 

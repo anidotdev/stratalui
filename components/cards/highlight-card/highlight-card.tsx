@@ -4,10 +4,15 @@ import './highlight-card.css';
 
 export interface Props {
 
+  /** Accessible label. */
   label?: string;
+  /** Controlled value. */
   value?: string;
+  /** Decimal part of the metric value. */
   decimal?: string;
+  /** Extra CSS classes. */
   className?: string;
+  /** Content rendered inside the component. */
   children?: ReactNode;
 }
 

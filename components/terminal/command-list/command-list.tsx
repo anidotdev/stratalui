@@ -2,7 +2,9 @@ import './command-list.css';
 
 export interface Props {
 
+  /** Content items rendered by the component. */
   items: Array<{ command: string; description?: string; href?: string }>;
+  /** Accessible label. */
   label?: string;
 }
 

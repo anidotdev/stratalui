@@ -4,8 +4,10 @@ import './kbd.css';
 
 export interface Props {
 
+  /** Extra CSS classes. */
   className?: string;
   [key: string]: unknown;
+  /** Content rendered inside the component. */
   children?: ReactNode;
 }
 

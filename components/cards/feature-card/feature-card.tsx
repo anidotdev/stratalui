@@ -4,10 +4,15 @@ import './feature-card.css';
 
 export interface Props {
 
+  /** Small label above the title. */
   eyebrow?: string;
+  /** Title text. */
   title: string;
+  /** Main card content. */
   body?: string;
+  /** Extra CSS classes. */
   className?: string;
+  /** Content rendered inside the component. */
   children?: ReactNode;
 }
 

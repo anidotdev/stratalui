@@ -7,20 +7,34 @@ import { buttonVariants } from './button.variants';
 
 export interface Props {
 
+  /** Visual style. */
   variant?: 'primary' | 'secondary' | 'inverted' | 'ghost';
+  /** Control size. */
   size?: 'sm' | 'md' | 'lg';
+  /** Link destination. */
   href?: string;
+  /** Icon name from the library icon set. */
   icon?: string;
+  /** Icon name shown after the label. */
   iconAfter?: string;
+  /** Badge value shown beside the label. */
   count?: number | string;
+  /** Shows a loading state. */
   loading?: boolean;
+  /** Blocks interaction. */
   disabled?: boolean;
+  /** Shows only the icon and hides the label visually. */
   iconOnly?: boolean;
+  /** Stretches the control to the available width. */
   block?: boolean;
+  /** Native button type. */
   type?: 'button' | 'submit' | 'reset';
+  /** Accessible name for icon-only controls. */
   ariaLabel?: string;
+  /** Extra CSS classes. */
   className?: string;
   [key: string]: unknown;
+  /** Content rendered inside the component. */
   children?: ReactNode;
 }
 

@@ -4,12 +4,19 @@ import './avatar.css';
 
 export interface Props {
 
+  /** Image source URL. */
   src?: string;
+  /** Alternative text. */
   alt?: string;
+  /** Fallback initials. */
   initials?: string;
+  /** Control size. */
   size?: number;
+  /** Uses the orange accent. */
   signal?: boolean;
+  /** Extra CSS classes. */
   className?: string;
+  /** Content rendered inside the component. */
   children?: ReactNode;
 }
 

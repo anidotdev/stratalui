@@ -4,11 +4,17 @@ import { bar } from '../../../lib/ascii';
 
 export interface Props {
 
+  /** Content items rendered by the component. */
   items: Array<{ label: string; value: number }>;
+  /** Maximum value. */
   max?: number;
+  /** Width value. */
   width?: number;
+  /** Unit shown after the value. */
   unit?: string;
+  /** Accessible label. */
   label?: string;
+  /** Extra CSS classes. */
   className?: string;
 }
 

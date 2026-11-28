@@ -4,9 +4,13 @@ import './tooltip.css';
 
 export interface Props {
 
+  /** Accessible label. */
   label: string;
+  /** Stable id used by dialog helpers. */
   id: string;
+  /** Extra CSS classes. */
   className?: string;
+  /** Content rendered inside the component. */
   children?: ReactNode;
 }
 

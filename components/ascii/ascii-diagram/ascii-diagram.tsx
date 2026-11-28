@@ -4,8 +4,11 @@ import { asciiDiagram, type DiagramPreset } from '../../../lib/ascii';
 
 export interface Props {
 
+  /** Named ASCII preset. */
   preset?: DiagramPreset;
+  /** Accessible label. */
   label: string;
+  /** Extra CSS classes. */
   className?: string;
 }
 

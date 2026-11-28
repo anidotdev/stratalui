@@ -3,9 +3,13 @@ import { avatarArt } from '../../../lib/ascii';
 
 export interface Props {
 
+  /** Seed for deterministic ASCII output. */
   seed: string;
+  /** Control size. */
   size?: number;
+  /** Accessible label. */
   label?: string;
+  /** Extra CSS classes. */
   className?: string;
 }
 
