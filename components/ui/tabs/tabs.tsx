@@ -17,17 +17,17 @@ export default function Tabs({ tabs, active, label = 'sections', className = '',
   const rootRef = useRef<HTMLDivElement>(null);
   const [current, setCurrent] = useState(active ?? tabs[0]?.id);
 
-  const panels = () => Array.from(rootRef.current?.querySelectorAll<HTMLElement>('[role="tabpanel"]') ?? []);
+  const panels = () => Array.from(rootRef.current?.querySelectorAll<HTMLElement>(':scope > [role="tabpanel"]') ?? []);
 
   const activate = (index: number, focus = false) => {
     const key = tabs[index].id;
     setCurrent(key);
     panels().forEach((panel, i) => { panel.hidden = (panel.dataset.tabPanel ?? tabs[i]?.id) !== key; });
-    if (focus) rootRef.current?.querySelectorAll<HTMLButtonElement>('[role="tab"]')[index]?.focus();
+    if (focus) rootRef.current?.querySelectorAll<HTMLButtonElement>(':scope > .tabs-list [role="tab"]')[index]?.focus();
   };
 
   useEffect(() => {
-    const buttons = Array.from(rootRef.current?.querySelectorAll<HTMLButtonElement>('[role="tab"]') ?? []);
+    const buttons = Array.from(rootRef.current?.querySelectorAll<HTMLButtonElement>(':scope > .tabs-list [role="tab"]') ?? []);
     const list = panels();
     buttons.forEach((button, i) => {
       const tab = tabs[i];
