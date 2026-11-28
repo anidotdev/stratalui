@@ -1,4 +1,4 @@
-import { useEffect } from 'react';
+import { useEffect, useState } from 'react';
 import { createRoot } from 'react-dom/client';
 import {
   Accordion,
@@ -24,6 +24,7 @@ import 'stratalui/tokens/index.css';
 import 'stratalui/tokens/animations.css';
 
 function App() {
+  const [count, setCount] = useState(3);
   useEffect(() => {
     const onKey = (event: KeyboardEvent) => {
       if ((event.metaKey || event.ctrlKey) && event.key.toLowerCase() === 'k') {
@@ -55,7 +56,7 @@ function App() {
           <Button loading>loading</Button>
           <Button disabled>disabled</Button>
           <Button icon="plus" iconOnly ariaLabel="add item" />
-          <Button count={3}>with count</Button>
+          <Button count={count} onClick={() => setCount((value) => value + 1)}>with count</Button>
           <Button href="#" iconAfter="arrow-right">link</Button>
         </div>
         <div className="row">
