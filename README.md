@@ -46,6 +46,8 @@ import { cn } from 'stratalui/lib/cn';
 - `Modal` and `CommandPalette` register with `hooks/use-dialog.ts`; `openDialog(id)` and
   `openCommandPalette(id)` open a mounted, uncontrolled dialog. Bind Ctrl/Cmd+K in the host.
 - `Tabs` matches panels by `data-tab-panel`; without it, panels are matched in DOM order.
+- `CommandPalette` filters children by label, group and `MenuItem` keywords; use `query`/`onQueryChange`
+  or `filter` to control matching.
 - Dialog registration and toasts are module singletons — ship one copy of the library.
 
 ## Playground and checks

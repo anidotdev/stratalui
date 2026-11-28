@@ -8,12 +8,14 @@ export interface Props {
   label?: string;
   hint?: string;
   kbd?: string;
+  keywords?: string | string[];
   href?: string;
   disabled?: boolean;
   children?: ReactNode;
 }
 
-export default function MenuItem({ icon, label, hint, kbd, href, disabled = false, children }: Props) {
+export default function MenuItem({ icon, label, hint, kbd, keywords, href, disabled = false, children }: Props) {
+  const keywordText = Array.isArray(keywords) ? keywords.join(' ') : keywords;
   return (
     <>{
   href ? (
@@ -22,6 +24,7 @@ export default function MenuItem({ icon, label, hint, kbd, href, disabled = fals
       className="menu-item"
       role="menuitem"
       tabIndex={-1}
+      data-keywords={keywordText}
       aria-disabled={disabled ? 'true' : undefined}
     >
       {icon && <Icon name={icon} size={16} />}
@@ -30,7 +33,7 @@ export default function MenuItem({ icon, label, hint, kbd, href, disabled = fals
       {hint && !kbd && <span className="menu-hint">{hint}</span>}
     </a>
   ) : (
-    <button type="button" className="menu-item" role="menuitem" tabIndex={-1} disabled={disabled}>
+    <button type="button" className="menu-item" role="menuitem" tabIndex={-1} data-keywords={keywordText} disabled={disabled}>
       {icon && <Icon name={icon} size={16} />}
       <span>{label ?? children}</span>
       {kbd && <kbd className="kbd">{kbd}</kbd>}

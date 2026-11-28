@@ -86,9 +86,18 @@ function App() {
         <CommandPalette id="pg-palette" placeholder="pick a command...">
           <div className="palette-group">
             <div className="menu-label">playground</div>
-            <MenuItem icon="layers" label="show a toast" href="#" />
-            <MenuItem icon="code" label="open the modal" href="#" />
-            <MenuItem icon="book" label="focus the composer" href="#" />
+            <MenuItem icon="layers" label="show a toast" keywords={['alert', 'notification']} href="#cmd-toast" />
+            <MenuItem icon="code" label="open the modal" keywords="dialog" href="#cmd-modal" />
+            <MenuItem icon="book" label="focus the composer" keywords="input" href="#cmd-composer" />
+          </div>
+          <div className="palette-group">
+            <div className="menu-label">navigation</div>
+            <MenuItem icon="arrow-right" label="go to buttons" keywords="jump controls" href="#cmd-buttons" />
+            <MenuItem icon="arrow-right" label="go to cards" keywords="jump metrics" href="#cmd-cards" />
+          </div>
+          <div className="palette-group">
+            <div className="menu-label">help</div>
+            <MenuItem icon="paper" label="read the readme" keywords="docs" href="#cmd-readme" />
           </div>
         </CommandPalette>
       </section>

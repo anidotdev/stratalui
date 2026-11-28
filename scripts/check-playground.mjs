@@ -95,7 +95,57 @@ try {
   });
   check(paletteOutline.style === 'none' || paletteOutline.width === '0px',
     `Focused palette input has a visible outline: ${JSON.stringify(paletteOutline)}`);
+
+  await page.evaluate(() => { location.hash = ''; });
+  await paletteInput.fill('jump');
+  const filtered = await page.evaluate(() => ({
+    items: [...document.querySelectorAll('dialog[open] .palette-results .menu-item')]
+      .filter((item) => !item.closest('[hidden]'))
+      .map((item) => item.textContent.trim()),
+    groups: [...document.querySelectorAll('dialog[open] .palette-results .palette-group:not([data-empty])')]
+      .filter((group) => !group.hidden)
+      .map((group) => group.querySelector('.menu-label')?.textContent.trim()),
+    active: document.querySelector('dialog[open] .palette-results .menu-item.is-active')?.textContent.trim(),
+  }));
+  check(filtered.items.join('|') === 'go to buttons|go to cards', `Filter returned: ${filtered.items.join(', ')}`);
+  check(filtered.groups.join(',') === 'navigation', `Filter left groups: ${filtered.groups.join(', ')}`);
+  check(filtered.active === 'go to buttons', `First match was not active: ${filtered.active}`);
+  await paletteInput.press('Enter');
+  check(await page.evaluate(() => location.hash) === '#cmd-buttons', 'Enter did not run the first match');
+
+  await paletteInput.focus();
+  await page.keyboard.press('ArrowDown');
+  await page.keyboard.press('ArrowDown');
+  await page.keyboard.press('Home');
+  await page.keyboard.press('End');
+  const keyboardActive = await page.evaluate(() => document.activeElement?.textContent.trim());
+  check(keyboardActive === 'go to cards', `Arrow/Home/End left the wrong item active: ${keyboardActive}`);
+
+  await paletteInput.fill('no-such-command');
+  const empty = await page.evaluate(() => ({
+    items: [...document.querySelectorAll('dialog[open] .palette-results .menu-item')]
+      .filter((item) => !item.closest('[hidden]')).length,
+    groups: [...document.querySelectorAll('dialog[open] .palette-results .palette-group:not([data-empty])')]
+      .filter((group) => !group.hidden).length,
+    text: document.querySelector('dialog[open] .palette-results [data-empty]:not([hidden])')?.textContent.trim(),
+  }));
+  check(empty.items === 0 && empty.groups === 0, 'Empty query left items or groups visible');
+  check(empty.text === 'no results', `Empty state missing: ${empty.text}`);
   await page.keyboard.press('Escape');
+
+  await page.getByRole('button', { name: 'open command palette' }).click();
+  await page.waitForFunction(() => document.querySelector('dialog[open] .palette-input')?.value === '', null, { timeout: 1000 })
+    .catch(() => {});
+  check(await page.locator('dialog[open] .palette-input').inputValue() === '', 'Palette query did not reset on open');
+  await page.keyboard.press('Escape');
+
+  await page.getByRole('button', { name: 'open modal' }).click();
+  check(await page.locator('dialog#pg-modal[open]').count() === 1, 'Modal stopped opening after palette filtering');
+  await page.keyboard.press('Escape');
+  await page.getByRole('button', { name: 'fire toast' }).click();
+  check(await page.locator('#toast-region').isVisible(), 'Toast stopped working after palette filtering');
+  await page.locator('.composer-input').fill('still works');
+  check(await page.locator('.composer-input').inputValue() === 'still works', 'Composer stopped accepting input');
 
   const dom = await page.evaluate(() => {
     const visible = (el) => {

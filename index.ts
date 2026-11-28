@@ -9,6 +9,7 @@ export { default as Checkbox } from './components/ui/checkbox';
 export { default as Chip } from './components/ui/chip';
 export { default as CommandPalette } from './components/ui/command-palette';
 export { openCommandPalette } from './components/ui/command-palette';
+export type { PaletteFilter, PaletteItemInfo } from './components/ui/command-palette';
 export { default as Composer } from './components/ui/composer';
 export { default as Container } from './components/ui/container';
 export { default as CountBadge } from './components/ui/count-badge';
