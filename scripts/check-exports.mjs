@@ -15,6 +15,7 @@ const problems = [];
 const forbidden = [
   ['playground', (file) => file.startsWith('playground/')],
   ['scripts', (file) => file.startsWith('scripts/')],
+  ['docs', (file) => file.startsWith('docs/')],
   ['baseline', (file) => file.startsWith('baseline/')],
   ['node_modules', (file) => file.split('/').includes('node_modules')],
   ['.env', (file) => file.split('/').some((part) => part === '.env' || part.startsWith('.env.'))],

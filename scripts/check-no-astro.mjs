@@ -3,12 +3,15 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const root = fileURLToPath(new URL('..', import.meta.url));
+const skipDirs = new Set(['docs', 'node_modules', '.git']);
 
 async function* files(dir) {
   for (const entry of await readdir(dir, { withFileTypes: true })) {
     const full = path.join(dir, entry.name);
-    if (entry.isDirectory()) yield* files(full);
-    else if (entry.name.endsWith('.astro')) yield full;
+    if (entry.isDirectory()) {
+      if (skipDirs.has(entry.name)) continue;
+      yield* files(full);
+    } else if (entry.name.endsWith('.astro')) yield full;
   }
 }
 
