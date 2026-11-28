@@ -3,7 +3,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const name = process.argv[2];
-if (!name) throw new Error('Usage: node src/design-system/scripts/add-component.mjs <component> [destination]');
+if (!name) throw new Error('Usage: node scripts/add-component.mjs <component> [destination]');
 const repo = fileURLToPath(new URL('..', import.meta.url));
 const dest = path.resolve(process.argv[3] ?? '.');
 const registry = JSON.parse(await readFile(path.join(repo, 'registry.json'), 'utf8'));
@@ -17,7 +17,7 @@ async function add(itemName) {
   seen.add(itemName);
   for (const dep of item.registryDependencies ?? []) await add(dep);
   for (const file of item.files) {
-    const target = path.join(dest, 'src/design-system', file);
+    const target = path.join(dest, file);
     await mkdir(path.dirname(target), { recursive: true });
     await copyFile(path.join(repo, file), target);
   }

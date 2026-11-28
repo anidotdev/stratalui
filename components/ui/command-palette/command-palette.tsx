@@ -1,4 +1,5 @@
 import { useEffect } from 'react';
+import type { ReactNode } from 'react';
 import { cn } from '../../../lib/cn';
 import { useDialog } from '../../../hooks/use-dialog';
 import './command-palette.css';
@@ -14,9 +15,10 @@ export interface Props {
   className?: string;
   open?: boolean;
   onOpenChange?: (open: boolean) => void;
+  children?: ReactNode;
 }
 
-export default function CommandPalette({ id, placeholder = 'search models, lessons, papers...', className = '', open, onOpenChange }: Props) {
+export default function CommandPalette({ id, placeholder = 'type to filter...', className = '', open, onOpenChange, children }: Props) {
   const { ref, isOpen } = useDialog(id, open, onOpenChange);
 
   useEffect(() => {
@@ -31,13 +33,13 @@ export default function CommandPalette({ id, placeholder = 'search models, lesso
     const dialog = ref.current;
     if (!dialog) return;
     const input = dialog.querySelector<HTMLInputElement>('.palette-input');
-    const items = () => Array.from(dialog.querySelectorAll<HTMLAnchorElement>('.palette-results .menu-item'));
+    const items = () => Array.from(dialog.querySelectorAll<HTMLElement>('.palette-results .menu-item'));
     const onKey = (event: KeyboardEvent) => {
       const list = items();
       if (!list.length) return;
       if (event.key === 'ArrowDown' || event.key === 'ArrowUp') {
         event.preventDefault();
-        const index = list.indexOf(document.activeElement as HTMLAnchorElement);
+        const index = list.indexOf(document.activeElement as HTMLElement);
         const step = event.key === 'ArrowDown' ? 1 : -1;
         const next = index < 0 ? (step > 0 ? 0 : list.length - 1) : (index + step + list.length) % list.length;
         list[next].focus();
@@ -70,40 +72,7 @@ export default function CommandPalette({ id, placeholder = 'search models, lesso
     <kbd className="kbd">esc</kbd>
   </div>
   <div className="palette-results">
-    <div className="palette-group">
-      <div className="menu-label">models</div>
-      <a href="/models/attention/" className="menu-item">
-        <Icon name="layers" size={16} />
-        <span>attention, from scratch</span>
-        <span className="menu-hint">model</span>
-      </a>
-      <a href="/models/gradient-descent/" className="menu-item">
-        <Icon name="layers" size={16} />
-        <span>gradient descent</span>
-        <span className="menu-hint">model</span>
-      </a>
-    </div>
-    <div className="palette-group">
-      <div className="menu-label">lessons</div>
-      <a href="/lessons/scaled-dot-product/" className="menu-item">
-        <Icon name="book" size={16} />
-        <span>why we divide by sqrt(d)</span>
-        <span className="menu-hint">9 min</span>
-      </a>
-      <a href="/lessons/training-loop/" className="menu-item">
-        <Icon name="code" size={16} />
-        <span>a training loop, line by line</span>
-        <span className="menu-hint">12 min</span>
-      </a>
-    </div>
-    <div className="palette-group">
-      <div className="menu-label">papers</div>
-      <a href="/papers/attention-is-all-you-need/" className="menu-item">
-        <Icon name="paper" size={16} />
-        <span>attention is all you need</span>
-        <span className="menu-hint">paper</span>
-      </a>
-    </div>
+    {children}
   </div>
   <div className="palette-foot">
     <span><kbd className="kbd">↑</kbd><kbd className="kbd">↓</kbd> move</span>
