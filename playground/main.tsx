@@ -130,9 +130,9 @@ function App() {
 
       <section className="stack">
         <h2 className="h2">Cards &amp; terminal</h2>
-        <div className="row">
+        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: 16 }}>
           <StatCard label="requests" value="1" decimal="24" delta="+18%" series={[3, 5, 4, 8, 6, 9, 7, 11]} note="sample series" />
-          <StatCard label="latency" value="42" delta="ms" note="no series this time" />
+          <StatCard label="latency" value="42" delta="ms" series={[9, 8, 7, 7, 6, 5, 5, 4]} note="ms per request" />
         </div>
         <TerminalWindow prompt="~/playground" title="session" withArt={false}>
           <CommandList items={[
