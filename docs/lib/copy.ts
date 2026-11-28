@@ -1,6 +1,7 @@
 import { toast } from 'stratalui';
 
 export async function copyText(text: string, message = 'copied') {
+  let copied = true;
   try {
     await navigator.clipboard.writeText(text);
   } catch {
@@ -11,8 +12,8 @@ export async function copyText(text: string, message = 'copied') {
     field.style.opacity = '0';
     document.body.append(field);
     field.select();
-    document.execCommand('copy');
+    copied = document.execCommand('copy');
     field.remove();
   }
-  toast(message, 'stratalui docs');
+  toast(copied ? message : 'copy failed', 'stratalui docs');
 }

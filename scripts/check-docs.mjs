@@ -100,6 +100,17 @@ try {
   await page.locator('#toast-region').waitFor({ state: 'visible', timeout: 5000 });
   check(await page.locator('#toast-region').isVisible(), 'Copy page did not show a toast');
 
+  await page.evaluate(() => {
+    Object.defineProperty(navigator, 'clipboard', {
+      configurable: true,
+      value: { writeText: () => Promise.reject(new Error('blocked')) },
+    });
+    document.execCommand = () => false;
+  });
+  await page.getByRole('button', { name: 'Copy page' }).click();
+  await page.getByText('copy failed').waitFor({ timeout: 5000 });
+  check(await page.getByText('copy failed').count() > 0, 'Failed copy did not warn');
+
   await page.keyboard.press('Control+k');
   check(await page.locator('dialog#docs-search[open]').count() === 1, 'Ctrl+K did not open search');
   await page.locator('dialog#docs-search .palette-input').fill('button');
