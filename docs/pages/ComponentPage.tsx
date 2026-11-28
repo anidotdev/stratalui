@@ -17,7 +17,7 @@ interface Props {
 export default function ComponentPage({ component }: Props) {
   const { previous, next } = getNeighbors(component.slug);
   const { source, file } = getExample(component.slug);
-  const usage = `import { ${component.title} } from 'stratalui';`;
+  const usage = `import { ${component.exportName} } from 'stratalui';`;
 
   return (
     <div className="docs-page">

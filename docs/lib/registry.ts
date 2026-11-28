@@ -1,4 +1,5 @@
 import registryJson from 'stratalui/registry.json';
+import packageJson from 'stratalui/package.json';
 import propsJson from '../generated/props.json';
 
 export interface RegistryItem {
@@ -15,6 +16,7 @@ export interface PropRow {
   required: boolean;
   description: string;
   default: string;
+  deprecated: string;
 }
 
 export type Category = 'ui' | 'cards' | 'ascii' | 'terminal';
@@ -22,6 +24,7 @@ export type Category = 'ui' | 'cards' | 'ascii' | 'terminal';
 export interface ComponentInfo {
   slug: string;
   title: string;
+  exportName: string;
   description: string;
   category: Category;
   categoryLabel: string;
@@ -98,6 +101,7 @@ const categoryLabels: Record<Category, string> = {
 };
 
 const toTitle = (slug: string) => slug.split('-').map((part) => part[0].toUpperCase() + part.slice(1)).join(' ');
+const toExportName = (slug: string) => toTitle(slug).replace(/\s/g, '');
 
 export const categories: Category[] = ['ui', 'cards', 'ascii', 'terminal'];
 
@@ -106,6 +110,7 @@ export const components: ComponentInfo[] = registry.items.map((item) => {
   return {
     slug: item.name,
     title: toTitle(item.name),
+    exportName: toExportName(item.name),
     description: descriptions[item.name] ?? 'A stratalui component.',
     category,
     categoryLabel: categoryLabels[category],
@@ -156,5 +161,5 @@ export const searchItems: SearchItem[] = [
   })),
 ];
 
-export const packageVersion = '0.1.0';
+export const packageVersion = packageJson.version;
 export const repositoryUrl = 'https://github.com/anidotdev/stratalui';

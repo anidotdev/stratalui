@@ -14,7 +14,7 @@ import {
 import CodeBlock from '../components/CodeBlock';
 import Heading from '../components/Heading';
 import Link from '../components/Link';
-import { packageVersion } from '../lib/registry';
+import { components, packageVersion } from '../lib/registry';
 
 const install = 'npm install stratalui react@^19.3.1 react-dom@^19.3.1 tailwindcss@^3.4.19 clsx@^2.1.1 tailwind-merge@^3.7.1 class-variance-authority@^0.7.1';
 
@@ -88,7 +88,7 @@ export default function Home() {
       <section className="docs-section" aria-labelledby="inside">
         <Heading id="inside">What is inside</Heading>
         <div className="docs-card-grid">
-          <StatCard label="components" value="52" delta="+18" series={[3, 6, 9, 12, 18, 26, 34, 52]} note="one page each" />
+          <StatCard label="components" value={String(components.length)} delta="+18" series={[3, 6, 9, 12, 18, 26, 34, components.length]} note="one page each" />
           <FeatureCard eyebrow="categories" title="UI, cards, ASCII, terminal" body="Every registry item has a live preview, copyable source and a generated API table.">
             <Link to="/components" className="docs-inline-link">See all components</Link>
           </FeatureCard>

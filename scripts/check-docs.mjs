@@ -12,6 +12,12 @@ if (!existsSync(dist)) throw new Error('docs/dist is missing. Run `npm run docs:
 
 const registry = JSON.parse(readFileSync(path.join(root, 'registry.json'), 'utf8')).items;
 const props = JSON.parse(readFileSync(path.join(root, 'docs/generated/props.json'), 'utf8'));
+const barrel = readFileSync(path.join(root, 'index.ts'), 'utf8');
+const exportedNames = new Set(
+  [...barrel.matchAll(/export\s+(?:type\s+)?\{([^}]+)\}\s*from/g)]
+    .flatMap((match) => match[1].split(',').map((part) => part.trim().split(/\s+as\s+/).pop()))
+    .filter((name) => name && /^[A-Za-z_$][\w$]*$/.test(name)),
+);
 const pages = ['/', '/docs/introduction', '/docs/installation', '/docs/theming', '/components'];
 const componentPaths = registry.map((item) => `/components/${item.name}`);
 const knownPaths = new Set([...pages, ...componentPaths]);
@@ -92,6 +98,18 @@ try {
         check(await page.evaluate((target) => Boolean(document.getElementById(target)), id),
           `Broken anchor ${href} on ${route}`);
       }
+    }
+    const snippets = await page.locator('pre code').evaluateAll((nodes) => nodes.map((node) => node.textContent ?? ''));
+    for (const snippet of snippets) {
+      for (const statement of snippet.matchAll(/import\s*\{([^}]+)\}\s*from\s*['"]stratalui['"]/g)) {
+        for (const raw of statement[1].split(',')) {
+          const name = raw.trim().replace(/^type\s+/, '').split(/\s+as\s+/)[0];
+          if (name) check(exportedNames.has(name), `Unknown root export ${name} in code on ${route}`);
+        }
+      }
+    }
+    if (route === '/components/composer') {
+      check(await page.locator('.docs-deprecated').count() > 0, 'Missing deprecation marker for composer.suggestions');
     }
   }
 

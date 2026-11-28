@@ -3,6 +3,7 @@ import CodeBlock from '../components/CodeBlock';
 import Heading from '../components/Heading';
 import Link from '../components/Link';
 import PageHeader from '../components/PageHeader';
+import { components, packageVersion } from '../lib/registry';
 
 const importLine = `import { Button, toast, openDialog } from 'stratalui';\nimport ButtonDeep from 'stratalui/components/ui/button';\nimport { openDialog as openDialogHook } from 'stratalui/hooks/use-dialog';`;
 
@@ -23,7 +24,7 @@ export default function Introduction() {
         </p>
         <div className="docs-callout">
           <span className="mono-label">one rule</span>
-          <p>Import through public package paths. Deep paths into <code>components/</code> are not part of the API.</p>
+          <p>Import through public package paths. Folder imports such as <code>stratalui/components/ui/button</code> are supported; source file paths ending in <code>.tsx</code> are private.</p>
         </div>
       </section>
 
@@ -31,7 +32,7 @@ export default function Introduction() {
         <Heading id="how-it-is-built">How it is built</Heading>
         <div className="docs-card-grid">
           <FeatureCard eyebrow="styles" title="Tokens first" body="Paper, ink, signal, radii and motion live in one CSS file. Components import their own CSS." />
-          <FeatureCard eyebrow="structure" title="Registry driven" body="registry.json lists 52 items across UI, cards, ASCII and terminal. Every docs page comes from it." />
+          <FeatureCard eyebrow="structure" title="Registry driven" body={`registry.json lists ${components.length} items across UI, cards, ASCII and terminal. Every docs page comes from it.`} />
           <FeatureCard eyebrow="access" title="Public exports" body="The root barrel, component folders, hooks, lib helpers and token CSS are the supported surface." />
         </div>
         <Divider />
@@ -60,7 +61,7 @@ export default function Introduction() {
         </div>
         <div className="row">
           <Chip dot active>Stable</Chip>
-          <Chip size="sm">v0.1.0</Chip>
+          <Chip size="sm">v{packageVersion}</Chip>
           <Kbd>React 19</Kbd>
         </div>
       </section>

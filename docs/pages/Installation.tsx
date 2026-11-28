@@ -3,6 +3,7 @@ import { Button, ButtonGroup, Divider, Kbd } from 'stratalui';
 import CodeBlock from '../components/CodeBlock';
 import Heading from '../components/Heading';
 import PageHeader from '../components/PageHeader';
+import { packageVersion } from '../lib/registry';
 
 const managers = [
   { id: 'pnpm', label: 'pnpm', command: 'pnpm add stratalui' },
@@ -84,7 +85,7 @@ export default function Installation() {
           <CodeBlock lang="tsx" code={`import { Button, toast, ToastRegion } from 'stratalui';\n\nexport function App() {\n  return <>\n    <Button onClick={() => toast('Ready')}>Check</Button>\n    <ToastRegion />\n  </>;\n}`} />
         </div>
         <p className="docs-description">
-          Pin an exact version until 1.0. Minor releases can still change the API. <Kbd>v0.1.0</Kbd>
+          Pin an exact version until 1.0. Minor releases can still change the API. <Kbd>v{packageVersion}</Kbd>
         </p>
       </section>
     </div>

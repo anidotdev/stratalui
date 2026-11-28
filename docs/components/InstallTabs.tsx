@@ -21,7 +21,7 @@ interface Props {
 export default function InstallTabs({ component }: Props) {
   const [manager, setManager] = useState<Manager>('pnpm');
   const command = managers.find((item) => item.id === manager)?.command ?? managers[0].command;
-  const exportName = component.title;
+  const exportName = component.exportName;
   const usage = `import { ${exportName} } from 'stratalui';\nimport 'stratalui/tokens/index.css';\nimport 'stratalui/tokens/animations.css';`;
 
   return (
