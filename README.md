@@ -58,6 +58,10 @@ npm run check:css-order
 npm run check:boundaries
 npm run check:no-astro
 npm run verify-library
+npm run check:playground  # Playwright DOM/interaction regression check
 ```
+
+`Composer`'s `suggestions` prop is deprecated and ignored; the composer has no autocomplete.
+`SelectChip` provides controlled (`value`, `onValueChange`) and uncontrolled (`defaultValue`) chip menus.
 
 The playground imports only `stratalui` entry points and renders every demo group from them.
