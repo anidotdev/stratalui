@@ -1,0 +1,110 @@
+/* ============================================================
+   stratal design tokens
+   paper + ink + one signal. no grey hexes, no second hue.
+   ============================================================ */
+:root {
+  /* surfaces */
+  --paper: #ffffff;
+  --ink: #0a0a0a;
+  --ink-rgb: 10 10 10;
+
+  /* ink at opacity (never grey hex) */
+  --ink-90: rgb(var(--ink-rgb) / 0.9);
+  --ink-75: rgb(var(--ink-rgb) / 0.75);
+  --muted: rgb(var(--ink-rgb) / 0.58);
+  --muted-strong: rgb(var(--ink-rgb) / 0.68);
+  --faint: rgb(var(--ink-rgb) / 0.38);
+  --hairline: rgb(var(--ink-rgb) / 0.08);
+  --hairline-strong: rgb(var(--ink-rgb) / 0.14);
+  --wash: rgb(var(--ink-rgb) / 0.025);
+  --wash-strong: rgb(var(--ink-rgb) / 0.05);
+
+  /* signal */
+  --signal-start: #f5731f;
+  --signal-end: #f9b24e;
+  /* darker orange: the only orange allowed to carry small text or a focus ring on paper */
+  --signal-ink: #b54c09;
+  --signal-soft: rgb(245 115 31 / 0.1);
+  --signal-ring: rgb(245 115 31 / 0.16);
+  --signal-line: rgb(245 115 31 / 0.45);
+  --gradient-signal: linear-gradient(135deg, var(--signal-start) 0%, var(--signal-end) 100%);
+  --gradient-signal-ink: linear-gradient(135deg, var(--signal-ink) 0%, #ef6d16 100%);
+
+  /* black surface */
+  --terminal: #0a0a0a;
+  --terminal-ink: #f7f7f5;
+  --terminal-muted: rgb(255 255 255 / 0.58);
+  --terminal-faint: rgb(255 255 255 / 0.5);
+  --terminal-line: rgb(255 255 255 / 0.12);
+  --terminal-wash: rgb(255 255 255 / 0.06);
+
+  /* radii */
+  --r-xs: 6px;
+  --r-sm: 9px;
+  --r-md: 12px;
+  --r-lg: 14px;
+  --r-card: 18px;
+  --r-xl: 20px;
+  --r-pill: 999px;
+
+  /* layered shadow, always with a hairline border on the element */
+  --shadow-xs: 0 1px 1px rgb(var(--ink-rgb) / 0.03), 0 1px 2px rgb(var(--ink-rgb) / 0.04);
+  --shadow-sm: 0 1px 2px rgb(var(--ink-rgb) / 0.04), 0 3px 8px -3px rgb(var(--ink-rgb) / 0.08);
+  --shadow-md: 0 1px 2px rgb(var(--ink-rgb) / 0.04), 0 10px 24px -10px rgb(var(--ink-rgb) / 0.14);
+  --shadow-lg: 0 2px 4px rgb(var(--ink-rgb) / 0.04), 0 24px 56px -16px rgb(var(--ink-rgb) / 0.18);
+  --shadow-signal: inset 0 1px 0 rgb(255 255 255 / 0.35), 0 1px 2px rgb(var(--ink-rgb) / 0.12),
+    0 6px 16px -6px rgb(245 115 31 / 0.55);
+  --inset-top: inset 0 1px 0 rgb(255 255 255 / 0.9);
+  --inset-top-dark: inset 0 1px 0 rgb(255 255 255 / 0.09);
+
+  /* type */
+  --font-pixel: 'Departure Mono', 'Geist Mono', ui-monospace, monospace;
+  --font-sans: 'Geist Sans', ui-sans-serif, system-ui, sans-serif;
+  --font-mono: 'Geist Mono', ui-monospace, 'SFMono-Regular', monospace;
+
+  --text-2xs: 10px;
+  --text-xs: 11px;
+  --text-sm: 13px;
+  --text-base: 16px;
+  --text-lg: 18px;
+  --text-xl: 22px;
+  --text-2xl: 28px;
+  --text-3xl: 36px;
+  --text-4xl: 46px;
+  --text-5xl: 60px;
+  --text-6xl: 76px;
+
+  /* space: 8px grid, 4px half-step */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 40px;
+  --space-8: 48px;
+  --space-9: 64px;
+  --space-10: 80px;
+  --space-11: 96px;
+  --space-12: 112px;
+  --space-13: 144px;
+
+  /* layout */
+  --container: 1120px;
+  --container-wide: 1280px;
+  --gutter: clamp(20px, 5vw, 40px);
+  --section-y: clamp(80px, 10vw, 144px);
+  --prose: 68ch;
+
+  /* motion */
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --dur-1: 120ms;
+  --dur-2: 150ms;
+  --dur-3: 180ms;
+  --dur-4: 240ms;
+  --dur-5: 320ms;
+  --dur-6: 600ms;
+
+  color-scheme: light;
+}

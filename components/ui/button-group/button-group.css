@@ -1,0 +1,97 @@
+/* button group */
+.btn-group {
+  display: inline-flex;
+  align-items: stretch;
+}
+
+.btn-group > .btn {
+  border-radius: 0;
+  margin-inline-start: -1px;
+}
+
+.btn-group > .btn,
+.btn-group > .btn:hover,
+.btn-group > .btn:active,
+.btn-group > .btn:focus-visible,
+.btn-group > .btn:disabled,
+.btn-group > .btn[aria-disabled='true'],
+.btn-group > .btn.is-disabled,
+.btn-group > .btn.is-hover,
+.btn-group > .btn.is-pressed,
+.btn-group > .btn.is-focus {
+  box-shadow: none;
+}
+
+.btn-group > .btn:first-child {
+  border-start-start-radius: var(--r-md);
+  border-end-start-radius: var(--r-md);
+  margin-inline-start: 0;
+}
+
+.btn-group > .btn:last-child {
+  border-start-end-radius: var(--r-md);
+  border-end-end-radius: var(--r-md);
+}
+
+.btn-group > .btn:hover,
+.btn-group > .btn.is-hover {
+  transform: none;
+  z-index: 1;
+}
+
+.btn-group > .btn:focus-visible {
+  z-index: 2;
+}
+
+.btn-group-seg {
+  gap: 3px;
+  padding: 3px;
+  border: 1px solid var(--hairline);
+  border-radius: var(--r-md);
+  background: var(--wash);
+}
+
+.btn-group-seg > .btn {
+  margin: 0;
+  border-radius: var(--r-sm);
+  height: 32px;
+  padding-inline: 12px;
+  font-size: var(--text-sm);
+}
+
+.btn-group.btn-group-seg > .btn,
+.btn-group.btn-group-seg > .btn:hover,
+.btn-group.btn-group-seg > .btn:active,
+.btn-group.btn-group-seg > .btn:focus-visible,
+.btn-group.btn-group-seg > .btn:disabled,
+.btn-group.btn-group-seg > .btn[aria-disabled='true'],
+.btn-group.btn-group-seg > .btn.is-disabled,
+.btn-group.btn-group-seg > .btn.is-hover,
+.btn-group.btn-group-seg > .btn.is-pressed,
+.btn-group.btn-group-seg > .btn.is-focus {
+  background: transparent;
+  border-color: transparent;
+  box-shadow: none;
+  color: var(--muted);
+}
+
+.btn-group.btn-group-seg > .btn[aria-pressed='true'],
+.btn-group.btn-group-seg > .btn.is-active {
+  background: var(--paper);
+  color: var(--ink);
+  box-shadow: var(--shadow-xs), var(--inset-top);
+}
+
+.btn-group-split > .btn:not(.btn-icon) {
+  padding-inline-end: 12px;
+}
+
+.btn-group-split > .btn-icon {
+  width: 36px;
+}
+
+.btn-group-pair > .btn {
+  width: 36px;
+  height: 36px;
+  padding: 0;
+}

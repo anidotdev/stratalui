@@ -1,0 +1,15 @@
+.ascii-sparkline {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: 14px;
+  line-height: 1;
+  letter-spacing: 0.1em;
+  color: var(--ink);
+  white-space: pre;
+  user-select: none;
+}
+
+.ascii-sparkline--sm {
+  font-size: 11px;
+  letter-spacing: 0.06em;
+}

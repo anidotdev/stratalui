@@ -1,0 +1,39 @@
+.ascii-rain {
+  position: relative;
+  height: var(--rain-h, 96px);
+  overflow: hidden;
+  border-top: 1px solid var(--hairline);
+  border-bottom: 1px solid var(--hairline);
+  background: var(--paper);
+  -webkit-mask-image: linear-gradient(to bottom, transparent, #000 22%, #000 78%, transparent);
+  mask-image: linear-gradient(to bottom, transparent, #000 22%, #000 78%, transparent);
+  user-select: none;
+}
+
+.rain-col {
+  position: absolute;
+  top: 0;
+  width: 1ch;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  line-height: 1.15;
+  letter-spacing: 0;
+  --art-ink: rgb(var(--ink-rgb) / 0.16);
+  white-space: pre;
+  animation: rain-fall var(--rain-dur, 9s) linear infinite;
+  animation-delay: var(--rain-delay, 0s);
+  will-change: transform;
+}
+
+.rain-col--signal {
+  --art-ink: rgb(245 115 31 / 0.4);
+}
+
+@keyframes rain-fall {
+  from {
+    transform: translateY(-50%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}

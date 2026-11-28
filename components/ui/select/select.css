@@ -1,0 +1,71 @@
+.input,
+.textarea,
+.select {
+  width: 100%;
+  border: 1px solid var(--hairline);
+  border-radius: var(--r-md);
+  background: var(--wash);
+  color: var(--ink);
+  font-size: 14px;
+  transition: border-color var(--dur-2) var(--ease-out), box-shadow var(--dur-2) var(--ease-out),
+    background-color var(--dur-2) var(--ease-out);
+}
+
+.input:hover,
+.textarea:hover,
+.select:hover {
+  border-color: var(--hairline-strong);
+}
+
+.input:focus,
+.textarea:focus,
+.select:focus,
+.input.is-focus,
+.textarea.is-focus,
+.select.is-focus {
+  outline: none;
+  background: var(--paper);
+  border-color: var(--signal-line);
+  box-shadow: 0 0 0 3px var(--signal-ring);
+}
+
+.input.is-error,
+.textarea.is-error,
+.select.is-error {
+  border-color: rgb(var(--ink-rgb) / 0.55);
+}
+
+.input.is-error:focus,
+.textarea.is-error:focus,
+.select.is-error:focus {
+  border-color: var(--ink);
+  box-shadow: 0 0 0 3px rgb(var(--ink-rgb) / 0.1);
+}
+
+.input:disabled,
+.textarea:disabled,
+.select:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  background: var(--wash-strong);
+}
+
+.select-wrap {
+  position: relative;
+}
+
+.select {
+  height: 40px;
+  padding-inline: 12px 36px;
+  appearance: none;
+  cursor: pointer;
+}
+
+.select-chevron {
+  position: absolute;
+  top: 50%;
+  right: 12px;
+  translate: 0 -50%;
+  color: var(--muted);
+  pointer-events: none;
+}

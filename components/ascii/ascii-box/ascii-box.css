@@ -1,0 +1,45 @@
+.ascii-box {
+  position: relative;
+  padding: 18px 20px;
+  border-left: 1px solid var(--hairline);
+  border-right: 1px solid var(--hairline);
+  background: var(--wash);
+  color: var(--ink-90);
+}
+
+.ascii-box-line {
+  position: absolute;
+  left: 0;
+  right: 0;
+  overflow: hidden;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  line-height: 1;
+  color: var(--hairline-strong);
+  white-space: nowrap;
+  user-select: none;
+}
+
+.ascii-box-line.top {
+  top: 0;
+}
+
+.ascii-box-line.bottom {
+  bottom: 0;
+}
+
+.ascii-box-title {
+  display: block;
+  margin-bottom: 8px;
+  font-family: var(--font-mono);
+  font-size: var(--text-2xs);
+  letter-spacing: 0.09em;
+  color: var(--muted);
+}
+
+.ascii-box-body {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  line-height: 1.7;
+  color: var(--ink-90);
+}

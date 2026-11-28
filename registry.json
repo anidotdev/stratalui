@@ -1,0 +1,612 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "stratal",
+  "homepage": "https://stratal.example",
+  "items": [
+    {
+      "name": "accordion",
+      "type": "registry:component",
+      "files": [
+        "components/ui/accordion/accordion.tsx",
+        "components/ui/accordion/accordion.css",
+        "components/ui/accordion/index.ts"
+      ],
+      "registryDependencies": [],
+      "framework": "react"
+    },
+    {
+      "name": "avatar",
+      "type": "registry:component",
+      "files": [
+        "components/ui/avatar/avatar.tsx",
+        "components/ui/avatar/avatar.css",
+        "components/ui/avatar/index.ts"
+      ],
+      "registryDependencies": [],
+      "framework": "react"
+    },
+    {
+      "name": "button",
+      "type": "registry:component",
+      "files": [
+        "components/ui/button/button.tsx",
+        "components/ui/button/button.css",
+        "components/ui/button/button.variants.ts",
+        "components/ui/button/index.ts"
+      ],
+      "registryDependencies": [
+        "icon"
+      ],
+      "framework": "react"
+    },
+    {
+      "name": "button-group",
+      "type": "registry:component",
+      "files": [
+        "components/ui/button-group/button-group.tsx",
+        "components/ui/button-group/button-group.css",
+        "components/ui/button-group/button-group.variants.ts",
+        "components/ui/button-group/index.ts"
+      ],
+      "registryDependencies": [],
+      "framework": "react"
+    },
+    {
+      "name": "checkbox",
+      "type": "registry:component",
+      "files": [
+        "components/ui/checkbox/checkbox.tsx",
+        "components/ui/checkbox/checkbox.css",
+        "components/ui/checkbox/index.ts"
+      ],
+      "registryDependencies": [],
+      "framework": "react"
+    },
+    {
+      "name": "chip",
+      "type": "registry:component",
+      "files": [
+        "components/ui/chip/chip.tsx",
+        "components/ui/chip/chip.css",
+        "components/ui/chip/chip.variants.ts",
+        "components/ui/chip/index.ts"
+      ],
+      "registryDependencies": [],
+      "framework": "react"
+    },
+    {
+      "name": "command-palette",
+      "type": "registry:component",
+      "files": [
+        "components/ui/command-palette/command-palette.tsx",
+        "components/ui/command-palette/command-palette.css",
+        "components/ui/command-palette/index.ts"
+      ],
+      "registryDependencies": [
+        "icon",
+        "modal",
+        "input",
+        "kbd"
+      ],
+      "framework": "react"
+    },
+    {
+      "name": "composer",
+      "type": "registry:component",
+      "files": [
+        "components/ui/composer/composer.tsx",
+        "components/ui/composer/composer.css",
+        "components/ui/composer/index.ts"
+      ],
+      "registryDependencies": [
+        "dropdown-chip",
+        "icon",
+        "popover",
+        "status-badge"
+      ],
+      "framework": "react"
+    },
+    {
+      "name": "container",
+      "type": "registry:component",
+      "files": [
+        "components/ui/container/container.tsx",
+        "components/ui/container/index.ts"
+      ],
+      "registryDependencies": [],
+      "framework": "react"
+    },
+    {
+      "name": "count-badge",
+      "type": "registry:component",
+      "files": [
+        "components/ui/count-badge/count-badge.tsx",
+        "components/ui/count-badge/count-badge.css",
+        "components/ui/count-badge/index.ts"
+      ],
+      "registryDependencies": [],
+      "framework": "react"
+    },
+    {
+      "name": "divider",
+      "type": "registry:component",
+      "files": [
+        "components/ui/divider/divider.tsx",
+        "components/ui/divider/divider.css",
+        "components/ui/divider/divider.variants.ts",
+        "components/ui/divider/index.ts"
+      ],
+      "registryDependencies": [],
+      "framework": "react"
+    },
+    {
+      "name": "dropdown-chip",
+      "type": "registry:component",
+      "files": [
+        "components/ui/dropdown-chip/dropdown-chip.tsx",
+        "components/ui/dropdown-chip/index.ts"
+      ],
+      "registryDependencies": [
+        "icon",
+        "chip"
+      ],
+      "framework": "react"
+    },
+    {
+      "name": "form-field",
+      "type": "registry:component",
+      "files": [
+        "components/ui/form-field/form-field.tsx",
+        "components/ui/form-field/form-field.css",
+        "components/ui/form-field/index.ts"
+      ],
+      "registryDependencies": [],
+      "framework": "react"
+    },
+    {
+      "name": "icon",
+      "type": "registry:component",
+      "files": [
+        "components/ui/icon/icon.tsx",
+        "components/ui/icon/index.ts"
+      ],
+      "registryDependencies": [],
+      "framework": "react"
+    },
+    {
+      "name": "input",
+      "type": "registry:component",
+      "files": [
+        "components/ui/input/index.ts",
+        "components/ui/input/input.tsx",
+        "components/ui/input/input.css"
+      ],
+      "registryDependencies": [],
+      "framework": "react"
+    },
+    {
+      "name": "kbd",
+      "type": "registry:component",
+      "files": [
+        "components/ui/kbd/index.ts",
+        "components/ui/kbd/kbd.tsx",
+        "components/ui/kbd/kbd.css"
+      ],
+      "registryDependencies": [],
+      "framework": "react"
+    },
+    {
+      "name": "menu-item",
+      "type": "registry:component",
+      "files": [
+        "components/ui/menu-item/index.ts",
+        "components/ui/menu-item/menu-item.tsx",
+        "components/ui/menu/menu.css"
+      ],
+      "registryDependencies": [
+        "icon"
+      ],
+      "framework": "react"
+    },
+    {
+      "name": "modal",
+      "type": "registry:component",
+      "files": [
+        "components/ui/modal/index.ts",
+        "components/ui/modal/modal.tsx",
+        "components/ui/modal/modal.css"
+      ],
+      "registryDependencies": [
+        "icon"
+      ],
+      "framework": "react"
+    },
+    {
+      "name": "popover",
+      "type": "registry:component",
+      "files": [
+        "components/ui/popover/index.ts",
+        "components/ui/popover/popover.tsx",
+        "components/ui/popover/popover.css"
+      ],
+      "registryDependencies": [],
+      "framework": "react"
+    },
+    {
+      "name": "section",
+      "type": "registry:component",
+      "files": [
+        "components/ui/section/index.ts",
+        "components/ui/section/section.tsx"
+      ],
+      "registryDependencies": [],
+      "framework": "react"
+    },
+    {
+      "name": "segmented",
+      "type": "registry:component",
+      "files": [
+        "components/ui/segmented/index.ts",
+        "components/ui/segmented/segmented.tsx",
+        "components/ui/segmented/segmented.css"
+      ],
+      "registryDependencies": [],
+      "framework": "react"
+    },
+    {
+      "name": "select",
+      "type": "registry:component",
+      "files": [
+        "components/ui/select/index.ts",
+        "components/ui/select/select.tsx",
+        "components/ui/select/select.css"
+      ],
+      "registryDependencies": [
+        "icon"
+      ],
+      "framework": "react"
+    },
+    {
+      "name": "skeleton",
+      "type": "registry:component",
+      "files": [
+        "components/ui/skeleton/index.ts",
+        "components/ui/skeleton/skeleton.tsx",
+        "components/ui/skeleton/skeleton.css",
+        "components/ui/skeleton/skeleton.variants.ts"
+      ],
+      "registryDependencies": [],
+      "framework": "react"
+    },
+    {
+      "name": "status-badge",
+      "type": "registry:component",
+      "files": [
+        "components/ui/status-badge/index.ts",
+        "components/ui/status-badge/status-badge.tsx",
+        "components/ui/status-badge/status-badge.css"
+      ],
+      "registryDependencies": [],
+      "framework": "react"
+    },
+    {
+      "name": "switch",
+      "type": "registry:component",
+      "files": [
+        "components/ui/switch/index.ts",
+        "components/ui/switch/switch.tsx",
+        "components/ui/switch/switch.css"
+      ],
+      "registryDependencies": [],
+      "framework": "react"
+    },
+    {
+      "name": "tabs",
+      "type": "registry:component",
+      "files": [
+        "components/ui/tabs/index.ts",
+        "components/ui/tabs/tabs.tsx",
+        "components/ui/tabs/tabs.css"
+      ],
+      "registryDependencies": [],
+      "framework": "react"
+    },
+    {
+      "name": "textarea",
+      "type": "registry:component",
+      "files": [
+        "components/ui/textarea/index.ts",
+        "components/ui/textarea/textarea.tsx",
+        "components/ui/textarea/textarea.css"
+      ],
+      "registryDependencies": [],
+      "framework": "react"
+    },
+    {
+      "name": "toast",
+      "type": "registry:component",
+      "files": [
+        "components/ui/toast/index.ts",
+        "components/ui/toast/toast.tsx",
+        "components/ui/toast/toast.css"
+      ],
+      "registryDependencies": [
+        "icon"
+      ],
+      "framework": "react"
+    },
+    {
+      "name": "tooltip",
+      "type": "registry:component",
+      "files": [
+        "components/ui/tooltip/index.ts",
+        "components/ui/tooltip/tooltip.tsx",
+        "components/ui/tooltip/tooltip.css"
+      ],
+      "registryDependencies": [],
+      "framework": "react"
+    },
+    {
+      "name": "card-stack",
+      "type": "registry:component",
+      "files": [
+        "components/cards/card-stack/card-stack.tsx",
+        "components/cards/card-stack/card-stack.css",
+        "components/cards/card-stack/index.ts"
+      ],
+      "registryDependencies": [],
+      "framework": "react"
+    },
+    {
+      "name": "content-card",
+      "type": "registry:component",
+      "files": [
+        "components/cards/content-card/content-card.tsx",
+        "components/cards/content-card/content-card.css",
+        "components/cards/content-card/index.ts"
+      ],
+      "registryDependencies": [
+        "chip",
+        "ascii-field"
+      ],
+      "framework": "react"
+    },
+    {
+      "name": "feature-card",
+      "type": "registry:component",
+      "files": [
+        "components/cards/feature-card/feature-card.tsx",
+        "components/cards/feature-card/feature-card.css",
+        "components/cards/feature-card/index.ts"
+      ],
+      "registryDependencies": [],
+      "framework": "react"
+    },
+    {
+      "name": "highlight-card",
+      "type": "registry:component",
+      "files": [
+        "components/cards/highlight-card/highlight-card.tsx",
+        "components/cards/highlight-card/highlight-card.css",
+        "components/cards/highlight-card/index.ts"
+      ],
+      "registryDependencies": [],
+      "framework": "react"
+    },
+    {
+      "name": "pager-dots",
+      "type": "registry:component",
+      "files": [
+        "components/cards/pager-dots/index.ts",
+        "components/cards/pager-dots/pager-dots.tsx",
+        "components/cards/pager-dots/pager-dots.css"
+      ],
+      "registryDependencies": [],
+      "framework": "react"
+    },
+    {
+      "name": "stat-card",
+      "type": "registry:component",
+      "files": [
+        "components/cards/stat-card/index.ts",
+        "components/cards/stat-card/stat-card.tsx",
+        "components/cards/stat-card/stat-card.css",
+        "lib/ascii/ascii.ts",
+        "lib/ascii/index.ts"
+      ],
+      "registryDependencies": [],
+      "framework": "react"
+    },
+    {
+      "name": "ascii-avatar-art",
+      "type": "registry:component",
+      "files": [
+        "components/ascii/ascii-avatar-art/ascii-avatar-art.tsx",
+        "components/ascii/ascii-avatar-art/index.ts",
+        "lib/ascii/ascii.ts",
+        "lib/ascii/index.ts"
+      ],
+      "registryDependencies": [],
+      "framework": "react"
+    },
+    {
+      "name": "ascii-bar-chart",
+      "type": "registry:component",
+      "files": [
+        "components/ascii/ascii-bar-chart/ascii-bar-chart.tsx",
+        "components/ascii/ascii-bar-chart/ascii-bar-chart.css",
+        "components/ascii/ascii-bar-chart/index.ts",
+        "lib/ascii/ascii.ts",
+        "lib/ascii/index.ts"
+      ],
+      "registryDependencies": [],
+      "framework": "react"
+    },
+    {
+      "name": "ascii-box",
+      "type": "registry:component",
+      "files": [
+        "components/ascii/ascii-box/ascii-box.tsx",
+        "components/ascii/ascii-box/ascii-box.css",
+        "components/ascii/ascii-box/index.ts"
+      ],
+      "registryDependencies": [],
+      "framework": "react"
+    },
+    {
+      "name": "ascii-corners",
+      "type": "registry:component",
+      "files": [
+        "components/ascii/ascii-corners/ascii-corners.tsx",
+        "components/ascii/ascii-corners/ascii-corners.css",
+        "components/ascii/ascii-corners/index.ts"
+      ],
+      "registryDependencies": [],
+      "framework": "react"
+    },
+    {
+      "name": "ascii-diagram",
+      "type": "registry:component",
+      "files": [
+        "components/ascii/ascii-diagram/ascii-diagram.tsx",
+        "components/ascii/ascii-diagram/ascii-diagram.css",
+        "components/ascii/ascii-diagram/index.ts",
+        "lib/ascii/ascii.ts",
+        "lib/ascii/index.ts"
+      ],
+      "registryDependencies": [],
+      "framework": "react"
+    },
+    {
+      "name": "ascii-divider",
+      "type": "registry:component",
+      "files": [
+        "components/ascii/ascii-divider/ascii-divider.tsx",
+        "components/ascii/ascii-divider/ascii-divider.variants.ts",
+        "components/ascii/ascii-divider/index.ts",
+        "lib/ascii/ascii.ts",
+        "lib/ascii/index.ts"
+      ],
+      "registryDependencies": [],
+      "framework": "react"
+    },
+    {
+      "name": "ascii-field",
+      "type": "registry:component",
+      "files": [
+        "components/ascii/ascii-field/ascii-field.tsx",
+        "components/ascii/ascii-field/ascii-field.css",
+        "components/ascii/ascii-field/index.ts",
+        "lib/ascii/ascii.ts",
+        "lib/ascii/index.ts"
+      ],
+      "registryDependencies": [],
+      "framework": "react"
+    },
+    {
+      "name": "ascii-progress",
+      "type": "registry:component",
+      "files": [
+        "components/ascii/ascii-progress/ascii-progress.tsx",
+        "components/ascii/ascii-progress/ascii-progress.css",
+        "components/ascii/ascii-progress/index.ts"
+      ],
+      "registryDependencies": [],
+      "framework": "react"
+    },
+    {
+      "name": "ascii-rain",
+      "type": "registry:component",
+      "files": [
+        "components/ascii/ascii-rain/ascii-rain.tsx",
+        "components/ascii/ascii-rain/ascii-rain.css",
+        "components/ascii/ascii-rain/index.ts",
+        "lib/ascii/ascii.ts",
+        "lib/ascii/index.ts"
+      ],
+      "registryDependencies": [],
+      "framework": "react"
+    },
+    {
+      "name": "ascii-sparkline",
+      "type": "registry:component",
+      "files": [
+        "components/ascii/ascii-sparkline/ascii-sparkline.tsx",
+        "components/ascii/ascii-sparkline/ascii-sparkline.css",
+        "components/ascii/ascii-sparkline/ascii-sparkline.variants.ts",
+        "components/ascii/ascii-sparkline/index.ts",
+        "lib/ascii/ascii.ts",
+        "lib/ascii/index.ts"
+      ],
+      "registryDependencies": [],
+      "framework": "react"
+    },
+    {
+      "name": "ascii-spinner",
+      "type": "registry:component",
+      "files": [
+        "components/ascii/ascii-spinner/ascii-spinner.tsx",
+        "components/ascii/ascii-spinner/ascii-spinner.css",
+        "components/ascii/ascii-spinner/ascii-spinner.variants.ts",
+        "components/ascii/ascii-spinner/index.ts"
+      ],
+      "registryDependencies": [],
+      "framework": "react"
+    },
+    {
+      "name": "ascii-table",
+      "type": "registry:component",
+      "files": [
+        "components/ascii/ascii-table/ascii-table.tsx",
+        "components/ascii/ascii-table/index.ts"
+      ],
+      "registryDependencies": [],
+      "framework": "react"
+    },
+    {
+      "name": "glitch-text",
+      "type": "registry:component",
+      "files": [
+        "components/ascii/glitch-text/glitch-text.tsx",
+        "components/ascii/glitch-text/glitch-text.css",
+        "components/ascii/glitch-text/index.ts"
+      ],
+      "registryDependencies": [],
+      "framework": "react"
+    },
+    {
+      "name": "command-list",
+      "type": "registry:component",
+      "files": [
+        "components/terminal/command-list/command-list.tsx",
+        "components/terminal/command-list/command-list.css",
+        "components/terminal/command-list/index.ts"
+      ],
+      "registryDependencies": [],
+      "framework": "react"
+    },
+    {
+      "name": "terminal-window",
+      "type": "registry:component",
+      "files": [
+        "components/terminal/terminal-window/index.ts",
+        "components/terminal/terminal-window/terminal-window.tsx",
+        "components/terminal/terminal-window/terminal-window.css"
+      ],
+      "registryDependencies": [
+        "status-badge"
+      ],
+      "framework": "react"
+    },
+    {
+      "name": "spec",
+      "type": "registry:component",
+      "files": [
+        "components/ui/spec/index.ts",
+        "components/ui/spec/spec.tsx"
+      ],
+      "registryDependencies": [],
+      "framework": "react"
+    }
+  ]
+}

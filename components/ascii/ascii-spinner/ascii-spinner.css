@@ -1,0 +1,17 @@
+.ascii-spinner {
+  display: inline-block;
+  min-width: 1ch;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  line-height: 1;
+  color: var(--ink);
+  text-align: center;
+}
+
+.ascii-spinner--lg {
+  font-size: 18px;
+}
+
+.ascii-spinner--signal {
+  color: var(--signal-start);
+}

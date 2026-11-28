@@ -1,0 +1,10 @@
+.glitch {
+  display: inline-block;
+  position: relative;
+}
+
+@media (hover: hover) {
+  .glitch:hover [data-glitch-text] {
+    text-shadow: 1px 0 0 rgb(245 115 31 / 0.28), -1px 0 0 rgb(var(--ink-rgb) / 0.12);
+  }
+}

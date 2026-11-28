@@ -1,0 +1,30 @@
+.ascii-bars {
+  display: grid;
+  gap: 8px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+}
+
+.ascii-bar-row {
+  display: grid;
+  grid-template-columns: minmax(64px, auto) 1fr auto;
+  align-items: center;
+  gap: 12px;
+}
+
+.ascii-bar-label {
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+.ascii-bar-track {
+  white-space: pre;
+  color: var(--ink);
+  letter-spacing: 0.05em;
+  overflow: hidden;
+}
+
+.ascii-bar-value {
+  color: var(--muted-strong);
+  font-variant-numeric: tabular-nums;
+}

@@ -1,0 +1,36 @@
+.ascii-field-figure,
+.ascii-diagram-figure {
+  margin: 0;
+  min-width: 0;
+}
+
+.ascii-diagram-figure {
+  overflow-x: auto;
+  overflow-y: hidden;
+  overscroll-behavior-x: contain;
+  scrollbar-width: thin;
+  scrollbar-color: var(--hairline-strong) transparent;
+}
+
+.ascii-diagram-figure::-webkit-scrollbar {
+  height: 6px;
+}
+
+.ascii-diagram-figure::-webkit-scrollbar-thumb {
+  background: var(--hairline-strong);
+  border-radius: 99px;
+}
+
+.ascii-diagram-figure::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.ascii-diagram {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  line-height: 1.12;
+  color: var(--ink-90);
+  white-space: pre;
+  user-select: none;
+}

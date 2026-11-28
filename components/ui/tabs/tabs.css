@@ -1,0 +1,107 @@
+/* ============================================================
+   tabs + segmented toggle
+   ============================================================ */
+.tabs-list {
+  display: flex;
+  gap: 24px;
+  border-bottom: 1px solid var(--hairline);
+}
+
+.tab {
+  position: relative;
+  padding: 10px 0 12px;
+  border: 0;
+  background: transparent;
+  color: var(--muted);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  letter-spacing: 0.04em;
+  cursor: pointer;
+  transition: color var(--dur-2) var(--ease-out);
+}
+
+.tab::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -1px;
+  height: 2px;
+  border-radius: 2px;
+  background: var(--gradient-signal);
+  opacity: 0;
+  transition: opacity var(--dur-2) var(--ease-out);
+}
+
+.tab:hover {
+  color: var(--ink);
+}
+
+.tabs-list .tab[aria-selected='true'] {
+  color: var(--ink);
+}
+
+.tabs-list .tab[aria-selected='true']::after {
+  opacity: 1;
+}
+
+.tab-panel {
+  padding-top: 20px;
+  animation: fade-in var(--dur-3) var(--ease-out);
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.ascii-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+}
+
+.ascii-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  text-align: left;
+}
+
+.ascii-table th {
+  padding: 8px 10px;
+  border-bottom: 1px solid var(--hairline-strong);
+  color: var(--muted);
+  font-weight: 400;
+  letter-spacing: 0.06em;
+  white-space: nowrap;
+}
+
+.ascii-table td {
+  padding: 9px 10px;
+  border-bottom: 1px solid var(--hairline);
+  color: var(--ink-90);
+  white-space: nowrap;
+}
+
+.ascii-table tr:last-child td {
+  border-bottom: 0;
+}
+
+.ascii-table tbody tr:hover td {
+  background: var(--wash);
+}
+
+.ascii-table .num {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.ascii-table .signal {
+  color: var(--signal-ink);
+}

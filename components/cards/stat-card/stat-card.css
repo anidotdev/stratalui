@@ -1,0 +1,60 @@
+.stat-card {
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  min-width: 0;
+}
+
+.stat-label {
+  font-family: var(--font-mono);
+  font-size: var(--text-2xs);
+  letter-spacing: 0.08em;
+  color: var(--muted);
+}
+
+.stat-value {
+  margin-top: 12px;
+  font-size: clamp(36px, 4vw, 46px);
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: -0.045em;
+  font-variant-numeric: tabular-nums;
+}
+
+.stat-decimal {
+  font-size: 0.56em;
+  font-weight: 400;
+  color: var(--muted);
+  letter-spacing: -0.02em;
+}
+
+.stat-delta {
+  margin-left: 8px;
+  font-family: var(--font-mono);
+  font-size: var(--text-2xs);
+  font-weight: 400;
+  letter-spacing: 0;
+  color: var(--ink);
+  vertical-align: 0.35em;
+}
+
+.stat-card .stat-spark {
+  color: var(--ink);
+}
+
+.stat-note {
+  margin-top: 12px;
+  font-family: var(--font-mono);
+  font-size: var(--text-2xs);
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+.highlight-card .mono-label,
+.highlight-card .stat-label {
+  color: rgb(var(--ink-rgb) / 0.62);
+}
+
+.highlight-card .stat-value {
+  margin-top: 0;
+}

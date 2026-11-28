@@ -1,0 +1,63 @@
+.command-list {
+  display: grid;
+  gap: 2px;
+  margin-top: 22px;
+}
+
+.command-row {
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+  width: 100%;
+  padding: 8px 10px;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--terminal-muted);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  text-align: left;
+  cursor: pointer;
+  transition: background-color var(--dur-2) var(--ease-out), color var(--dur-2) var(--ease-out);
+}
+
+.command-row .cmd {
+  color: inherit;
+  white-space: nowrap;
+}
+
+.command-row .cmd::before {
+  content: '> ';
+  color: var(--terminal-faint);
+}
+
+.command-row .desc {
+  margin-left: auto;
+  font-size: var(--text-2xs);
+  color: var(--terminal-faint);
+  text-align: right;
+}
+
+.command-row:first-child {
+  color: var(--signal-end);
+}
+
+.command-row:first-child .cmd::before {
+  color: var(--signal-end);
+  opacity: 0.7;
+}
+
+.command-row:first-child .desc {
+  color: var(--terminal-muted);
+}
+
+@media (hover: hover) {
+  .command-row:hover {
+    background: var(--terminal-wash);
+    color: var(--terminal-ink);
+  }
+
+  .command-row:hover .desc {
+    color: var(--terminal-muted);
+  }
+}

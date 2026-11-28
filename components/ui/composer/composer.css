@@ -1,0 +1,111 @@
+/* ============================================================
+   composer
+   ============================================================ */
+.composer {
+  display: grid;
+  gap: 10px;
+  padding: 10px 10px 8px;
+  border: 1px solid var(--hairline);
+  border-radius: var(--r-card);
+  background: var(--paper);
+  box-shadow: var(--shadow-md), var(--inset-top);
+  transition: border-color var(--dur-2) var(--ease-out), box-shadow var(--dur-2) var(--ease-out);
+}
+
+.composer:focus-within {
+  border-color: var(--signal-line);
+  box-shadow: 0 0 0 3px var(--signal-ring), var(--shadow-md), var(--inset-top);
+}
+
+.composer-field {
+  position: relative;
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  padding-inline: 8px;
+}
+
+.composer-ghost,
+.composer-input {
+  font-family: var(--font-sans);
+  font-size: 15px;
+  line-height: 1.5;
+  letter-spacing: -0.01em;
+  padding: 0;
+}
+
+.composer-ghost {
+  position: absolute;
+  inset-inline: 8px;
+  top: 50%;
+  translate: 0 -50%;
+  pointer-events: none;
+  white-space: nowrap;
+  overflow: hidden;
+  color: var(--muted);
+}
+
+.ghost-typed {
+  color: transparent;
+}
+
+.composer-input {
+  width: 100%;
+  border: 0;
+  background: transparent;
+  color: var(--ink);
+  outline: none;
+  position: relative;
+  z-index: 1;
+}
+
+.composer-input::placeholder {
+  color: var(--muted);
+}
+
+.composer-bar {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.composer-spacer {
+  flex: 1;
+}
+
+.composer-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding-inline: 6px;
+  font-family: var(--font-mono);
+  font-size: var(--text-2xs);
+  letter-spacing: 0.05em;
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+.composer-send {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border: 1px solid var(--ink);
+  border-radius: 10px;
+  background: var(--ink);
+  color: var(--paper);
+  cursor: pointer;
+  transition: transform var(--dur-2) var(--ease-out), background-color var(--dur-2) var(--ease-out);
+}
+
+.composer-send:active {
+  transform: scale(0.96);
+}
+
+@media (hover: hover) {
+  .composer-send:hover {
+    background: #1a1a1a;
+    transform: translateY(-1px);
+  }
+}

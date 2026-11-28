@@ -1,0 +1,15 @@
+{
+  "name": "@stratal/design-system",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./index.ts",
+    "./tokens": "./tokens/index.css",
+    "./preset": "./tailwind-preset.mjs"
+  },
+  "dependencies": {
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "tailwind-merge": "^3.7.1"
+  }
+}

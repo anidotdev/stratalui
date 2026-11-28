@@ -1,0 +1,28 @@
+import { cn } from '../../../lib/cn';
+import './accordion.css';
+
+export interface Props {
+
+  items: Array<{ question: string; answer: string }>;
+  name?: string;
+  open?: number;
+  className?: string;
+}
+
+export default function Accordion({ items, name, open = -1, className = '' }: Props) {
+  return (
+    <><div className={cn(['accordion', className])}>
+  {
+    items.map((item, index) => (
+      <details className="acc" name={name} open={index === open}>
+        <summary>
+          <span>{item.question}</span>
+          <span className="acc-icon" aria-hidden="true" />
+        </summary>
+        <div className="acc-body">{item.answer}</div>
+      </details>
+    ))
+  }
+</div></>
+  );
+}

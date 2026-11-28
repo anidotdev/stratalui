@@ -1,0 +1,102 @@
+/* ============================================================
+   chips, badges, kbd
+   ============================================================ */
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 28px;
+  padding-inline: 11px;
+  border: 1px solid var(--hairline);
+  border-radius: var(--r-pill);
+  background: var(--paper);
+  color: var(--ink-90);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  letter-spacing: 0.04em;
+  line-height: 1;
+  white-space: nowrap;
+  text-decoration: none;
+  transition: transform var(--dur-2) var(--ease-out), box-shadow var(--dur-2) var(--ease-out),
+    border-color var(--dur-2) var(--ease-out), background-color var(--dur-2) var(--ease-out);
+}
+
+.chip-sm {
+  height: 22px;
+  padding-inline: 8px;
+  font-size: var(--text-2xs);
+}
+
+.chip-lg {
+  height: 34px;
+  padding-inline: 14px;
+  font-size: var(--text-sm);
+}
+
+.chip-mono {
+  font-family: var(--font-mono);
+}
+
+.chip.is-active,
+.chip[aria-pressed='true'] {
+  border-color: var(--signal-line);
+  background: var(--signal-soft);
+}
+
+.chip.is-disabled {
+  color: var(--muted);
+  background: var(--wash);
+  pointer-events: none;
+}
+
+.chip-link {
+  cursor: pointer;
+}
+
+@media (hover: hover) {
+  .chip-link:hover {
+    transform: translateY(-1px);
+    border-color: var(--hairline-strong);
+    box-shadow: var(--shadow-xs);
+  }
+
+  .chip-link.is-active:hover {
+    border-color: var(--signal-line);
+  }
+}
+
+.chip-dot {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: currentColor;
+  opacity: 0.35;
+  flex: none;
+}
+
+.chip.is-active .chip-dot,
+.chip[aria-pressed='true'] .chip-dot {
+  background: var(--signal-start);
+  opacity: 1;
+}
+
+.composer-bar .chip {
+  background: var(--paper);
+}
+
+.composer-bar .chip svg {
+  color: var(--muted);
+}
+
+.dropdown-chip {
+  cursor: pointer;
+}
+
+.dropdown-chip .chevron {
+  color: var(--muted);
+  transition: rotate var(--dur-2) var(--ease-out);
+}
+
+.dropdown-chip[aria-expanded='true'] .chevron {
+  rotate: 180deg;
+}

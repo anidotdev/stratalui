@@ -1,0 +1,30 @@
+.skeleton {
+  border-radius: var(--r-sm);
+  background: var(--wash-strong);
+  animation: skeleton-pulse 1.8s var(--ease-in-out) infinite;
+}
+
+.skeleton-text {
+  height: 12px;
+  width: var(--skeleton-w, 100%);
+}
+
+.skeleton-circle {
+  border-radius: 50%;
+  aspect-ratio: 1;
+}
+
+.skeleton-card {
+  border-radius: var(--r-card);
+  height: var(--skeleton-h, 180px);
+}
+
+@keyframes skeleton-pulse {
+  0%,
+  100% {
+    opacity: 0.55;
+  }
+  50% {
+    opacity: 1;
+  }
+}

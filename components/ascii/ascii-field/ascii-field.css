@@ -1,0 +1,38 @@
+/* ============================================================
+   ascii
+   ============================================================ */
+
+/* ASCII texture: the glyphs are painted as a background clipped to the text,
+   so the art keeps its faint tone without counting as text for contrast. */
+.ascii-art {
+  color: transparent;
+  background-image: linear-gradient(var(--art-ink, rgb(var(--ink-rgb) / 0.35)), var(--art-ink, rgb(var(--ink-rgb) / 0.35)));
+  -webkit-background-clip: text;
+  background-clip: text;
+}
+
+.ascii {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  line-height: 1.15;
+  letter-spacing: 0.02em;
+  color: var(--ink);
+  white-space: pre;
+  font-variant-ligatures: none;
+  user-select: none;
+}
+
+.ascii-field {
+  margin: 0;
+  overflow: hidden;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  line-height: 0.95;
+  letter-spacing: 0.06em;
+  color: var(--ink);
+  white-space: pre;
+  user-select: none;
+  -webkit-mask-image: radial-gradient(120% 90% at 50% 40%, #000 30%, transparent 78%);
+  mask-image: radial-gradient(120% 90% at 50% 40%, #000 30%, transparent 78%);
+}
