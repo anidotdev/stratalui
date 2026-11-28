@@ -39,7 +39,7 @@ export default function InstallTabs({ component }: Props) {
             </Button>
           ))}
         </ButtonGroup>
-        <CodeBlock lang="sh" code={`${command}\n# peers, if the host does not have them yet\nnpm install ${peers}`} />
+        <CodeBlock lang="sh" code={`${command}\n# peers, if the host does not have them yet\n${command.replace('stratalui', peers)}`} />
         <p className="docs-description">Import the component and styles from the public package paths.</p>
         <CodeBlock lang="tsx" code={usage} />
       </div>
