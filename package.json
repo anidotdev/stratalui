@@ -32,7 +32,8 @@
     "check:css-order": "node scripts/check-css-order.mjs",
     "check:boundaries": "node scripts/check-boundaries.mjs",
     "check:no-astro": "node scripts/check-no-astro.mjs",
-    "verify-library": "node scripts/verify-library.mjs"
+    "verify-library": "node scripts/verify-library.mjs",
+    "check:playground": "node scripts/check-playground.mjs"
   },
   "peerDependencies": {
     "react": "^19.3.1",
@@ -46,6 +47,7 @@
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.3.0",
+    "playwright": "^1.65.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "tailwindcss": "^3.4.19",
