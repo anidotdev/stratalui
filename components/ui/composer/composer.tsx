@@ -4,8 +4,7 @@ import './composer.css';
 import '../status-badge/status-badge.css';
 import { toast } from '../toast/toast.tsx';
 import Icon from '../icon/icon.tsx';
-import Popover from '../popover/popover.tsx';
-import DropdownChip from '../dropdown-chip/dropdown-chip.tsx';
+import SelectChip from '../select-chip/select-chip.tsx';
 
 export interface Props {
 
@@ -62,20 +61,17 @@ export default function Composer({ id = 'composer',
       <Icon name="plus" size={15} />
     </button>
 
-    <Popover align="start" label="request type" trigger={<DropdownChip label="topic" icon="layers" />}>
-      <div className="menu" role="group">
-        <div className="menu-label">request type</div>
-        <button type="button" className="menu-item" role="menuitem" tabIndex={-1}>
-          <Icon name="layers" size={16} /><span>model</span>
-        </button>
-        <button type="button" className="menu-item" role="menuitem" tabIndex={-1}>
-          <Icon name="book" size={16} /><span>lesson</span>
-        </button>
-        <button type="button" className="menu-item" role="menuitem" tabIndex={-1}>
-          <Icon name="paper" size={16} /><span>paper</span>
-        </button>
-      </div>
-    </Popover>
+    <SelectChip
+      label="request type"
+      menuLabel="request type"
+      placeholderLabel="topic"
+      icon="layers"
+      options={[
+        { value: 'model', label: 'model', icon: 'layers' },
+        { value: 'lesson', label: 'lesson', icon: 'book' },
+        { value: 'paper', label: 'paper', icon: 'paper' },
+      ]}
+    />
 
     <span className="composer-spacer"></span>
 
@@ -84,20 +80,17 @@ export default function Composer({ id = 'composer',
       <span>draft</span>
     </span>
 
-    <Popover align="end" label="search scope" trigger={<DropdownChip label="all models" />}>
-      <div className="menu" role="group">
-        <div className="menu-label">scope</div>
-        <button type="button" className="menu-item" role="menuitem" tabIndex={-1}>
-          <Icon name="layers" size={16} /><span>all models</span>
-        </button>
-        <button type="button" className="menu-item" role="menuitem" tabIndex={-1}>
-          <Icon name="book" size={16} /><span>lessons only</span>
-        </button>
-        <button type="button" className="menu-item" role="menuitem" tabIndex={-1}>
-          <Icon name="paper" size={16} /><span>papers only</span>
-        </button>
-      </div>
-    </Popover>
+    <SelectChip
+      align="end"
+      label="search scope"
+      menuLabel="scope"
+      placeholderLabel="all models"
+      options={[
+        { value: 'all', label: 'all models', icon: 'layers' },
+        { value: 'lessons', label: 'lessons only', icon: 'book' },
+        { value: 'papers', label: 'papers only', icon: 'paper' },
+      ]}
+    />
 
     <button type="button" className="composer-send" aria-label="send request" onClick={submit}>
       <Icon name="send" size={15} />

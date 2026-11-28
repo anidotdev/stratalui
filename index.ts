@@ -23,6 +23,7 @@ export { default as Modal } from './components/ui/modal';
 export { openDialog, registerDialog, bindDialog } from './components/ui/modal';
 export { default as Popover } from './components/ui/popover';
 export { default as Section } from './components/ui/section';
+export { default as SelectChip } from './components/ui/select-chip';
 export { default as Segmented } from './components/ui/segmented';
 export { default as Select } from './components/ui/select';
 export { default as Skeleton } from './components/ui/skeleton';

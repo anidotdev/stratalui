@@ -99,9 +99,8 @@
         "components/ui/composer/index.ts"
       ],
       "registryDependencies": [
-        "dropdown-chip",
         "icon",
-        "popover",
+        "select-chip",
         "status-badge"
       ],
       "framework": "react"
@@ -240,6 +239,20 @@
         "components/ui/section/section.tsx"
       ],
       "registryDependencies": [],
+      "framework": "react"
+    },
+    {
+      "name": "select-chip",
+      "type": "registry:component",
+      "files": [
+        "components/ui/select-chip/index.ts",
+        "components/ui/select-chip/select-chip.tsx"
+      ],
+      "registryDependencies": [
+        "dropdown-chip",
+        "icon",
+        "popover"
+      ],
       "framework": "react"
     },
     {
