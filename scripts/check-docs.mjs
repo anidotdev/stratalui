@@ -82,10 +82,16 @@ try {
       const installSection = page.locator('.docs-section:has(> #installation)');
       check((await installSection.textContent()).includes('add-component.mjs'), `Manual install missing on ${route}`);
     }
-    for (const href of await page.locator('a[href^="/"]').evaluateAll((nodes) => nodes.map((node) => node.getAttribute('href')))) {
-      links.add(href);
-      const clean = href.split('#')[0] || '/';
-      check(knownPaths.has(clean), `Broken internal link ${href} on ${route}`);
+    for (const href of await page.locator('a[href]').evaluateAll((nodes) => nodes.map((node) => node.getAttribute('href')))) {
+      if (href.startsWith('/')) {
+        links.add(href);
+        const clean = href.split('#')[0] || '/';
+        check(knownPaths.has(clean), `Broken internal link ${href} on ${route}`);
+      } else if (href.startsWith('#') && href.length > 1) {
+        const id = decodeURIComponent(href.slice(1));
+        check(await page.evaluate((target) => Boolean(document.getElementById(target)), id),
+          `Broken anchor ${href} on ${route}`);
+      }
     }
   }
 
