@@ -91,6 +91,10 @@
   font-size: 15px;
 }
 
+.palette-input:focus-visible {
+  outline: none;
+}
+
 .palette-input::placeholder {
   color: var(--muted);
 }
