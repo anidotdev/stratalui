@@ -9,6 +9,7 @@ import {
   CommandList,
   CommandPalette,
   Composer,
+  DropdownChip,
   GlitchText,
   MenuItem,
   Modal,
@@ -107,7 +108,7 @@ function App() {
       <section className="stack">
         <h2 className="h2">Popover / menu</h2>
         <div className="row">
-          <Popover label="actions" trigger={<Button icon="chevron-down" iconAfter="chevron-down">actions</Button>}>
+          <Popover label="actions" trigger={<DropdownChip label="actions" icon="settings" />}>
             <div className="menu" role="group">
               <div className="menu-label">actions</div>
               <MenuItem icon="copy" label="copy" kbd="⌘C" href="#" />
@@ -115,7 +116,7 @@ function App() {
               <MenuItem icon="settings" label="settings" href="#" />
             </div>
           </Popover>
-          <Popover align="end" label="more" trigger={<Button icon="more" iconOnly ariaLabel="more actions" />}>
+          <Popover align="end" label="more" trigger={<DropdownChip label="more" icon="more" />}>
             <div className="menu" role="group"><MenuItem icon="logout" label="sign out" href="#" /></div>
           </Popover>
         </div>
