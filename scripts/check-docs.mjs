@@ -12,12 +12,23 @@ if (!existsSync(dist)) throw new Error('docs/dist is missing. Run `npm run docs:
 
 const registry = JSON.parse(readFileSync(path.join(root, 'registry.json'), 'utf8')).items;
 const props = JSON.parse(readFileSync(path.join(root, 'docs/generated/props.json'), 'utf8'));
-const barrel = readFileSync(path.join(root, 'index.ts'), 'utf8');
-const exportedNames = new Set(
-  [...barrel.matchAll(/export\s+(?:type\s+)?\{([^}]+)\}\s*from/g)]
-    .flatMap((match) => match[1].split(',').map((part) => part.trim().split(/\s+as\s+/).pop()))
-    .filter((name) => name && /^[A-Za-z_$][\w$]*$/.test(name)),
-);
+const packageJson = JSON.parse(readFileSync(path.join(root, 'package.json'), 'utf8'));
+const exportedNames = new Set(['index.ts', 'lib/ascii/ascii.ts'].flatMap((file) => {
+  const text = readFileSync(path.join(root, file), 'utf8');
+  return [
+    ...[...text.matchAll(/export\s+(?:type\s+)?\{([^}]+)\}\s*from/g)]
+      .flatMap((match) => match[1].split(',').map((part) => part.trim().split(/\s+as\s+/).pop())),
+    ...[...text.matchAll(/export\s+(?:declare\s+)?(?:const|function|class|interface|type)\s+([A-Za-z_$][\w$]*)/g)]
+      .map((match) => match[1]),
+  ].filter((name) => name && /^[A-Za-z_$][\w$]*$/.test(name));
+}));
+const publicSpecifier = (specifier) => {
+  if (specifier === 'stratalui') return true;
+  if (!specifier.startsWith('stratalui/')) return false;
+  const subpath = `./${specifier.slice('stratalui/'.length)}`;
+  return Object.hasOwn(packageJson.exports, subpath)
+    || Object.keys(packageJson.exports).some((key) => key.endsWith('/*') && subpath.startsWith(key.slice(0, -1)));
+};
 const pages = ['/', '/docs/introduction', '/docs/installation', '/docs/theming', '/components'];
 const componentPaths = registry.map((item) => `/components/${item.name}`);
 const knownPaths = new Set([...pages, ...componentPaths]);
@@ -99,8 +110,13 @@ try {
           `Broken anchor ${href} on ${route}`);
       }
     }
+    const currentNav = await page.locator('.docs-topnav [aria-current="page"]').count();
+    check(route === '/' ? currentNav === 0 : currentNav === 1, `Top nav current mismatch on ${route}: ${currentNav}`);
     const snippets = await page.locator('pre code').evaluateAll((nodes) => nodes.map((node) => node.textContent ?? ''));
     for (const snippet of snippets) {
+      for (const statement of snippet.matchAll(/(?:import\s+['"]|from\s*['"])(stratalui[^'"]*)['"]/g)) {
+        check(publicSpecifier(statement[1]), `Unknown package specifier ${statement[1]} on ${route}`);
+      }
       for (const statement of snippet.matchAll(/import\s*\{([^}]+)\}\s*from\s*['"]stratalui['"]/g)) {
         for (const raw of statement[1].split(',')) {
           const name = raw.trim().replace(/^type\s+/, '').split(/\s+as\s+/)[0];

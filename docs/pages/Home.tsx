@@ -88,7 +88,7 @@ export default function Home() {
       <section className="docs-section" aria-labelledby="inside">
         <Heading id="inside">What is inside</Heading>
         <div className="docs-card-grid">
-          <StatCard label="components" value={String(components.length)} delta="+18" series={[3, 6, 9, 12, 18, 26, 34, components.length]} note="one page each" />
+          <StatCard label="components" value={String(components.length)} series={[3, 6, 9, 12, 18, 26, 34, components.length]} note="one page each" />
           <FeatureCard eyebrow="categories" title="UI, cards, ASCII, terminal" body="Every registry item has a live preview, copyable source and a generated API table.">
             <Link to="/components" className="docs-inline-link">See all components</Link>
           </FeatureCard>

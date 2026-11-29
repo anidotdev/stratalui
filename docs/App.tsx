@@ -16,10 +16,17 @@ import { getComponent, packageVersion, repositoryUrl } from './lib/registry';
 import { useRoute } from './router';
 
 const navLinks = [
-  { title: 'Docs', href: '/docs/introduction', match: '/docs/' },
-  { title: 'Components', href: '/components', match: '/components' },
-  { title: 'Theming', href: '/docs/theming', match: '/docs/theming' },
+  { title: 'Docs', href: '/docs/introduction' },
+  { title: 'Components', href: '/components' },
+  { title: 'Theming', href: '/docs/theming' },
 ];
+
+function activeNav(path: string) {
+  if (path === '/docs/theming') return '/docs/theming';
+  if (path.startsWith('/docs/')) return '/docs/introduction';
+  if (path === '/components' || path.startsWith('/components/')) return '/components';
+  return '';
+}
 
 function Page({ path }: { path: string }) {
   if (path === '/') return <Home />;
@@ -106,7 +113,7 @@ export default function App() {
               key={link.href}
               to={link.href}
               className="docs-navlink"
-              aria-current={route.path.startsWith(link.match) ? 'page' : undefined}
+              aria-current={link.href === activeNav(route.path) ? 'page' : undefined}
             >
               {link.title}
             </Link>
