@@ -1,4 +1,4 @@
-import { Divider } from 'stratalui';
+import { Divider } from '@anidotdev/stratalui';
 
 export default function Example() {
   return (

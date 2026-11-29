@@ -1,4 +1,4 @@
-import { Button, Chip } from 'stratalui';
+import { Button, Chip } from '@anidotdev/stratalui';
 import PageHeader from '../components/PageHeader';
 
 export default function NotFound() {

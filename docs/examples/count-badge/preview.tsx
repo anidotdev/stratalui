@@ -1,4 +1,4 @@
-import { CountBadge } from 'stratalui';
+import { CountBadge } from '@anidotdev/stratalui';
 
 export default function Example() {
   return (

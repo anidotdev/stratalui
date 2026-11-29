@@ -1,4 +1,4 @@
-import { DropdownChip, MenuItem, Popover } from 'stratalui';
+import { DropdownChip, MenuItem, Popover } from '@anidotdev/stratalui';
 
 export default function Example() {
   return (

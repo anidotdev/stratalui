@@ -1,4 +1,4 @@
-import { HighlightCard } from 'stratalui';
+import { HighlightCard } from '@anidotdev/stratalui';
 
 export default function Example() {
   return (

@@ -1,4 +1,4 @@
-import { CardStack, FeatureCard } from 'stratalui';
+import { CardStack, FeatureCard } from '@anidotdev/stratalui';
 
 export default function Example() {
   return (

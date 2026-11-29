@@ -1,4 +1,4 @@
-import { Select } from 'stratalui';
+import { Select } from '@anidotdev/stratalui';
 
 export default function Example() {
   return (

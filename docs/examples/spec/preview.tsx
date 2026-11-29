@@ -1,4 +1,4 @@
-import { Spec } from 'stratalui';
+import { Spec } from '@anidotdev/stratalui';
 
 export default function Example() {
   return (

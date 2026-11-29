@@ -1,4 +1,4 @@
-import { Switch } from 'stratalui';
+import { Switch } from '@anidotdev/stratalui';
 
 export default function Example() {
   return (

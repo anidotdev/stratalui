@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { Button } from 'stratalui';
+import { Button } from '@anidotdev/stratalui';
 import { createHighlighterCore } from 'shiki/core';
 import { createJavaScriptRegexEngine } from 'shiki/engine/javascript';
 import tsx from 'shiki/langs/tsx.mjs';

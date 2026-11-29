@@ -1,4 +1,4 @@
-import { Button, MenuItem, Popover } from 'stratalui';
+import { Button, MenuItem, Popover } from '@anidotdev/stratalui';
 
 export default function Example() {
   return (

@@ -1,4 +1,4 @@
-import { Button, Tabs } from 'stratalui';
+import { Button, Tabs } from '@anidotdev/stratalui';
 import CodeBlock from './CodeBlock';
 import { getExample } from '../lib/examples';
 import { copyText } from '../lib/copy';

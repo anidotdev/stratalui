@@ -1,4 +1,4 @@
-import { Icon } from 'stratalui';
+import { Icon } from '@anidotdev/stratalui';
 
 export default function Example() {
   return (

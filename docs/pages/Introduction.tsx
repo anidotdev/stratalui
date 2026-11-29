@@ -1,11 +1,11 @@
-import { Button, Chip, Divider, FeatureCard, Kbd } from 'stratalui';
+import { Button, Chip, Divider, FeatureCard, Kbd } from '@anidotdev/stratalui';
 import CodeBlock from '../components/CodeBlock';
 import Heading from '../components/Heading';
 import Link from '../components/Link';
 import PageHeader from '../components/PageHeader';
 import { components, packageVersion } from '../lib/registry';
 
-const importLine = `import { Button, toast, openDialog } from 'stratalui';\nimport ButtonDeep from 'stratalui/components/ui/button';\nimport { openDialog as openDialogHook } from 'stratalui/hooks/use-dialog';`;
+const importLine = `import { Button, toast, openDialog } from '@anidotdev/stratalui';\nimport ButtonDeep from '@anidotdev/stratalui/components/ui/button';\nimport { openDialog as openDialogHook } from '@anidotdev/stratalui/hooks/use-dialog';`;
 
 export default function Introduction() {
   return (
@@ -24,7 +24,7 @@ export default function Introduction() {
         </p>
         <div className="docs-callout">
           <span className="mono-label">one rule</span>
-          <p>Import through public package paths. Folder imports such as <code>stratalui/components/ui/button</code> are supported; source file paths ending in <code>.tsx</code> are private.</p>
+          <p>Import through public package paths. Folder imports such as <code>@anidotdev/stratalui/components/ui/button</code> are supported; source file paths ending in <code>.tsx</code> are private.</p>
         </div>
       </section>
 
@@ -48,7 +48,7 @@ export default function Introduction() {
         <p className="docs-description">
           Styles are imported once at the app entry. Individual components already pull in their own CSS.
         </p>
-        <CodeBlock lang="tsx" code={`import 'stratalui/tokens/index.css';\nimport 'stratalui/tokens/animations.css';`} />
+        <CodeBlock lang="tsx" code={`import '@anidotdev/stratalui/tokens/index.css';\nimport '@anidotdev/stratalui/tokens/animations.css';`} />
       </section>
 
       <section className="docs-section" aria-labelledby="global-contracts">

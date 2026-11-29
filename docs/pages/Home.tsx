@@ -10,13 +10,13 @@ import {
   TerminalWindow,
   toast,
   ToastRegion,
-} from 'stratalui';
+} from '@anidotdev/stratalui';
 import CodeBlock from '../components/CodeBlock';
 import Heading from '../components/Heading';
 import Link from '../components/Link';
 import { components, packageVersion } from '../lib/registry';
 
-const install = 'npm install stratalui react@^19.3.1 react-dom@^19.3.1 tailwindcss@^3.4.19 clsx@^2.1.1 tailwind-merge@^3.7.1 class-variance-authority@^0.7.1';
+const install = 'npm install @anidotdev/stratalui react@^19.3.1 react-dom@^19.3.1 tailwindcss@^3.4.19 clsx@^2.1.1 tailwind-merge@^3.7.1 class-variance-authority@^0.7.1';
 
 export default function Home() {
   return (

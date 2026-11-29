@@ -1,13 +1,13 @@
 import { useState } from 'react';
-import { Button, ButtonGroup, Tabs } from 'stratalui';
+import { Button, ButtonGroup, Tabs } from '@anidotdev/stratalui';
 import CodeBlock from './CodeBlock';
 import type { ComponentInfo } from '../lib/registry';
 
 const managers = [
-  { id: 'pnpm', label: 'pnpm', command: 'pnpm add stratalui' },
-  { id: 'npm', label: 'npm', command: 'npm install stratalui' },
-  { id: 'yarn', label: 'yarn', command: 'yarn add stratalui' },
-  { id: 'bun', label: 'bun', command: 'bun add stratalui' },
+  { id: 'pnpm', label: 'pnpm', command: 'pnpm add @anidotdev/stratalui' },
+  { id: 'npm', label: 'npm', command: 'npm install @anidotdev/stratalui' },
+  { id: 'yarn', label: 'yarn', command: 'yarn add @anidotdev/stratalui' },
+  { id: 'bun', label: 'bun', command: 'bun add @anidotdev/stratalui' },
 ] as const;
 
 type Manager = (typeof managers)[number]['id'];
@@ -22,7 +22,7 @@ export default function InstallTabs({ component }: Props) {
   const [manager, setManager] = useState<Manager>('pnpm');
   const command = managers.find((item) => item.id === manager)?.command ?? managers[0].command;
   const exportName = component.exportName;
-  const usage = `import { ${exportName} } from 'stratalui';\nimport 'stratalui/tokens/index.css';\nimport 'stratalui/tokens/animations.css';`;
+  const usage = `import { ${exportName} } from '@anidotdev/stratalui';\nimport '@anidotdev/stratalui/tokens/index.css';\nimport '@anidotdev/stratalui/tokens/animations.css';`;
 
   return (
     <Tabs tabs={[{ id: 'command', label: 'Command' }, { id: 'manual', label: 'Manual' }]} label="installation method">
@@ -39,7 +39,7 @@ export default function InstallTabs({ component }: Props) {
             </Button>
           ))}
         </ButtonGroup>
-        <CodeBlock lang="sh" code={`${command}\n# peers, if the host does not have them yet\n${command.replace('stratalui', peers)}`} />
+        <CodeBlock lang="sh" code={`${command}\n# peers, if the host does not have them yet\n${command.replace('@anidotdev/stratalui', peers)}`} />
         <p className="docs-description">Import the component and styles from the public package paths.</p>
         <CodeBlock lang="tsx" code={usage} />
       </div>

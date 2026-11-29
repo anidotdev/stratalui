@@ -1,4 +1,4 @@
-import { FormField, Input } from 'stratalui';
+import { FormField, Input } from '@anidotdev/stratalui';
 
 export default function Example() {
   return (

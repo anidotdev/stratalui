@@ -1,4 +1,4 @@
-import { StatCard } from 'stratalui';
+import { StatCard } from '@anidotdev/stratalui';
 
 export default function Example() {
   return (

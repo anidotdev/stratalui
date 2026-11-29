@@ -1,4 +1,4 @@
-import { AsciiTable } from 'stratalui';
+import { AsciiTable } from '@anidotdev/stratalui';
 
 export default function Example() {
   return (

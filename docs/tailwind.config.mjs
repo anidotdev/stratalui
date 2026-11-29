@@ -1,4 +1,4 @@
-import preset from 'stratalui/tailwind-preset';
+import preset from '@anidotdev/stratalui/tailwind-preset';
 
 export default {
   presets: [preset],

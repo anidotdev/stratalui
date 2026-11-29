@@ -1,8 +1,8 @@
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
 import App from './App';
-import 'stratalui/tokens/index.css';
-import 'stratalui/tokens/animations.css';
+import '@anidotdev/stratalui/tokens/index.css';
+import '@anidotdev/stratalui/tokens/animations.css';
 import './styles.css';
 
 const container = document.getElementById('root');

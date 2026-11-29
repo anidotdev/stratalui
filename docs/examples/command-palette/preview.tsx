@@ -1,4 +1,4 @@
-import { Button, CommandPalette, MenuItem, openCommandPalette } from 'stratalui';
+import { Button, CommandPalette, MenuItem, openCommandPalette } from '@anidotdev/stratalui';
 
 export default function Example() {
   return (

@@ -1,4 +1,4 @@
-import { Button } from 'stratalui';
+import { Button } from '@anidotdev/stratalui';
 
 export default function Example() {
   return (

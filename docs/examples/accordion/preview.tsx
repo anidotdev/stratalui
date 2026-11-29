@@ -1,4 +1,4 @@
-import { Accordion } from 'stratalui';
+import { Accordion } from '@anidotdev/stratalui';
 
 export default function Example() {
   return (

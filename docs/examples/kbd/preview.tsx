@@ -1,4 +1,4 @@
-import { Kbd } from 'stratalui';
+import { Kbd } from '@anidotdev/stratalui';
 
 export default function Example() {
   return (

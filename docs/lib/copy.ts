@@ -1,4 +1,4 @@
-import { toast } from 'stratalui';
+import { toast } from '@anidotdev/stratalui';
 
 export async function copyText(text: string, message = 'copied') {
   let copied = true;

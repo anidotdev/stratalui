@@ -1,4 +1,4 @@
-import { Skeleton } from 'stratalui';
+import { Skeleton } from '@anidotdev/stratalui';
 
 export default function Example() {
   return (

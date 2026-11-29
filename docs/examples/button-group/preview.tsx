@@ -1,4 +1,4 @@
-import { Button, ButtonGroup } from 'stratalui';
+import { Button, ButtonGroup } from '@anidotdev/stratalui';
 
 export default function Example() {
   return (

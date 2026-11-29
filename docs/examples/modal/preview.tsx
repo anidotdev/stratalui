@@ -1,4 +1,4 @@
-import { Button, Modal, openDialog } from 'stratalui';
+import { Button, Modal, openDialog } from '@anidotdev/stratalui';
 
 export default function Example() {
   return (

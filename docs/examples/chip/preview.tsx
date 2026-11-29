@@ -1,4 +1,4 @@
-import { Chip } from 'stratalui';
+import { Chip } from '@anidotdev/stratalui';
 
 export default function Example() {
   return (

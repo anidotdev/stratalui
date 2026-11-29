@@ -1,4 +1,4 @@
-import { SelectChip } from 'stratalui';
+import { SelectChip } from '@anidotdev/stratalui';
 
 export default function Example() {
   return (

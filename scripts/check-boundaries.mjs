@@ -24,9 +24,10 @@ for await (const file of files(root)) {
 }
 if (bad.length) throw new Error(`Design system imports app code: ${bad.join(', ')}`);
 
-const exportsMap = JSON.parse(await readFile(path.join(root, 'package.json'), 'utf8')).exports;
+const pkg = JSON.parse(await readFile(path.join(root, 'package.json'), 'utf8'));
+const exportsMap = pkg.exports;
 const allowed = Object.keys(exportsMap).map((key) => {
-  const pattern = key === '.' ? 'stratalui' : `stratalui/${key.slice(2)}`;
+  const pattern = key === '.' ? pkg.name : `${pkg.name}/${key.slice(2)}`;
   return new RegExp(`^${pattern.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/\\\*/g, '.+')}$`);
 });
 const docProblems = [];
@@ -34,7 +35,7 @@ for await (const file of walkDocs(docsRoot)) {
   const text = await readFile(file, 'utf8');
   for (const match of text.matchAll(/(?:from\s+|import\s*)['"]([^'"]+)['"]/g)) {
     const specifier = match[1];
-    if (specifier.startsWith('stratalui')) {
+    if (specifier === pkg.name || specifier.startsWith(`${pkg.name}/`)) {
       if (!allowed.some((pattern) => pattern.test(specifier))) {
         docProblems.push(`${path.relative(root, file)}: ${specifier}`);
       }

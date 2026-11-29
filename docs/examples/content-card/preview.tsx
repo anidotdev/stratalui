@@ -1,4 +1,4 @@
-import { ContentCard } from 'stratalui';
+import { ContentCard } from '@anidotdev/stratalui';
 
 export default function Example() {
   return (

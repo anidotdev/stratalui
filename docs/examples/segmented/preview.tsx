@@ -1,4 +1,4 @@
-import { Segmented } from 'stratalui';
+import { Segmented } from '@anidotdev/stratalui';
 
 export default function Example() {
   return (

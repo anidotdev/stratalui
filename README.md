@@ -1,4 +1,4 @@
-# stratalui
+# @anidotdev/stratalui
 
 Source-only React component library with its own CSS and ASCII art. Bundlers compile the
 TypeScript entry points; there is no prebuilt `dist/`.
@@ -6,7 +6,7 @@ TypeScript entry points; there is no prebuilt `dist/`.
 ## Install
 
 ```sh
-npm install stratalui react@^19.3.1 react-dom@^19.3.1 tailwindcss@^3.4.19 clsx@^2.1.1 tailwind-merge@^3.7.1 class-variance-authority@^0.7.1
+npm install @anidotdev/stratalui react@^19.3.1 react-dom@^19.3.1 tailwindcss@^3.4.19 clsx@^2.1.1 tailwind-merge@^3.7.1 class-variance-authority@^0.7.1
 ```
 
 Peer dependencies: `react` and `react-dom` `^19.3.1`, `tailwindcss` `^3.4.19`, `clsx` `^2.1.1`,
@@ -16,14 +16,14 @@ Peer dependencies: `react` and `react-dom` `^19.3.1`, `tailwindcss` `^3.4.19`, `
 ## Import styles once
 
 ```tsx
-import 'stratalui/tokens/index.css'; // Tailwind layers, fonts, tokens and base styles
-import 'stratalui/tokens/animations.css'; // reduced-motion rules
+import '@anidotdev/stratalui/tokens/index.css'; // Tailwind layers, fonts, tokens and base styles
+import '@anidotdev/stratalui/tokens/animations.css'; // reduced-motion rules
 ```
 
 `tokens/index.css` pulls in `fonts.css` and the bundled Departure Mono file from `fonts/`, so no
 `public/` copy is needed. Do not import `fonts.css`, `base.css` or `tokens.css` separately.
 `Geist Sans`/`Geist Mono` in the token stacks are optional host-provided fallbacks. Individual
-files are exported as `stratalui/tokens/*` and `stratalui/fonts/*` if a host needs one directly.
+files are exported as `@anidotdev/stratalui/tokens/*` and `@anidotdev/stratalui/fonts/*` if a host needs one directly.
 
 ## Astro and Vite
 
@@ -34,9 +34,9 @@ and CSS are processed by the host:
 // astro.config.mjs: pass this object as `vite`; vite.config.ts: export defineConfig(vite)
 const vite = {
   resolve: { dedupe: ['react', 'react-dom'] },
-  ssr: { noExternal: ['stratalui'] },
+  ssr: { noExternal: ['@anidotdev/stratalui'] },
   optimizeDeps: {
-    exclude: ['stratalui'],
+    exclude: ['@anidotdev/stratalui'],
     include: [
       'react',
       'react-dom',
@@ -51,20 +51,20 @@ const vite = {
 };
 ```
 
-Next.js needs `transpilePackages: ['stratalui']` in `next.config.*`.
+Next.js needs `transpilePackages: ['@anidotdev/stratalui']` in `next.config.*`.
 
 ## Tailwind content
 
 Tailwind 3 uses the preset and scans the package source:
 
 ```js
-import preset from 'stratalui/tailwind-preset';
+import preset from '@anidotdev/stratalui/tailwind-preset';
 
 export default {
   presets: [preset],
   content: [
     './src/**/*.{ts,tsx}',
-    './node_modules/stratalui/{index.ts,components/**/*.{ts,tsx},hooks/**/*.ts,lib/**/*.ts}',
+    './node_modules/@anidotdev/stratalui/{index.ts,components/**/*.{ts,tsx},hooks/**/*.ts,lib/**/*.ts}',
   ],
 };
 ```
@@ -73,16 +73,16 @@ Tailwind 4 does not use the JS preset; add a source instead:
 
 ```css
 @import "tailwindcss";
-@source "../node_modules/stratalui/**/*.{ts,tsx}";
+@source "../node_modules/@anidotdev/stratalui/**/*.{ts,tsx}";
 ```
 
 ## Import components
 
 ```tsx
-import { Button, AsciiRain, toast, openDialog, openCommandPalette } from 'stratalui';
-import ButtonDeep from 'stratalui/components/ui/button';
-import { openDialog as openDialogHook } from 'stratalui/hooks/use-dialog';
-import { cn } from 'stratalui/lib/cn';
+import { Button, AsciiRain, toast, openDialog, openCommandPalette } from '@anidotdev/stratalui';
+import ButtonDeep from '@anidotdev/stratalui/components/ui/button';
+import { openDialog as openDialogHook } from '@anidotdev/stratalui/hooks/use-dialog';
+import { cn } from '@anidotdev/stratalui/lib/cn';
 ```
 
 ## Global contracts
@@ -127,4 +127,4 @@ npm run check:playground  # Playwright DOM/interaction regression check
 
 `Composer`'s `suggestions` prop is deprecated and ignored; the composer has no autocomplete.
 `SelectChip` provides controlled (`value`, `onValueChange`) and uncontrolled (`defaultValue`) chip
-menus. The playground imports only `stratalui` entry points and renders every demo group from them.
+menus. The playground imports only `@anidotdev/stratalui` entry points and renders every demo group from them.

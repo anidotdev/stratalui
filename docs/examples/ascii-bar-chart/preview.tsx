@@ -1,4 +1,4 @@
-import { AsciiBarChart } from 'stratalui';
+import { AsciiBarChart } from '@anidotdev/stratalui';
 
 export default function Example() {
   return (

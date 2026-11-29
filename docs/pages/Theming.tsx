@@ -1,4 +1,4 @@
-import { AsciiDivider, AsciiProgress, Chip, Kbd, StatusBadge } from 'stratalui';
+import { AsciiDivider, AsciiProgress, Chip, Kbd, StatusBadge } from '@anidotdev/stratalui';
 import CodeBlock from '../components/CodeBlock';
 import Heading from '../components/Heading';
 import PageHeader from '../components/PageHeader';

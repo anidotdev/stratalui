@@ -1,4 +1,4 @@
-import { AsciiCorners } from 'stratalui';
+import { AsciiCorners } from '@anidotdev/stratalui';
 
 export default function Example() {
   return (

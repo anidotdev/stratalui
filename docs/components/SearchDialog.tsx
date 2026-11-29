@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react';
 import type { MouseEvent } from 'react';
-import { CommandPalette, MenuItem } from 'stratalui';
+import { CommandPalette, MenuItem } from '@anidotdev/stratalui';
 import { searchItems } from '../lib/registry';
 import { navigate } from '../router';
 

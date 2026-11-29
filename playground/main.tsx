@@ -20,9 +20,9 @@ import {
   openCommandPalette,
   openDialog,
   toast,
-} from 'stratalui';
-import 'stratalui/tokens/index.css';
-import 'stratalui/tokens/animations.css';
+} from '@anidotdev/stratalui';
+import '@anidotdev/stratalui/tokens/index.css';
+import '@anidotdev/stratalui/tokens/animations.css';
 
 function App() {
   const [count, setCount] = useState(3);

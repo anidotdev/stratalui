@@ -1,5 +1,5 @@
-import registryJson from 'stratalui/registry.json';
-import packageJson from 'stratalui/package.json';
+import registryJson from '@anidotdev/stratalui/registry.json';
+import packageJson from '@anidotdev/stratalui/package.json';
 import propsJson from '../generated/props.json';
 
 export interface RegistryItem {
@@ -114,7 +114,7 @@ export const components: ComponentInfo[] = registry.items.map((item) => {
     description: descriptions[item.name] ?? 'A stratalui component.',
     category,
     categoryLabel: categoryLabels[category],
-    importPath: `stratalui/components/${category}/${item.name}`,
+    importPath: `@anidotdev/stratalui/components/${category}/${item.name}`,
     files: item.files,
     dependencies: item.registryDependencies ?? [],
     props: props[item.name] ?? [],

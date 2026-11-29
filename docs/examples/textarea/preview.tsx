@@ -1,4 +1,4 @@
-import { Textarea } from 'stratalui';
+import { Textarea } from '@anidotdev/stratalui';
 
 export default function Example() {
   return (

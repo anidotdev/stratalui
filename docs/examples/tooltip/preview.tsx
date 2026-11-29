@@ -1,4 +1,4 @@
-import { Button, Tooltip } from 'stratalui';
+import { Button, Tooltip } from '@anidotdev/stratalui';
 
 export default function Example() {
   return (

@@ -1,4 +1,4 @@
-import { AsciiBox } from 'stratalui';
+import { AsciiBox } from '@anidotdev/stratalui';
 
 export default function Example() {
   return (

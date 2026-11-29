@@ -1,4 +1,4 @@
-import { Chip, Kbd } from 'stratalui';
+import { Chip, Kbd } from '@anidotdev/stratalui';
 import Heading from '../components/Heading';
 import Link from '../components/Link';
 import PageHeader from '../components/PageHeader';

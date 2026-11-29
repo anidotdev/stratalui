@@ -1,4 +1,4 @@
-import { StatusBadge } from 'stratalui';
+import { StatusBadge } from '@anidotdev/stratalui';
 
 export default function Example() {
   return (

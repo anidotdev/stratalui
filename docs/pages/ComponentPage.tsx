@@ -1,4 +1,4 @@
-import { Chip, Divider, Kbd } from 'stratalui';
+import { Chip, Divider, Kbd } from '@anidotdev/stratalui';
 import CodeBlock from '../components/CodeBlock';
 import Heading from '../components/Heading';
 import InstallTabs from '../components/InstallTabs';
@@ -17,7 +17,7 @@ interface Props {
 export default function ComponentPage({ component }: Props) {
   const { previous, next } = getNeighbors(component.slug);
   const { source, file } = getExample(component.slug);
-  const usage = `import { ${component.exportName} } from 'stratalui';`;
+  const usage = `import { ${component.exportName} } from '@anidotdev/stratalui';`;
 
   return (
     <div className="docs-page">

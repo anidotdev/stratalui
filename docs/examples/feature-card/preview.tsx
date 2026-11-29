@@ -1,4 +1,4 @@
-import { Button, FeatureCard } from 'stratalui';
+import { Button, FeatureCard } from '@anidotdev/stratalui';
 
 export default function Example() {
   return (

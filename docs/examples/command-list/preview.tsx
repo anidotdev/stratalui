@@ -1,4 +1,4 @@
-import { CommandList } from 'stratalui';
+import { CommandList } from '@anidotdev/stratalui';
 
 export default function Example() {
   return (

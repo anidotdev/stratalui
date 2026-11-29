@@ -1,4 +1,4 @@
-import { AsciiDivider } from 'stratalui';
+import { AsciiDivider } from '@anidotdev/stratalui';
 
 export default function Example() {
   return (

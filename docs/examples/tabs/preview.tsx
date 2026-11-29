@@ -1,4 +1,4 @@
-import { Tabs } from 'stratalui';
+import { Tabs } from '@anidotdev/stratalui';
 
 export default function Example() {
   return (

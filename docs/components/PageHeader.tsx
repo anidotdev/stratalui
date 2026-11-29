@@ -1,4 +1,4 @@
-import { Button } from 'stratalui';
+import { Button } from '@anidotdev/stratalui';
 import type { ComponentInfo } from '../lib/registry';
 import { navigate } from '../router';
 import { copyText } from '../lib/copy';

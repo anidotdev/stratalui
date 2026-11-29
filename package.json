@@ -1,5 +1,5 @@
 {
-  "name": "stratalui",
+  "name": "@anidotdev/stratalui",
   "version": "0.1.0",
   "type": "module",
   "description": "Source-only React component library with its own CSS and ASCII art.",

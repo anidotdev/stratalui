@@ -1,4 +1,4 @@
-import { MenuItem } from 'stratalui';
+import { MenuItem } from '@anidotdev/stratalui';
 
 export default function Example() {
   return (

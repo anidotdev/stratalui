@@ -1,4 +1,4 @@
-import { Container } from 'stratalui';
+import { Container } from '@anidotdev/stratalui';
 
 export default function Example() {
   return (

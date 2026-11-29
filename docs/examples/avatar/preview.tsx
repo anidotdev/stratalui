@@ -1,4 +1,4 @@
-import { Avatar } from 'stratalui';
+import { Avatar } from '@anidotdev/stratalui';
 
 export default function Example() {
   return (

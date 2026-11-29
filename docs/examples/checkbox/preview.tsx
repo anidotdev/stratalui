@@ -1,4 +1,4 @@
-import { Checkbox } from 'stratalui';
+import { Checkbox } from '@anidotdev/stratalui';
 
 export default function Example() {
   return (

@@ -22,10 +22,12 @@ const exportedNames = new Set(['index.ts', 'lib/ascii/ascii.ts'].flatMap((file) 
       .map((match) => match[1]),
   ].filter((name) => name && /^[A-Za-z_$][\w$]*$/.test(name));
 }));
+const packageName = packageJson.name;
+const packagePattern = packageName.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 const publicSpecifier = (specifier) => {
-  if (specifier === 'stratalui') return true;
-  if (!specifier.startsWith('stratalui/')) return false;
-  const subpath = `./${specifier.slice('stratalui/'.length)}`;
+  if (specifier === packageName) return true;
+  if (!specifier.startsWith(`${packageName}/`)) return false;
+  const subpath = `./${specifier.slice(packageName.length + 1)}`;
   return Object.hasOwn(packageJson.exports, subpath)
     || Object.keys(packageJson.exports).some((key) => key.endsWith('/*') && subpath.startsWith(key.slice(0, -1)));
 };
@@ -114,10 +116,12 @@ try {
     check(route === '/' ? currentNav === 0 : currentNav === 1, `Top nav current mismatch on ${route}: ${currentNav}`);
     const snippets = await page.locator('pre code').evaluateAll((nodes) => nodes.map((node) => node.textContent ?? ''));
     for (const snippet of snippets) {
-      for (const statement of snippet.matchAll(/(?:import\s+['"]|from\s*['"])(stratalui[^'"]*)['"]/g)) {
+      const specifiers = new RegExp(`(?:import\\s+['"]|from\\s*['"])(${packagePattern}[^'"]*)['"]`, 'g');
+      for (const statement of snippet.matchAll(specifiers)) {
         check(publicSpecifier(statement[1]), `Unknown package specifier ${statement[1]} on ${route}`);
       }
-      for (const statement of snippet.matchAll(/import\s*\{([^}]+)\}\s*from\s*['"]stratalui['"]/g)) {
+      const namedImports = new RegExp(`import\\s*\\{([^}]+)\\}\\s*from\\s*['"]${packagePattern}['"]`, 'g');
+      for (const statement of snippet.matchAll(namedImports)) {
         for (const raw of statement[1].split(',')) {
           const name = raw.trim().replace(/^type\s+/, '').split(/\s+as\s+/)[0];
           if (name) check(exportedNames.has(name), `Unknown root export ${name} in code on ${route}`);

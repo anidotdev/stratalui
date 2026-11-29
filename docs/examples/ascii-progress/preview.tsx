@@ -1,4 +1,4 @@
-import { AsciiProgress } from 'stratalui';
+import { AsciiProgress } from '@anidotdev/stratalui';
 
 export default function Example() {
   return (

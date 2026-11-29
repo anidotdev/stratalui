@@ -1,4 +1,4 @@
-import { Button, ToastRegion, toast } from 'stratalui';
+import { Button, ToastRegion, toast } from '@anidotdev/stratalui';
 
 export default function Example() {
   return (

@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { Button, GlitchText, Icon, Kbd, Modal } from 'stratalui';
+import { Button, GlitchText, Icon, Kbd, Modal } from '@anidotdev/stratalui';
 import Link from './components/Link';
 import SearchDialog from './components/SearchDialog';
 import Sidebar from './components/Sidebar';
